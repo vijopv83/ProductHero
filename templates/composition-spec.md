@@ -1,0 +1,23 @@
+# Surface composition specification
+
+- Surface ID / page:
+- Domain / user role:
+- Primary task and desired outcome:
+- Entry point and exit condition:
+- Primary action:
+- Secondary actions:
+- Information hierarchy:
+- Layout skeleton:
+- Components and component IDs:
+- Data fields, formatting and source:
+- Business rules and requirement IDs:
+- State lattice (idle/loading/empty/error/partial/conflict/offline/success/disabled/read-only/no permission + domain states):
+- Validation and recovery behavior:
+- Responsive behavior (mobile/tablet/desktop):
+- Light / Black & White / Dark differences (if any; behavior must remain identical):
+- Keyboard, focus and screen-reader behavior:
+- Motion and reduced-motion behavior:
+- Analytics / success measures (if applicable):
+- Acceptance criteria:
+- Test IDs:
+- Open decisions:

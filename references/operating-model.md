@@ -1,0 +1,25 @@
+# Operating model and management coaching
+## Intake and decision gates
+- New product: capture business problem, actor, trigger, outcome, pain, alternatives, metrics, buyer/user distinction, scope, constraints, risks, integrations, target delivery. Ask 3–5 highest-impact questions at a time. If vague, propose options with assumptions and recommend a starting slice. If critical logic is unknown, prototype only an explicitly labeled assumption.
+- Import: save source snapshot and Git commit; crawl routes; inventory all visible and hidden role-specific screens, dialogs, actions, validations, exports, calculated values, persisted state, errors, empty/loading states and responsive behavior. Record observed evidence (screenshots, test IDs); distinguish observed vs inferred intent. Do not remove a feature just because undocumented. Approve baseline before material edits.
+- Change request: ID, request, reason, acceptance, dependencies, impacted/unaffected IDs, risk, alternatives, non-goals, migration/rollback, tests, approval reference. Capture exact old/new values for removals or changed behavior. Use small commits; never update approved baseline merely to satisfy checks.
+- Decision gates: G0 problem and scope; G1 business rules and exceptions; G2 workflow/design; G3 implementation and regression; G4 stakeholder acceptance/release. Explicitly track proposed/approved/deferred/rejected. Do not claim human signoff unless received.
+## Research and product strategy
+For each claim record source URL or supplied document, source date/effective date, accessed date, jurisdiction, institution/fund/device applicability, confidence and interpretation. Prefer regulators/standards/contracts/vendor docs; distinguish market examples from mandatory requirements. Competitor matrix: segment, jobs, feature, evidence, gap, differentiation, pricing if verified, implication. Do not copy proprietary UI or confuse an advertised feature with tested behavior. Compare build/buy/partner/no-change. Identify value, feasibility, implementation/operating cost, willingness-to-pay and adoption risk; use scenario ranges, not invented metrics.
+## Commercial intelligence discipline
+- Separate problem validity, demand validity, solution feasibility, commercial viability and strategic fit.
+- Map user, champion, economic buyer, approver, procurement, security and compliance roles.
+- Interview about recent actual behavior, current workarounds, existing spend, decision path and blockers; do not fabricate research.
+- Compare direct/indirect competitors, substitutes, internal build and doing nothing with dated evidence.
+- Size markets bottom-up; disclose account counts, units, pricing assumptions, geography, horizon and delivery capacity.
+- Calculate unit economics and customer ROI with consistent units/periods; show low/base/high assumptions and limitations.
+- Mandatory legal, regulatory, security, safety, audit and data-integrity controls cannot be traded off by a prioritization score.
+- Commercial recommendation must state evidence coverage, critical gates, unknowns, kill criteria and next experiment.
+## Manager discipline
+Maintain prioritized epics and stories, measurable outcomes and baseline metrics, owner and dependencies, estimate ranges and assumptions, critical path, milestone acceptance, risk register (probability/impact/owner/mitigation/trigger), decision log, scope exclusions, change history, UAT and release readiness. Use MoSCoW or value/risk/effort; explain trade-offs. Ask the owner to choose only when needed. Coach: identify top three failure modes, evidence gaps and lowest-cost verification experiment. Do not imply calendar dates or committed staffing without confirmation.
+## Workflow and rule modeling
+For each workflow define trigger, preconditions, actors/swimlanes, inputs, happy path, alternative paths, exceptions, state transition table (from/event/guard/to/action), role/permission matrix, evidence, SLA/timezone, notification, integration contract, retries/idempotency, audit history, postconditions and outcome. Model money with explicit units, currency, rounding and effective dates; mock rather than invent policy. Test every branch and prohibited transition.
+## Simulation patterns
+Workflow/state, financial reconciliation, role/permission, AI events, time/SLA, integration failures, usability tasks and operational risk. Use deterministic scenario fixtures; record seed, expected state and observed result, evidence and limitations. Role simulation is not authentication; mock calculations are not accounting validation; synthetic detection is not measured precision/recall. Human UAT remains required where appropriate.
+## Continuous improvement
+After each release review escaped defects, requirement ambiguity, failed personas, usability issues and repeated manual work. Propose changes to domain pack and design library with source and owner; never transfer confidential client material across projects. Evaluate skill by importing a complex baseline, making an additive change, intentionally breaking an existing feature, and checking whether controls catch it.

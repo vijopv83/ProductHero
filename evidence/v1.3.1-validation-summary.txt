@@ -1,0 +1,18 @@
+Product Prototype OS v1.3.1 validation summary — 2026-12-02
+
+PASS: package validator, 70 checks; SKILL.md 13,841 bytes.
+PASS: new workflow unit tests, 11/11.
+PASS: commercial tests, 15/15.
+PASS: starter structural baseline and traceability (7 features, 7 requirements, 9 tests).
+PASS: static UI hygiene (100/100 under implemented source-pattern rules; not a UX/WCAG score).
+PASS: design token validation.
+PASS: in-memory workflow checks across Light, mono and Dark themes.
+PASS: in-memory design workbench checks across 3 themes x 3 widths.
+PASS: UI hygiene unit tests.
+PASS: Python compileall.
+
+BLOCKED: Playwright Chromium launch because browser executable was not installed.
+BLOCKED: HTTP browser navigation because local HTTP navigation returned ERR_BLOCKED_BY_ADMINISTRATOR.
+NOT RUN: Tailwind npm build, GitHub Actions, GitHub Pages deployment, client UAT and independent model benchmarks.
+
+See VALIDATION.md for reproduction commands and limitations.

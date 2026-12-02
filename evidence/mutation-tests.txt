@@ -1,0 +1,3 @@
+PASS mutation: deletion of F-001 rejected
+PASS mutation control: structural check alone misses broken approval
+PASS mutation: browser assertion detects broken approval behavior

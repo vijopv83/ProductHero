@@ -1,0 +1,2 @@
+HTTP browser navigation status: blocked by environment.
+Playwright Chromium returned net::ERR_BLOCKED_BY_ADMINISTRATOR when navigating to a local 127.0.0.1 HTTP server. Direct file:// navigation was also blocked. In-memory page.set_content tests with local CSS/JS assets inlined passed; they do not prove real HTTP routing, storage persistence or deployment.

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "F-001",
+    "status": "active",
+    "acceptance": "Maker submits a positive amount for review",
+    "selectors": [
+      "role",
+      "amount",
+      "submit"
+    ],
+    "tests": [
+      "TC-001",
+      "TC-002"
+    ],
+    "page": "workflow/index.html",
+    "requirement": "REQ-001"
+  },
+  {
+    "id": "F-002",
+    "status": "active",
+    "acceptance": "Checker approves or rejects a pending request; rejection needs a reason",
+    "selectors": [
+      "approve",
+      "reject",
+      "reason"
+    ],
+    "tests": [
+      "TC-003",
+      "TC-004"
+    ],
+    "page": "workflow/index.html",
+    "requirement": "REQ-002"
+  },
+  {
+    "id": "F-003",
+    "status": "active",
+    "acceptance": "Maker corrects and resubmits a rejected request",
+    "selectors": [
+      "submit",
+      "amount",
+      "status"
+    ],
+    "tests": [
+      "TC-005"
+    ],
+    "page": "workflow/index.html",
+    "requirement": "REQ-003"
+  },
+  {
+    "id": "F-004",
+    "status": "active",
+    "acceptance": "Role restrictions and reset preserve a repeatable walkthrough",
+    "selectors": [
+      "role",
+      "reset",
+      "status"
+    ],
+    "tests": [
+      "TC-006"
+    ],
+    "page": "workflow/index.html",
+    "requirement": "REQ-004"
+  },
+  {
+    "id": "F-005",
+    "status": "active",
+    "acceptance": "Design lab supports request validation, filtering, review decisions, timeline and reset",
+    "selectors": [
+      "form",
+      "search",
+      "filter",
+      "review",
+      "approve",
+      "reject",
+      "timeline",
+      "reset"
+    ],
+    "tests": [
+      "TC-007"
+    ],
+    "page": "design/index.html",
+    "requirement": "REQ-005"
+  },
+  {
+    "id": "F-006",
+    "status": "active",
+    "acceptance": "Three themes preserve behavior and state; theme preference persists; responsive layouts",
+    "selectors": [
+      "theme"
+    ],
+    "tests": [
+      "TC-008"
+    ],
+    "page": "design/index.html",
+    "requirement": "REQ-006"
+  },
+  {
+    "id": "F-007",
+    "status": "active",
+    "acceptance": "Five audience walkthroughs and relative navigation to both demos",
+    "selectors": [
+      "mode",
+      "mode-title",
+      "steps"
+    ],
+    "tests": [
+      "TC-009"
+    ],
+    "page": "index.html",
+    "requirement": "REQ-007"
+  }
+]

@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@source "../site";
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-accent: var(--accent);
+  --color-success: var(--success);
+  --color-danger: var(--danger);
+  --color-soft: var(--soft);
+  --font-sans: var(--font-body);
+}
