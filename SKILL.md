@@ -72,6 +72,15 @@ Use only the workflows needed. Do not force every request through the full lifec
 5. Report `PASSED`, `FAILED`, `BLOCKED`, `SKIPPED`, `NOT RUN` and `MANUAL` separately, with commands, environment and evidence. Release only after mandatory gates and approvals pass. Never publish without approval and privacy review.
 6. Use `/handoff` only when work must travel to another session, harness, repo, colleague or parallel task. For same-context continuation use status/normal continuation. Handoffs reference canonical files, state the exact next action and redact secrets.
 
+### After every run
+
+End each ProductHero run, including failed and blocked runs, with these four sections in order. Keep the report proportional to the work.
+
+1. **Run result** — State what changed, what was verified, and what remains open. Link to the relevant evidence, such as the commit, test output or artifact. For validation runs, report applicable statuses separately: `PASSED`, `FAILED`, `BLOCKED`, `SKIPPED`, `NOT RUN` and `MANUAL`. Distinguish confirmed defects from suspected causes and coverage gaps.
+2. **What next** — Recommend one highest-priority action. Explain why it comes first and give a concrete completion criterion.
+3. **What follows** — Recommend the action after that. Name the dependency, approval or result that could change the sequence.
+4. **Which model to use** — Recommend a model and reasoning level for each proposed action, with a brief rationale. Where available, default to GPT-6.2 Sol with medium reasoning for routine implementation and QA, and GPT-6.2 Astra with high reasoning for architecture, ambiguous failures or cross-workflow reviews. If model availability is unknown, qualify the recommendation. If no follow-up is warranted, say so and mark the model recommendation as not applicable.
+
 ## 8. Project memory and learning
 
 - Keep durable project facts in the repository: `GLOSSARY.md`, `spec/decisions.md`/ADRs, `research/INDEX.md`, requirements, baselines, design master, test results and change history. Chat history is not the system of record.
