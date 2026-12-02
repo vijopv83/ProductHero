@@ -1,0 +1,322 @@
+{
+  "name": "Approval workflow & enterprise design starter",
+  "version": "1.0.0",
+  "objective": "Demonstrate a repeatable, synthetic maker-checker approval workflow and enterprise UI patterns.",
+  "scope": "Static demo only. No actual authentication, backend, persistence, accounting or production integration.",
+  "actors": [
+    "Maker",
+    "Checker",
+    "Client",
+    "Developer",
+    "Tester",
+    "Trainer",
+    "Product manager"
+  ],
+  "success": [
+    "Approved baseline retained",
+    "All included browser tests pass",
+    "No unauthorized changes"
+  ],
+  "features": [
+    {
+      "id": "F-001",
+      "status": "active",
+      "acceptance": "Maker submits a positive amount for review",
+      "selectors": [
+        "role",
+        "amount",
+        "submit"
+      ],
+      "tests": [
+        "TC-001",
+        "TC-002"
+      ],
+      "page": "workflow/index.html",
+      "requirement": "REQ-001"
+    },
+    {
+      "id": "F-002",
+      "status": "active",
+      "acceptance": "Checker approves or rejects a pending request; rejection needs a reason",
+      "selectors": [
+        "approve",
+        "reject",
+        "reason"
+      ],
+      "tests": [
+        "TC-003",
+        "TC-004"
+      ],
+      "page": "workflow/index.html",
+      "requirement": "REQ-002"
+    },
+    {
+      "id": "F-003",
+      "status": "active",
+      "acceptance": "Maker corrects and resubmits a rejected request",
+      "selectors": [
+        "submit",
+        "amount",
+        "status"
+      ],
+      "tests": [
+        "TC-005"
+      ],
+      "page": "workflow/index.html",
+      "requirement": "REQ-003"
+    },
+    {
+      "id": "F-004",
+      "status": "active",
+      "acceptance": "Role restrictions and reset preserve a repeatable walkthrough",
+      "selectors": [
+        "role",
+        "reset",
+        "status"
+      ],
+      "tests": [
+        "TC-006"
+      ],
+      "page": "workflow/index.html",
+      "requirement": "REQ-004"
+    },
+    {
+      "id": "F-005",
+      "status": "active",
+      "acceptance": "Design lab supports request validation, filtering, review decisions, timeline and reset",
+      "selectors": [
+        "form",
+        "search",
+        "filter",
+        "review",
+        "approve",
+        "reject",
+        "timeline",
+        "reset"
+      ],
+      "tests": [
+        "TC-007"
+      ],
+      "page": "design/index.html",
+      "requirement": "REQ-005"
+    },
+    {
+      "id": "F-006",
+      "status": "active",
+      "acceptance": "Three themes preserve behavior and state; theme preference persists; responsive layouts",
+      "selectors": [
+        "theme"
+      ],
+      "tests": [
+        "TC-008"
+      ],
+      "page": "design/index.html",
+      "requirement": "REQ-006"
+    },
+    {
+      "id": "F-007",
+      "status": "active",
+      "acceptance": "Five audience walkthroughs and relative navigation to both demos",
+      "selectors": [
+        "mode",
+        "mode-title",
+        "steps"
+      ],
+      "tests": [
+        "TC-009"
+      ],
+      "page": "index.html",
+      "requirement": "REQ-007"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "text": "Maker submits a positive amount for review",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-002",
+      "text": "Checker approves or rejects a pending request; rejection needs a reason",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-003",
+      "text": "Maker corrects and resubmits a rejected request",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-004",
+      "text": "Role restrictions and reset preserve a repeatable walkthrough",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-005",
+      "text": "Design lab supports request validation, filtering, review decisions, timeline and reset",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-006",
+      "text": "Three themes preserve behavior and state; theme preference persists; responsive layouts",
+      "status": "example baseline",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-007",
+      "text": "Five audience walkthroughs and relative navigation to both demos",
+      "status": "example baseline",
+      "priority": "Must"
+    }
+  ],
+  "rules": [
+    {
+      "id": "BR-001",
+      "text": "Only Maker can submit a positive amount while Draft or Rejected.",
+      "feature": "F-001"
+    },
+    {
+      "id": "BR-002",
+      "text": "Only Checker can approve or reject Pending; rejection requires a reason.",
+      "feature": "F-002"
+    },
+    {
+      "id": "BR-003",
+      "text": "Rejected request can be corrected and resubmitted; reset restores seed state.",
+      "feature": "F-003"
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC-001",
+      "feature": "F-001",
+      "scenario": "Maker submits valid amount",
+      "precondition": "Maker; Draft",
+      "steps": "Enter 100; submit",
+      "expected": "Pending"
+    },
+    {
+      "id": "TC-002",
+      "feature": "F-001",
+      "scenario": "Invalid amount",
+      "precondition": "Maker; Draft",
+      "steps": "Enter 0; submit",
+      "expected": "Draft; invalid input"
+    },
+    {
+      "id": "TC-003",
+      "feature": "F-002",
+      "scenario": "Approve",
+      "precondition": "Pending",
+      "steps": "Switch Checker; approve",
+      "expected": "Approved"
+    },
+    {
+      "id": "TC-004",
+      "feature": "F-002",
+      "scenario": "Reject with required reason",
+      "precondition": "Pending",
+      "steps": "Reject blank; enter reason; reject",
+      "expected": "Pending then Rejected"
+    },
+    {
+      "id": "TC-005",
+      "feature": "F-003",
+      "scenario": "Resubmit",
+      "precondition": "Rejected",
+      "steps": "Switch Maker; enter 125; submit",
+      "expected": "Pending; updated history"
+    },
+    {
+      "id": "TC-006",
+      "feature": "F-004",
+      "scenario": "Role and reset",
+      "precondition": "Draft",
+      "steps": "Attempt forbidden actions; reset",
+      "expected": "Disabled actions; clean Draft"
+    },
+    {
+      "id": "TC-007",
+      "feature": "F-005",
+      "scenario": "Design queue and search",
+      "precondition": "Seeded queue",
+      "steps": "Create; filter; cancel; approve; reject; search absent; reset",
+      "expected": "Correct rows and statuses; validation; empty state"
+    },
+    {
+      "id": "TC-008",
+      "feature": "F-006",
+      "scenario": "Theme consistency",
+      "precondition": "Demo pages",
+      "steps": "Switch three themes and viewport widths; reload",
+      "expected": "No overflow; state preserved; theme persisted"
+    },
+    {
+      "id": "TC-009",
+      "feature": "F-007",
+      "scenario": "Audience walkthrough",
+      "precondition": "Hub",
+      "steps": "Select five modes; navigate to both demos",
+      "expected": "Correct instructions; links work; theme shared"
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK-001",
+      "text": "Simulated permissions mistaken for real authorization",
+      "owner": "Product owner",
+      "mitigation": "Visible demo labels; do not deploy sensitive data"
+    },
+    {
+      "id": "RISK-002",
+      "text": "Static checks miss behavior regression",
+      "owner": "QA",
+      "mitigation": "Execute browser regression against protected baseline"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "text": "Use static HTML and three themes; synthetic data only",
+      "status": "starter design, not client approval"
+    }
+  ],
+  "milestones": [
+    {
+      "name": "Discovery",
+      "exit": "Confirm business rules and scope",
+      "owner": "Product owner"
+    },
+    {
+      "name": "Prototype",
+      "exit": "Demonstrate all agreed flows",
+      "owner": "UX/engineering"
+    },
+    {
+      "name": "Validation",
+      "exit": "Pass regression and human UAT",
+      "owner": "QA/product owner"
+    }
+  ],
+  "nfrs": [
+    "Target WCAG 2.2 AA; verify manually and with tools",
+    "360/768/1440 px without page overflow",
+    "Relative assets; no production data or runtime CDN"
+  ],
+  "fields": [
+    "Amount: INR, positive decimal with up to two places",
+    "Role: Maker or Checker (simulated)",
+    "Rejection reason: required when rejecting"
+  ],
+  "workflow": "Draft \u2192 Pending \u2192 Approved or Rejected \u2192 Pending (resubmit)",
+  "sources": [
+    "Example only; no external business requirement is asserted."
+  ],
+  "open_questions": [
+    "Real project rules, domain, approvals, deployment and actual UAT remain to be confirmed."
+  ]
+}

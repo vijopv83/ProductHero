@@ -1,0 +1,9 @@
+{
+  "currency": "INR",
+  "monthly_revenue_per_customer": 12000,
+  "monthly_variable_cost_per_customer": 2800,
+  "monthly_fixed_cost": 420000,
+  "customer_acquisition_cost": 65000,
+  "monthly_logo_churn_rate": 0.02,
+  "notes": "Illustrative values only. Replace with verified company-specific assumptions. Revenue per customer should aggregate the selected pricing metric, such as branches, funds or camera feeds."
+}

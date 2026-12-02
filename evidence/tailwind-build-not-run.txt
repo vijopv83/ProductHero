@@ -1,0 +1,2 @@
+Tailwind build status: not run.
+`npm install --no-audit --no-fund` timed out. No node_modules directory or package-lock.json was created. Generated design tokens and in-memory browser tests passed, but compiled Tailwind output remains unverified.

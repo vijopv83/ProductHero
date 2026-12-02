@@ -1,0 +1,23 @@
+{
+  "project": "Illustrative enterprise SaaS opportunity",
+  "ratings": {
+    "problem_severity": {"score": 4, "evidence_ids": ["EV-001"]},
+    "customer_demand": {"score": 3, "evidence_ids": ["EV-002"]},
+    "willingness_to_pay": null,
+    "market_opportunity": {"score": 3, "evidence_ids": ["EV-003"]},
+    "competitive_differentiation": {"score": 4, "evidence_ids": ["EV-004"]},
+    "technical_feasibility": {"score": 4, "evidence_ids": ["EV-005"]},
+    "regulatory_feasibility": null,
+    "distribution_capability": {"score": 2, "evidence_ids": ["EV-006"]},
+    "profitability": null,
+    "strategic_alignment": {"score": 4, "evidence_ids": ["EV-007"]}
+  },
+  "critical_gates": {
+    "problem_is_real": "pass",
+    "buyer_access": "unknown",
+    "regulatory_path": "unknown",
+    "technical_path": "pass",
+    "plausible_unit_economics": "unknown"
+  },
+  "notes": "Illustrative assessment. Evidence IDs are placeholders and must be replaced with real records."
+}

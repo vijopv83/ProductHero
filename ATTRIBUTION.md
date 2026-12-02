@@ -1,0 +1,17 @@
+# Third-party attribution and inspiration
+
+Product Prototype OS contains original instructions, templates and scripts authored for this package. It adapts high-level concepts from public references; no upstream skill source code or proprietary datasets are bundled.
+
+## UI UX Pro Max and design references
+See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent Skill System, UX Discovery Interviewer, UX/UI Principles and Kimi references. If upstream implementation or data is later vendored, verify its current license and preserve all required notices.
+
+## Emotix founder skills
+- https://github.com/emotixco/claude-skills-founder
+- Concepts adapted: idea validation, product brief, customer discovery, competitor analysis, MVP scope, pricing, metrics and founder decision support.
+- Product Prototype OS implements independently written workflows, templates and calculators; no upstream source files or skill text are redistributed.
+
+## AI Hero / Matt Pocock skills
+- Collection: https://github.com/mattpocock/skills
+- Documentation: https://www.aihero.dev/skills-prototype ; `/skills-research` ; `/skills-wayfinder` ; `/skills-grill-me` ; `/skills-handoff` ; `/skills-to-questionnaire` ; `/skills-teach` ; `/skills-wait-what` ; `/skills-writing-for-agents`.
+- Concepts adapted: question-first experiments, primary-source cited research, decision maps, guided grilling, portable handoff, targeted questionnaires, persistent learning workspaces, user-triggered plain-English repair and agent-document pruning/progressive disclosure.
+- Product Prototype OS implements independently written workflows and templates. No upstream skill source code or text is redistributed.

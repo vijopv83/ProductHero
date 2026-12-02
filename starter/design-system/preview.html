@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Design System Preview | Product Prototype OS</title>
+  <link rel="stylesheet" href="../site/design/assets/utilities.css">
+  <link rel="stylesheet" href="../site/design/assets/design.css">
+  <style>
+    .preview{max-width:1180px;margin:auto;padding:24px 16px;display:grid;gap:20px}
+    .preview-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:16px}
+    .swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+    .swatch{height:48px;border:1px solid var(--line);border-radius:var(--radius-sm)}
+    .token-note{font:12px/1.4 var(--font-mono);overflow-wrap:anywhere;color:var(--muted)}
+    .preview .panel{display:grid;gap:12px}
+  </style>
+</head>
+<body>
+  <main class="preview">
+    <header class="flex items-center justify-between gap-3 flex-wrap">
+      <div class="stack"><small>PRODUCT PROTOTYPE OS / DESIGN INTELLIGENCE</small><h1>Enterprise design system</h1><p class="text-muted">Primitive → semantic → component tokens. Switch themes to inspect the same components.</p></div>
+      <div class="field"><label for="theme">Theme</label><select id="theme"><option value="light">Light</option><option value="mono">Black &amp; White</option><option value="dark">Dark</option></select></div>
+    </header>
+    <section class="preview-grid">
+      <article class="panel"><h2>Typography</h2><h1>Operational clarity</h1><h2>Review and approve requests</h2><p>Body text should remain readable, calm and task-focused across the three themes.</p><small>Metadata · Last updated 02 Dec 2026 · 12:45 IST</small><div class="metric">₹12,45,600.00</div><span class="token-note">Tabular numerals · var(--font-body)</span></article>
+      <article class="panel"><h2>Semantic colors</h2><div class="swatches"><div><div class="swatch" style="background:var(--canvas)"></div><small>Canvas</small></div><div><div class="swatch" style="background:var(--panel)"></div><small>Panel</small></div><div><div class="swatch" style="background:var(--accent)"></div><small>Accent</small></div><div><div class="swatch" style="background:var(--soft)"></div><small>Soft</small></div><div><div class="swatch" style="background:var(--ink)"></div><small>Ink</small></div><div><div class="swatch" style="background:var(--muted)"></div><small>Muted</small></div><div><div class="swatch" style="background:var(--success)"></div><small>Success</small></div><div><div class="swatch" style="background:var(--danger)"></div><small>Danger</small></div></div><p class="token-note">Theme tokens change; component semantics remain the same.</p></article>
+      <article class="panel"><h2>Actions and states</h2><div class="flex gap-2 flex-wrap"><button class="btn primary">Primary action</button><button class="btn">Secondary</button><button class="btn danger">Destructive</button></div><div class="flex gap-2 flex-wrap"><span class="status approved">✓ Approved</span><span class="status rejected">! Rejected</span><span class="status">○ Pending</span></div><div class="field"><label for="sample">Sample input</label><input id="sample" value="REQ-1042"><small>Visible label, readable value and semantic focus.</small></div><div class="notice">Status meaning is communicated with text, not color alone.</div></article>
+    </section>
+    <section class="panel"><h2>Data table pattern</h2><div class="tablewrap" tabindex="0" role="region" aria-label="Design system sample table"><table><thead><tr><th scope="col">Reference</th><th scope="col">Description</th><th scope="col" class="num">Amount (INR)</th><th scope="col">Status</th></tr></thead><tbody><tr><td>REQ-1042</td><td>Branch cash reconciliation</td><td class="num">1,25,000.00</td><td><span class="status approved">✓ Approved</span></td></tr><tr><td>REQ-1045</td><td>Gold loan packet review</td><td class="num">84,500.00</td><td><span class="status">○ Pending</span></td></tr></tbody></table></div></section>
+    <p class="notice">Starter preview only. Contrast validation is performed by the token validator; full accessibility and browser verification remain separate release checks.</p>
+    <p><a href="../site/index.html">← Return to walkthrough studio</a></p>
+  </main>
+  <script>
+    const select=document.getElementById('theme');
+    try{const saved=localStorage.getItem('enterprise-theme');if(['light','mono','dark'].includes(saved))document.documentElement.dataset.theme=saved}catch(e){}
+    select.value=document.documentElement.dataset.theme;
+    select.addEventListener('change',()=>{document.documentElement.dataset.theme=select.value;try{localStorage.setItem('enterprise-theme',select.value)}catch(e){}});
+  </script>
+</body>
+</html>

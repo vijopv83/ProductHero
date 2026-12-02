@@ -1,0 +1,3 @@
+id,text,owner,mitigation
+RISK-001,Simulated permissions mistaken for real authorization,Product owner,Visible demo labels; do not deploy sensitive data
+RISK-002,Static checks miss behavior regression,QA,Execute browser regression against protected baseline

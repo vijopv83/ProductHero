@@ -1,0 +1,112 @@
+{
+  "project_name": "",
+  "version": "0.1",
+  "domain": "",
+  "jurisdiction": "",
+  "owner": "",
+  "decision_status": "discovery",
+  "problem": {
+    "target_segment": "",
+    "primary_user": "",
+    "champion": "",
+    "economic_buyer": "",
+    "approver": "",
+    "problem_statement": "",
+    "current_workaround": "",
+    "frequency": "",
+    "severity_or_impact": "",
+    "success_outcome": "",
+    "baseline_metric": "",
+    "target_metric": "",
+    "budget_source": "",
+    "procurement_path": "",
+    "security_or_compliance_approvals": [],
+    "switching_barriers": []
+  },
+  "market": {
+    "geography": "",
+    "period": "",
+    "tam_method": "",
+    "tam_assumptions": [],
+    "sam_method": "",
+    "sam_assumptions": [],
+    "som_method": "",
+    "som_assumptions": [],
+    "alternatives": [],
+    "tam_range": {
+      "low": null,
+      "base": null,
+      "high": null,
+      "currency": ""
+    },
+    "sam_range": {
+      "low": null,
+      "base": null,
+      "high": null,
+      "currency": ""
+    },
+    "som_range": {
+      "low": null,
+      "base": null,
+      "high": null,
+      "currency": ""
+    }
+  },
+  "customer_discovery": {
+    "target_roles": [],
+    "interviews_completed": 0,
+    "observed_patterns": [],
+    "contradictory_evidence": [],
+    "unknowns": []
+  },
+  "pricing": {
+    "value_metric_hypothesis": "",
+    "packaging_hypotheses": [],
+    "pricing_evidence": [],
+    "willingness_to_pay_evidence": [],
+    "implementation_fee_hypothesis": "",
+    "recurring_price_hypothesis": "",
+    "price_scope": ""
+  },
+  "economics": {
+    "currency": "",
+    "monthly_revenue_per_customer": null,
+    "monthly_variable_cost_per_customer": null,
+    "monthly_fixed_cost": null,
+    "customer_acquisition_cost": null,
+    "monthly_logo_churn_rate": null,
+    "cost_exclusions": [],
+    "cost_components": []
+  },
+  "customer_roi": {
+    "implementation_cost": null,
+    "annual_recurring_cost": null,
+    "annual_cash_savings": null,
+    "annual_incremental_contribution_profit": null,
+    "annual_expected_loss_reduction": null,
+    "annual_monetized_capacity_value": null,
+    "roi_evidence_and_exclusions": []
+  },
+  "viability": {
+    "ratings": {},
+    "critical_gates": {},
+    "evidence_coverage_pct": null,
+    "recommendation": "validation_required",
+    "decision_rationale": ""
+  },
+  "mvp": {
+    "mandatory_controls": [],
+    "discretionary_features": [],
+    "non_goals": [],
+    "experiments": []
+  },
+  "risks": [],
+  "next_decision": {
+    "decision_owner": "",
+    "next_experiment": "",
+    "owner": "",
+    "due_date": "",
+    "estimated_cost": "",
+    "success_criteria": ""
+  }
+}

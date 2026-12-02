@@ -1,0 +1,2 @@
+UI UX Pro Max integration status: optional upstream engine not installed in this environment.
+The Product Prototype OS adapter and integration guide are included. Live upstream search was not run. Install the upstream project separately if desired; do not treat local design defaults as upstream search results.

@@ -1,0 +1,22 @@
+# Design brief
+
+- Project / version:
+- Domain:
+- Product purpose:
+- Primary user and top task:
+- Buyer / approver / operator (if different):
+- Product surface type:
+- 3–5 ranked design principles:
+- Brand constraints and references:
+- Required themes: Light / Black & White / Dark
+- Target devices and viewport range:
+- Information density:
+- Motion level:
+- Accessibility and language needs:
+- Success metric:
+- Existing design decisions to preserve:
+- Explicitly out of scope:
+- Confirmed facts:
+- Assumptions / inferred values:
+- Open questions:
+- Approval / owner:

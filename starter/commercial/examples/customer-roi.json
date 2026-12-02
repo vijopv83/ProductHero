@@ -1,0 +1,10 @@
+{
+  "currency": "INR",
+  "implementation_cost": 450000,
+  "annual_recurring_cost": 360000,
+  "annual_cash_savings": 900000,
+  "annual_incremental_contribution_profit": 120000,
+  "annual_expected_loss_reduction": 0,
+  "annual_monetized_capacity_value": 0,
+  "notes": "Illustrative values only. Do not include gross revenue or unmonetized staff time as cash benefit. Expected loss reduction must be probability-weighted and evidenced."
+}

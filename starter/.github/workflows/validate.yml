@@ -1,0 +1,17 @@
+name: Validate prototype
+on: [push, pull_request]
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python scripts/generate_design_tokens.py && python tests/test_design_tokens.py && python scripts/ui_quality_check.py site --fail-on critical
+      - run: npm install && npm run build
+      - run: pip install -r requirements-dev.txt && python -m playwright install --with-deps chromium
+      - run: python tests/test_design_tokens.py && python tests/test_workflow.py && python tests/test_design.py && python tests/test_hub.py && python tests/test_design_workbench.py && python tests/test_design_workbench_in_memory.py && python tests/test_ui_quality_check.py

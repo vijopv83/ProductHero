@@ -1,0 +1,32 @@
+{
+  "model": "unit-economics",
+  "scenarios": {
+    "low": {
+      "currency": "INR",
+      "monthly_revenue_per_customer": 8000,
+      "monthly_variable_cost_per_customer": 3500,
+      "monthly_fixed_cost": 500000,
+      "customer_acquisition_cost": 90000,
+      "monthly_logo_churn_rate": 0.035,
+      "notes": "Illustrative downside case only."
+    },
+    "base": {
+      "currency": "INR",
+      "monthly_revenue_per_customer": 12000,
+      "monthly_variable_cost_per_customer": 2800,
+      "monthly_fixed_cost": 420000,
+      "customer_acquisition_cost": 65000,
+      "monthly_logo_churn_rate": 0.02,
+      "notes": "Illustrative base case only."
+    },
+    "high": {
+      "currency": "INR",
+      "monthly_revenue_per_customer": 16000,
+      "monthly_variable_cost_per_customer": 2500,
+      "monthly_fixed_cost": 450000,
+      "customer_acquisition_cost": 45000,
+      "monthly_logo_churn_rate": 0.012,
+      "notes": "Illustrative upside case only."
+    }
+  }
+}

@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> Draft
+    Draft --> Pending: Maker submits valid amount
+    Pending --> Approved: Checker approves
+    Pending --> Rejected: Checker rejects with reason
+    Rejected --> Pending: Maker corrects and resubmits

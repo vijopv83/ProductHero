@@ -1,0 +1,14 @@
+{
+  "name": "product-prototype-os-starter",
+  "private": true,
+  "scripts": {
+    "tokens": "python3 scripts/generate_design_tokens.py",
+    "validate:tokens": "python3 scripts/generate_design_tokens.py --check && python3 scripts/validate_design_tokens.py",
+    "build": "npm run tokens && tailwindcss -i ./src/tailwind.css -o ./site/design/assets/utilities.css --minify",
+    "ui:check": "python3 scripts/ui_quality_check.py site --fail-on critical"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.1.18",
+    "@tailwindcss/cli": "4.1.18"
+  }
+}

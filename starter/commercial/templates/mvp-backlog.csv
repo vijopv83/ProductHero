@@ -1,0 +1,4 @@
+feature_id,feature_name,mandatory_gate,reach_per_period,impact,confidence,effort_person_weeks,dependency,risk_notes,decision,priority_score
+FR-001,Example mandatory audit control,yes,0,0,1,2,,Mandatory control; cannot be traded off,Must,0
+FR-002,Example workflow improvement,no,120,2,0.7,3,FR-001,Validate reach estimate,Should,
+FR-003,Example convenience feature,no,40,1,0.5,2,,Optional,Could,

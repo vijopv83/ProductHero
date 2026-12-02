@@ -1,0 +1,15 @@
+# Change request CR-___
+- User request and desired outcome:
+- Current approved commit / baseline:
+- Confirmed requirements and open questions:
+- Alternatives and recommendation:
+- Impacted features / screens / rules / tests:
+- Unaffected protected features:
+- Explicit non-goals:
+- Deletion or changed acceptance (exact IDs, old/new, approval required):
+- Data, roles, integration and accessibility impacts:
+- Implementation steps and rollback:
+- New and protected regression cases:
+- Risks, owner, estimate range, dependencies:
+- Approval reference and date (do not invent):
+- Outcome and evidence:
