@@ -31,3 +31,11 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - Reviewed version: 2.0.0; commit `04977e15f3dfd6ee4b74c887dac3eb52665d6c92` (2026-12-03 review).
 - MIT license: https://github.com/nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE
 - Independently written ProductHero adapter; no upstream code or assets redistributed. Optional separately installed tool; photographs have individual licenses.
+
+## Impeccable — Paul Bakaus
+
+- Source: https://github.com/pbakaus/impeccable
+- Reviewed package 4.13.1, engine 0.1.35, commit `85d0df9e210df6e5f88db32fd44657a2e34ce9f8` (2026-12-03).
+- Apache-2.0: https://github.com/pbakaus/impeccable/blob/85d0df9e210df6e5f88db32fd44657a2e34ce9f8/LICENSE
+- Third-party notices: https://github.com/pbakaus/impeccable/blob/85d0df9e210df6e5f88db32fd44657a2e34ce9f8/NOTICE.md
+- Original ProductHero adapter; no upstream source, binaries or assets redistributed. Optional execution only with authorization.

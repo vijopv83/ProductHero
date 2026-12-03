@@ -61,6 +61,7 @@ required_artifacts = [
     "evals/aihero-workflow-evals.md",
     "references/taste-skill-integration.md",
     "references/hallmark-integration.md",
+    "references/impeccable-integration.md",
     ".agents/skills/design-taste-frontend/SKILL.md",
     "evals/design-skill-evals.md",
 ]
@@ -118,6 +119,11 @@ hallmark = (ROOT / "references/hallmark-integration.md").read_text(encoding="utf
 for term in ["--scope app", "--scope component", "04977e15f3dfd6ee4b74c887dac3eb52665d6c92", "audit-only", "NOT RUN"]:
     require(term in hallmark, f"Hallmark integration safeguard missing: {term}")
 require("/hallmark" in skill, "Hallmark alias missing")
+
+impeccable = (ROOT / "references/impeccable-integration.md").read_text(encoding="utf-8")
+for term in ["85d0df9e210df6e5f88db32fd44657a2e34ce9f8", "Operate", "NOT RUN/BLOCKED", "--no-hooks", "DO_NOT_TRACK", "Exit 0", "exit 1", "exit 2"]:
+    require(term in impeccable, f"Impeccable safeguard missing: {term}")
+require("/impeccable" in skill, "Impeccable alias missing")
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")

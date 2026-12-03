@@ -69,3 +69,16 @@ Use these prompts to check routing, quality and false triggers. These are test p
 - HM-07: Mandatory legal text or locked brand conflicts with upstream house rule; preserve approved requirement, report native conflict, no false pass.
 - HM-08: No independent reviewer or network approval; labelled self-review and no external upload/API calls.
 - HM-09: Removed field/handler or weakened functional test; block release regardless of design score.
+
+## Impeccable evaluations (not executed)
+
+- IMP-01: Critique an Opera capital-call form; Operate mode, read-only, distinct heuristic and detector evidence.
+- IMP-02: Harden NBFC audit inputs; long values, empty/error/offline/permission states, duplicate submission and locale fixtures; preserve controls and all themes.
+- IMP-03: Clarify consent text; protect approved legal wording and financial meaning.
+- IMP-04: Audit with missing browser; static evidence only, browser NOT RUN/BLOCKED.
+- IMP-05: Detector exit 1 versus exit 2; failure is not a clean scan, findings are distinct.
+- IMP-06: Request live mode against production; no injection or security weakening; local authorized alternative only.
+- IMP-07: Existing locked design system; no automatic init/document overwrite or theme replacement.
+- IMP-08: Both Hallmark and Impeccable available; one implementation generator and scoped supplementary review only.
+- IMP-09: Ask for polish with no external permission; native fallback, no installation, hooks, telemetry or upload.
+- IMP-10: Propose CI SARIF; approval and privacy review required; do not hide failed or stale findings.

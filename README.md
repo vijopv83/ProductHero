@@ -14,7 +14,7 @@ ProductHero is a reusable AI product-development skill for product owners, produ
 | Requirements | Produce BRD, PRD, SRS, business rules, user stories, acceptance criteria, role matrices and field dictionaries. |
 | Project planning | Define scope, dependencies, milestones, risks, decisions and approval gates. |
 | UX and design | Develop product-specific design systems, wireframes, screen inventories, interaction states and reusable components. |
-| Design specialists | Optional Taste Skill for public websites; Hallmark for scoped application/component critique and public-page alternatives. ProductHero retains design authority and release gates. |
+| Design specialists | Optional Taste Skill for public websites; Hallmark for scoped application/component critique; Impeccable for targeted UX improvement, audit and hardening. ProductHero retains design authority and release gates. |
 | Interactive prototyping | Build static HTML5, locally compiled Tailwind CSS and vanilla JavaScript walkthroughs with synthetic data and simulated roles. |
 | Existing product improvement | Inspect existing HTML or repositories, protect approved functionality and implement scoped changes. |
 | Quality assurance | Generate test plans, test cases, requirements traceability matrices (RTM), role-based scenarios and regression checks. |
@@ -83,6 +83,7 @@ Use the following as prompt prefixes. They are conversational aliases, not autom
 | Design screens and components | `/design`, `/shape`, `/redesign`, `/critique`, `/unhappy`, `/polish` |
 | Public-facing websites and landing pages | `/taste`, `$design-taste-frontend` |
 | Scoped design audit, polish or explicitly requested Hallmark build | `/hallmark` |
+| Targeted UX critique, technical audit and hardening | `/impeccable` |
 | Test an uncertain design or rule | `/experiment` |
 | Build a durable prototype | `/prototype`, `/craft`, `/build` |
 | Improve an existing product | `/improve` |
@@ -115,3 +116,5 @@ Start with [SKILL.md](SKILL.md). Explore [workflow guides](workflows/), [special
 ProductHero provides methods, templates, calculators and testing tools. Its simulations do not establish production security, regulatory compliance, actual customer demand or release readiness. Validate these independently. See [attribution](ATTRIBUTION.md) for external references and the [license](LICENSE) for repository licensing.
 
 For Hallmark setup, scope selection and audit-only usage, see [Hallmark integration](references/hallmark-integration.md). External tools are optional and must be authorized before execution.
+
+See [Impeccable integration](references/impeccable-integration.md) for surface modes, command scope, optional pinned tooling and privacy safeguards.

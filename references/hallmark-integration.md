@@ -10,6 +10,7 @@ Reviewed 2026-12-03: [Hallmark v2.0.0](https://github.com/nutlope/hallmark/tree/
 | Explicit Hallmark audit of a dashboard, operational screen or portal | ProductHero plus Hallmark `--scope app`, audit-only unless separately authorized. |
 | Explicit Hallmark work on an individual control | ProductHero plus `--scope component`; preserve the component contract and applicable states. |
 | Public company/product/landing page | Taste Skill by default when using a specialist; Hallmark is an alternative if explicitly requested. |
+| Explicit targeted UX improvement, technical audit, hardening or live variant request | ProductHero plus [Impeccable](impeccable-integration.md), subject to its scope and authorization. |
 | Ordinary change to an existing design | Stay in the project's system; no unsolicited external generator or theme replacement. |
 
 Select one generator for a surface; do not let competing theme systems overwrite one another. A supplementary read-only critique is permissible when requested and compatible. `/hallmark` is a ProductHero conversational alias, not an assurance that an upstream skill is installed. In Codex send a natural-language request to ProductHero; invoke the upstream `$hallmark` only when deliberately using the separately installed skill. For an existing design, explicitly name Hallmark and the requested depth (audit, polish, restyle or full redesign). A live public URL without editable source can only be audited.

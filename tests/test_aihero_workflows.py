@@ -88,6 +88,14 @@ class WorkflowPackageTests(unittest.TestCase):
         for case in range(1, 10):
             self.assertIn(f"HM-{case:02}", self.read("evals/design-skill-evals.md"))
 
+    def test_impeccable_scope_and_evidence(self):
+        reference = self.read("references/impeccable-integration.md")
+        for term in ["Operate", "Read-only", "NOT RUN/BLOCKED", "--no-hooks", "DO_NOT_TRACK", "exit 1", "exit 2", "One implementation generator"]:
+            self.assertIn(term, reference)
+        self.assertIn("/impeccable", self.read("SKILL.md"))
+        for case in range(1, 11):
+            self.assertIn(f"IMP-{case:02}", self.read("evals/design-skill-evals.md"))
+
     def test_evaluation_cases_cover_all_nine_patterns(self):
         text = self.read("evals/aihero-workflow-evals.md")
         for case in [f"AH-{i:02d}" for i in range(1, 13)]:
