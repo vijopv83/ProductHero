@@ -84,6 +84,6 @@ Marketing landing pages may use a five-part scaffold (hero, proof, features, pri
 
 Maintain `design-system/brief.md`, `MASTER.md`, `tokens.json`, generated `tokens.css`, `components.md`, `decisions.md`, `preview.html`, `pages/<page>.md`, and `specs/<surface>.md`. The project master is the source of truth. Page overrides may add only justified differences and must not silently fork global tokens.
 
-## Specialist selection
+## Native design routing
 
-Follow [Hallmark integration and specialist routing](hallmark-integration.md). ProductHero remains the design authority for internal apps. Apply transferable Hallmark review principles to app/component work, but use its external lint only within the corresponding scope; public-page styling is opt-in. Do not run both specialists' generators against the same surface.
+Follow [native design studio](native-design.md) and [local design directions](design-directions-catalog.md). ProductHero is the design authority across website, application and component scopes. Select one direction and preserve the approved design master. No separate skill invocation.

@@ -54,7 +54,7 @@ Use `pages/` only for justified differences. Page overrides inherit this master 
 
 ## Research provenance
 
-This starter's visual rules are local enterprise defaults, not an upstream UI UX Pro Max search result. For a new real project, run the optional design intelligence process described in `../../references/ui-ux-pro-max-integration.md` when available, then record queries, evidence and approved changes in `decisions.md`.
+This starter's visual rules are local enterprise defaults. For a new project, use ProductHero's native design direction catalogue and record task fit, evidence and approved changes in decisions.md.
 
 
 ## Design engineering controls

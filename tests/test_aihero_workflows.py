@@ -72,29 +72,12 @@ class WorkflowPackageTests(unittest.TestCase):
         self.assertIn("progressive disclosure", text)
         self.assertIn("no required capability, safety rule or acceptance condition has been removed", text)
 
-    def test_taste_skill_routes_public_sites_and_protects_internal_apps(self):
-        workflow = self.read("workflows/10-design-taste-frontend.md").lower()
-        bridge = self.read(".agents/skills/design-taste-frontend/SKILL.md")
-        self.assertIn("public-facing", workflow)
-        self.assertIn("internal operational", workflow)
-        self.assertIn("vendor/taste-skill/skills/taste-skill/SKILL.md", bridge)
-        self.assertIn("do not apply", workflow)
-
-    def test_hallmark_scope_and_preservation(self):
-        reference = self.read("references/hallmark-integration.md")
-        for term in ["--scope app", "--scope component", "audit-only", "NOT RUN", "no changes to product source", "Select one generator"]:
+    def test_native_design_scope_and_evidence(self):
+        reference = self.read("references/native-design.md")
+        for term in ["Persuade", "Operate", "Read", "Experience", "No external design skill", "Mandatory", "no source edits"]:
             self.assertIn(term, reference)
-        self.assertIn("/hallmark", self.read("SKILL.md"))
-        for case in range(1, 10):
-            self.assertIn(f"HM-{case:02}", self.read("evals/design-skill-evals.md"))
-
-    def test_impeccable_scope_and_evidence(self):
-        reference = self.read("references/impeccable-integration.md")
-        for term in ["Operate", "Read-only", "NOT RUN/BLOCKED", "--no-hooks", "DO_NOT_TRACK", "exit 1", "exit 2", "One implementation generator"]:
-            self.assertIn(term, reference)
-        self.assertIn("/impeccable", self.read("SKILL.md"))
         for case in range(1, 11):
-            self.assertIn(f"IMP-{case:02}", self.read("evals/design-skill-evals.md"))
+            self.assertIn(f"ND-{case:02}", self.read("evals/design-skill-evals.md"))
 
     def test_evaluation_cases_cover_all_nine_patterns(self):
         text = self.read("evals/aihero-workflow-evals.md")

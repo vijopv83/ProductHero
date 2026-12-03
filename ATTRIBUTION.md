@@ -17,25 +17,10 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - Product Prototype OS implements independently written workflows and templates. No upstream skill source code or text is redistributed.
 
 
-## Taste Skill — Leonxlnx
+## Native design studio — reference research
 
-- Source: https://github.com/Leonxlnx/taste-skill
-- Integrated release: **2.5.1**, pinned to commit `952435f63acece7d2fcb4b4d3c1786c1c43603e0`.
-- License: **MIT**. The upstream repository and its `LICENSE` file are retained as the optional Git submodule at `vendor/taste-skill`.
-- The ProductHero routing workflow and Codex bridge are original adapter documentation. Upstream skill files are not modified; keep upstream notices and license with the submodule.
-- Use the specialist for public-facing websites and marketing pages. ProductHero's own enterprise/BFSI design rules remain authoritative for operational applications.
-
-## Hallmark — Nutlope / Hallmark contributors
-
-- Source: https://github.com/nutlope/hallmark
-- Reviewed version: 2.0.0; commit `04977e15f3dfd6ee4b74c887dac3eb52665d6c92` (2026-12-03 review).
-- MIT license: https://github.com/nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE
-- Independently written ProductHero adapter; no upstream code or assets redistributed. Optional separately installed tool; photographs have individual licenses.
-
-## Impeccable — Paul Bakaus
-
-- Source: https://github.com/pbakaus/impeccable
-- Reviewed package 4.13.1, engine 0.1.35, commit `85d0df9e210df6e5f88db32fd44657a2e34ce9f8` (2026-12-03).
-- Apache-2.0: https://github.com/pbakaus/impeccable/blob/85d0df9e210df6e5f88db32fd44657a2e34ce9f8/LICENSE
-- Third-party notices: https://github.com/pbakaus/impeccable/blob/85d0df9e210df6e5f88db32fd44657a2e34ce9f8/NOTICE.md
-- Original ProductHero adapter; no upstream source, binaries or assets redistributed. Optional execution only with authorization.
+- Taste Skill 2.5.1, https://github.com/Leonxlnx/taste-skill (MIT), reviewed commit `952435f63acece7d2fcb4b4d3c1786c1c43603e0`: website craft concepts.
+- Hallmark 2.0.0, https://github.com/nutlope/hallmark (MIT), reviewed commit `04977e15f3dfd6ee4b74c887dac3eb52665d6c92`: scoped design, tiered checks and preservation concepts.
+- Impeccable 4.13.1, https://github.com/pbakaus/impeccable (Apache-2.0), reviewed commit `85d0df9e210df6e5f88db32fd44657a2e34ce9f8`: interface modes, refinement and audit concepts.
+- UI UX Pro Max, https://github.com/nextlevelbuilder/ui-ux-pro-max-skill: domain-aware design selection concepts.
+- These are research references only. ProductHero's native playbooks, catalogue and scanner wrapper are independently authored; no third-party skill source, catalogue, engine, assets, binary, hooks or runtime dependency is bundled or required. Upstream attribution remains for traceability, not installation.

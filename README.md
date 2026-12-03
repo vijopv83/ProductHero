@@ -14,7 +14,7 @@ ProductHero is a reusable AI product-development skill for product owners, produ
 | Requirements | Produce BRD, PRD, SRS, business rules, user stories, acceptance criteria, role matrices and field dictionaries. |
 | Project planning | Define scope, dependencies, milestones, risks, decisions and approval gates. |
 | UX and design | Develop product-specific design systems, wireframes, screen inventories, interaction states and reusable components. |
-| Design specialists | Optional Taste Skill for public websites; Hallmark for scoped application/component critique; Impeccable for targeted UX improvement, audit and hardening. ProductHero retains design authority and release gates. |
+| Native design studio | Website composition, application/component design, design directions, UX critique, technical audit, hardening, responsive refinement and local static checks; no external skill required. |
 | Interactive prototyping | Build static HTML5, locally compiled Tailwind CSS and vanilla JavaScript walkthroughs with synthetic data and simulated roles. |
 | Existing product improvement | Inspect existing HTML or repositories, protect approved functionality and implement scoped changes. |
 | Quality assurance | Generate test plans, test cases, requirements traceability matrices (RTM), role-based scenarios and regression checks. |
@@ -61,10 +61,9 @@ Clone the skill repository locally:
 ```bash
 git clone https://github.com/vijopv83/ProductHero.git
 cd ProductHero
-git submodule update --init vendor/taste-skill
 ```
 
-Open your product repository and instruct the agent to read ProductHero's `SKILL.md` and relevant references. The optional Taste Skill is pinned as a submodule at `vendor/taste-skill`; initialize it with the command above when building public-facing websites. The Codex bridge is `.agents/skills/design-taste-frontend/SKILL.md`; invoke `$design-taste-frontend` or use `/taste`. Internal operational screens remain governed by ProductHero's native design rules. Keep the product's `AGENTS.md`, requirements, decisions, tests and design system in its own repository.
+Use ProductHero as a standalone skill. For Codex, clone the entire skill folder into `~/.agents/skills/producthero` (or `<project>/.agents/skills/producthero` for project scope); retain its references, scripts and starter. Invoke `$producthero` or ask in natural language. Remove or disable the previous `product-prototype-os` installation to avoid duplicate routing. No external skills, submodules, hooks or design-engine installations. Keep the target project's AGENTS.md, requirements, decisions, tests and design master in its own repository. Ordinary language/runtime/build/browser prerequisites still apply when executing those checks.
 
 For a new static prototype, use [starter/](starter/) as the starting scaffold. For an existing application, inspect and protect its baseline rather than replacing it with starter code.
 
@@ -81,9 +80,10 @@ Use the following as prompt prefixes. They are conversational aliases, not autom
 | Assess commercial viability | `/viability`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/prioritize` |
 | Import an existing application | `/import` |
 | Design screens and components | `/design`, `/shape`, `/redesign`, `/critique`, `/unhappy`, `/polish` |
-| Public-facing websites and landing pages | `/taste`, `$design-taste-frontend` |
-| Scoped design audit, polish or explicitly requested Hallmark build | `/hallmark` |
-| Targeted UX critique, technical audit and hardening | `/impeccable` |
+| Public-facing websites and landing pages | `/website` |
+| Design directions and local alternatives | `/design-directions`, `/variants` |
+| Technical UX audit and hardening | `/ui-audit`, `/harden` |
+| Targeted refinements | `/clarify`, `/layout`, `/distill`, `/typeset`, `/adapt`, `/optimize`, `/onboard`, `/polish` |
 | Test an uncertain design or rule | `/experiment` |
 | Build a durable prototype | `/prototype`, `/craft`, `/build` |
 | Improve an existing product | `/improve` |
@@ -115,6 +115,6 @@ Start with [SKILL.md](SKILL.md). Explore [workflow guides](workflows/), [special
 
 ProductHero provides methods, templates, calculators and testing tools. Its simulations do not establish production security, regulatory compliance, actual customer demand or release readiness. Validate these independently. See [attribution](ATTRIBUTION.md) for external references and the [license](LICENSE) for repository licensing.
 
-For Hallmark setup, scope selection and audit-only usage, see [Hallmark integration](references/hallmark-integration.md). External tools are optional and must be authorized before execution.
 
-See [Impeccable integration](references/impeccable-integration.md) for surface modes, command scope, optional pinned tooling and privacy safeguards.
+
+Native design: [design studio](references/native-design.md), [design directions](references/design-directions-catalog.md). Run `python3 scripts/design_scan.py /path/to/site --json` for local static evidence. Static checks are not a substitute for browser regression or accessibility testing.

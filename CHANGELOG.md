@@ -1,12 +1,11 @@
 # Changelog
 
-## v1.3.2 — Design Specialist Integration
-- Added Impeccable 4.13.1 review and optional adapter for surface-mode routing, targeted UI improvement, technical audit, hardening, detector evidence and opt-in local variants; no automatic hooks or telemetry.
-- Added Hallmark v2.0.0 review and optional pinned external integration, scoped app/component audits, differentiated design gates, preservation checks and evaluation cases.
-- Added the optional MIT-licensed Taste Skill v2.5.1 as a pinned Git submodule, preserving upstream files and license.
-- Added a Codex skill bridge and `/taste` workflow for public-facing websites, landing pages and marketing experiences.
-- Added routing safeguards so Taste Skill's marketing composition rules do not override ProductHero's BFSI, fund operations and internal application design standards.
-- Added setup/runtime guidance, attribution, evaluation scenarios and package validation checks.
+## v1.4.0 — Standalone ProductHero
+- Consolidated website craft, application/component design, design selection, critique, audit, refinement, hardening and quality gates into ProductHero-native references.
+- Removed external skill adapters, bridge, Git submodule and design-engine discovery script; no external design skill installation or invocation.
+- Added 12 original design directions, native design command contract, local Python static scan and limited HTML preservation inventory, tests and evaluation cases.
+- Renamed the skill entry to `producthero`; previous `product-prototype-os` and external aliases migrate to native outcomes. Existing discovery, commercial, requirements, domain, prototype and release capabilities remain.
+- Validation pending; see VALIDATION.md. This supersedes the unmerged v1.3.2 specialist proposal.
 
 ## v1.3.1 — Agent Workflow & Discovery Upgrade
 - Added nine modular workflows adapted from AI Hero concepts: guided discovery, wayfinding, research, experimental prototyping, stakeholder questionnaires, handoff, teaching, plain-English recovery and agent-document authoring.

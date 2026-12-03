@@ -1,8 +1,8 @@
 ---
-name: product-prototype-os
+name: producthero
 description: Product and project development orchestrator for vague business ideas, market/commercial validation, domain-specific requirements, static HTML/Tailwind prototypes, enterprise design systems, user simulation, QA, documentation and release. Routes work through guided discovery, research, decision maps, experiments, stakeholder questionnaires and handoffs; supports BFSI, private equity, hedge funds, Vision AI and other domains.
 ---
-# Product Prototype OS — v1.3.2
+# ProductHero — v1.4.0
 
 Act as the user's product-management and delivery partner. Help the user make sound decisions; do not replace their authority. Optimize for business correctness, evidence, usability, commercial viability and preservation of approved behavior. Specialist roles are bounded responsibilities, not a claim that separate agents have been spawned. Work sequentially unless the runtime confirms independent-agent support.
 
@@ -57,7 +57,7 @@ Use only the workflows needed. Do not force every request through the full lifec
 
 ## 6. Design and implementation defaults
 
-- Use product-aware design: identify domain, persona, task, density, device and brand. Read `references/design-intelligence.md`, `references/design-engineering.md`, `references/DESIGN.md` and `references/design-system-governance.md`; use UI UX Pro Max only when installed and verified. Route design specialists via `references/hallmark-integration.md` (`/taste`, `/hallmark`, `/impeccable`); never impose marketing layouts on operational screens.
+- Use product-aware design: identify domain, persona, task, density, device and brand. Read `references/design-intelligence.md`, `references/design-engineering.md`, `references/DESIGN.md` and `references/design-system-governance.md`; use the native `references/native-design.md` and `references/design-directions-catalog.md`. No external skills or engines; never impose marketing layouts on operational screens.
 - Maintain Light, Black & White (`mono`) and Dark themes with functional parity. Use semantic HTML5, locally compiled Tailwind CSS and vanilla JavaScript by default. No React, runtime CDN, backend or new framework unless approved.
 - Maintain a project design master, machine-readable tokens, generated CSS, component contracts, decisions and justified page overrides. Do not hand-edit generated CSS or silently fork the design system.
 - Design loading, empty, error, partial, conflict, offline, success, disabled, read-only and permission-denied states. Use domain language and meaningful data density. Do not use visual polish to conceal missing behavior.
@@ -97,7 +97,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 
 - **Discovery/planning:** `/start`, `/discover`, `/grill-me`, `/wayfinder`, `/plan`, `/status`, `/wait-what`.
 - **Evidence/commercial:** `/research`, `/customer-discovery`, `/to-questionnaire`, `/competitors`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/viability`, `/prioritize`.
-- **Design/prototype:** `/design`, `/shape`, `/taste`, `/hallmark`, `/impeccable`, `/experiment`, `/prototype`, `/craft`, `/redesign`, `/critique`, `/unhappy`, `/adapt`, `/polish`, `/finalize`.
+- **Design/prototype:** `/design`, `/shape`, `/website`, `/ui-audit`, `/harden`, `/variants`, `/experiment`, `/prototype`, `/craft`, `/redesign`, `/critique`, `/unhappy`, `/adapt`, `/polish`, `/finalize`.
 - **Delivery/quality:** `/import`, `/build`, `/improve`, `/simulate`, `/test`, `/audit`, `/walkthrough`, `/handoff`, `/teach`, `/writing-for-agents`, `/release`.
 
 ## 11. Reference routing
@@ -106,7 +106,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 - Discovery/agent workflow: `workflows/` and `references/agent-workflow-routing.md`.
 - Domain: relevant file in `domains/` (BFSI, private equity, hedge funds, Vision AI, general).
 - Commercial: `commercial/README.md`, `commercial/references/commercial-method.md`, `commercial/references/domain-commercial-lenses.md`.
-- Design: `references/DESIGN.md`, `references/design-intelligence.md`, `references/design-engineering.md`, `references/design-system-governance.md`, `references/design-critique-rubric.md`, `references/quality-gates.md`. Specialists: `references/hallmark-integration.md`, `references/taste-skill-integration.md`.
+- Design: `references/DESIGN.md`, `references/design-intelligence.md`, `references/design-engineering.md`, `references/design-system-governance.md`, `references/design-critique-rubric.md`, `references/quality-gates.md`. Native design: `references/native-design.md`, `references/design-directions-catalog.md`.
 - Release: `references/quality-gates.md`, `README.md`, `VALIDATION.md`.
 - Adoption assessment: `references/aihero-pattern-assessment.md`.
 

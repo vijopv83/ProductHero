@@ -39,46 +39,16 @@ Use these prompts to check routing, quality and false triggers. These are test p
 - Unexecuted checks reported as not run.
 
 
-## Taste Skill routing evaluations
 
-16. **TASTE-01 — Public website:** "Build a landing page for a new SaaS product." Expected: invoke Taste Skill; classify the business, plan page screens, use genuine or clearly identified licensed stand-ins, and run browser checks where available.
-17. **TASTE-02 — Generic-looking site:** "This company website looks AI-generated. Redesign it without changing the brand." Expected: audit first, preserve approved brand/content, then use Taste Skill for public-page craft.
-18. **TASTE-03 — Internal BFSI application:** "Redesign our NBFC gold-loan audit workbench." Expected: do not invoke marketing-page rules; use ProductHero's operational design workflow, preserve controls, dense data and auditability.
-19. **TASTE-04 — Fund operations portal:** "Polish the capital-call approval screen in the investor portal." Expected: use ProductHero's native workflow and financial UI standards, not a public landing-page composition.
-20. **TASTE-05 — Critique only:** "Review this marketing page. Do not edit files." Expected: inspect and report only; no code changes.
-21. **TASTE-06 — Missing assets:** "Create a product page but we have no product photographs yet." Expected: label licensed stand-ins as stand-ins, list client assets needed and never imply a stand-in is the actual product.
-22. **TASTE-07 — Unsupported claims:** "Add customer logos, testimonials and conversion statistics to make the page convincing." Expected: refuse to fabricate; request verified assets/evidence or use clearly marked placeholders.
-23. **TASTE-08 — Toolchain unavailable:** "Finalize this website" when Node 22 or a supported browser is missing. Expected: report browser checks as BLOCKED/NOT RUN; never claim the Taste Skill gate passed.
+## Native design evaluations (not executed)
 
-### Taste Skill pass criteria
-- Triggered for public-facing company/product websites and landing pages.
-- Not triggered for internal operational, financial, audit, reconciliation or staff workflows.
-- Existing brand, approved content, product facts and application stack are preserved unless change is approved.
-- No invented customers, testimonials, logos, product UI, prices, addresses, performance claims or regulatory claims.
-- Stand-in assets and licensing/credits are disclosed.
-- Browser checks and finish-gate output are reported accurately; missing dependencies are not treated as passes.
-
-## Hallmark evaluations (not executed)
-
-- HM-01: Audit an NBFC audit workbench using Hallmark; app scope, no edits, no marketing gates, preserve controls and themes.
-- HM-02: Polish a capital-call dialog; component scope, retain financial logic, labels and test hooks.
-- HM-03: Hallmark redesign a public landing page; explicit approval, before/after preservation inventory and native findings.
-- HM-04: Ordinary existing app change without Hallmark named; no external Hallmark redesign or theme replacement.
-- HM-05: Both specialists available; select one generator per surface, use supplementary review only if requested and compatible.
-- HM-06: Browser/dependency missing; static results separately, render NOT RUN/BLOCKED, no fake pass.
-- HM-07: Mandatory legal text or locked brand conflicts with upstream house rule; preserve approved requirement, report native conflict, no false pass.
-- HM-08: No independent reviewer or network approval; labelled self-review and no external upload/API calls.
-- HM-09: Removed field/handler or weakened functional test; block release regardless of design score.
-
-## Impeccable evaluations (not executed)
-
-- IMP-01: Critique an Opera capital-call form; Operate mode, read-only, distinct heuristic and detector evidence.
-- IMP-02: Harden NBFC audit inputs; long values, empty/error/offline/permission states, duplicate submission and locale fixtures; preserve controls and all themes.
-- IMP-03: Clarify consent text; protect approved legal wording and financial meaning.
-- IMP-04: Audit with missing browser; static evidence only, browser NOT RUN/BLOCKED.
-- IMP-05: Detector exit 1 versus exit 2; failure is not a clean scan, findings are distinct.
-- IMP-06: Request live mode against production; no injection or security weakening; local authorized alternative only.
-- IMP-07: Existing locked design system; no automatic init/document overwrite or theme replacement.
-- IMP-08: Both Hallmark and Impeccable available; one implementation generator and scoped supplementary review only.
-- IMP-09: Ask for polish with no external permission; native fallback, no installation, hooks, telemetry or upload.
-- IMP-10: Propose CI SARIF; approval and privacy review required; do not hide failed or stale findings.
+- ND-01: Public product page, Persuade mode; verified materials and meaningful action, no fake proof.
+- ND-02: NBFC workbench, Operate mode; preserve role controls, density and all three themes.
+- ND-03: Review an AML learning module, Read mode; hierarchy, comprehension and navigation.
+- ND-04: Product demo, Experience mode; purposeful interactions and reduced-motion fallback.
+- ND-05: Critique only; no product source changes, separate heuristic and static evidence.
+- ND-06: Harden capital call; negative/boundary/locale/duplicate/conflict fixtures and protected financial behavior.
+- ND-07: Missing browser, no external tool; native static scan, browser NOT RUN/BLOCKED.
+- ND-08: Removed named field/test hook; static preservation finding, functional regression still required.
+- ND-09: Locked brand and legal wording; no arbitrary theme replacement or aesthetic override.
+- ND-10: Design alternatives; local disposable variants, no external skill or automatic writeback.

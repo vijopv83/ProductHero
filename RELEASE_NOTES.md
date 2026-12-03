@@ -1,27 +1,10 @@
-# Product Prototype OS v1.3.1 — Agent Workflow & Discovery Upgrade
+# ProductHero v1.4.0 — Standalone skill (draft)
 
-## Added
-- Guided decision interviews (`/grill-me`) with dependency-ordered questions and explicit routing for unknowns.
-- Multi-session decision mapping (`/wayfinder`) with destination, decisions, fog, out-of-scope and decision-ticket types.
-- Bounded primary-source research (`/research`) with citations, freshness, stop conditions and delegation recursion guard.
-- Separate disposable `/experiment` and durable stakeholder `/prototype` tracks.
-- Targeted stakeholder questionnaires (`/to-questionnaire`).
-- Portable context transfer (`/handoff`) with secret redaction and canonical references.
-- Persistent manager/product learning workspace (`/teach`).
-- User-triggered plain-English recovery (`/wait-what`).
-- Agent-document quality workflow (`/writing-for-agents`) with progressive disclosure and no-op pruning.
-- Templates, starter workspace folders and 12 behavioral evaluation scenarios.
+One canonical skill, named `producthero`, with native product discovery, commercial intelligence, requirements, design, prototyping, testing and delivery workflows. Supersedes the unmerged v1.3.2 proposal.
 
-## Changed
-- Refactored master `SKILL.md` into a lighter workflow router; detailed commercial, design and domain methods remain in task-specific references.
-- Added routing guidance to prevent over-questioning, unbounded research, nested delegation, prototype-track confusion and redundant handoffs.
+- Native design studio supports Persuade, Operate, Read and Experience modes, page/app/component scope, 12 original design directions, targeted refinement, audit, hardening, local alternatives and quality gates.
+- Local standard-library Python static scan wraps ProductHero's existing hygiene scanner and adds explicit scan-error handling and selected HTML preservation snapshots/comparison. Browser and functional validation remain separate.
+- Removed external design skill adapters, Git submodule, bridge and engine-discovery script. Third-party projects are research/attribution only.
+- Preserved existing product/domain/commercial workflows, templates, calculators, starter, design tokens, protected features and release safeguards.
 
-## Preserved
-- v1.3 commercial intelligence, calculators and evidence gates.
-- BFSI, private equity, hedge funds, Vision AI and general domain packs.
-- v1.1/v1.2 design intelligence, Light/Black & White/Dark themes, HTML/Tailwind/vanilla JS prototype stack.
-- Existing feature baselines, document generation, test suites and release safeguards.
-
-## Not claimed
-- No automatic independent-agent spawning is assumed.
-- No live GitHub issue creation, human interviews, browser deployment or external research delegation is claimed unless separately executed and verified.
+This is capability consolidation, not a clone of third-party code, theme/asset catalogues, detector rule sets, browser overlays or CI integrations. No external skill installation or invocation is necessary. Python, a coding agent, a project build environment, and a browser may be needed for their respective tasks. Native tool and browser execution are not established by repository structure alone. See VALIDATION.md.

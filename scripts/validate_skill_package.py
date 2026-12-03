@@ -16,8 +16,8 @@ def require(condition: bool, message: str) -> None:
 
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
-require(skill.startswith("---\nname: product-prototype-os\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.3.2" in skill, "SKILL.md version marker missing")
+require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
+require("v1.4.0" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -30,7 +30,6 @@ workflow_files = {
     "teach": "07-teach.md",
     "wait-what": "08-wait-what.md",
     "writing-for-agents": "09-writing-for-agents.md",
-    "taste": "10-design-taste-frontend.md",
 }
 for command, filename in workflow_files.items():
     path = ROOT / "workflows" / filename
@@ -59,11 +58,11 @@ required_artifacts = [
     "starter/learning/README.md",
     "starter/decisions/ADR-template.md",
     "evals/aihero-workflow-evals.md",
-    "references/taste-skill-integration.md",
-    "references/hallmark-integration.md",
-    "references/impeccable-integration.md",
-    ".agents/skills/design-taste-frontend/SKILL.md",
     "evals/design-skill-evals.md",
+    "references/native-design.md",
+    "references/design-directions-catalog.md",
+    "scripts/design_scan.py",
+    "tests/test_native_design.py",
 ]
 for rel in required_artifacts:
     require((ROOT / rel).is_file(), f"Missing required artifact: {rel}")
@@ -102,28 +101,13 @@ writing = (ROOT / "workflows/09-writing-for-agents.md").read_text(encoding="utf-
 for term in ["progressive disclosure", "no-op test", "context load", "cognitive load"]:
     require(term in writing.lower(), f"Agent-writing principle missing: {term}")
 
-gitmodules_path = ROOT / ".gitmodules"
-gitmodules = gitmodules_path.read_text(encoding="utf-8") if gitmodules_path.exists() else ""
-require('path = vendor/taste-skill' in gitmodules and
-        'url = https://github.com/Leonxlnx/taste-skill.git' in gitmodules,
-        "Taste Skill submodule pin missing")
-taste_bridge = (ROOT / ".agents/skills/design-taste-frontend/SKILL.md").read_text(encoding="utf-8")
-require("name: design-taste-frontend" in taste_bridge and
-        "vendor/taste-skill/skills/taste-skill/SKILL.md" in taste_bridge,
-        "Taste Skill Codex bridge is incomplete")
-taste_workflow = (ROOT / "workflows/10-design-taste-frontend.md").read_text(encoding="utf-8").lower()
-for term in ["public-facing", "internal operational", "node 22", "gate:"]:
-    require(term in taste_workflow, f"Taste Skill workflow safeguard missing: {term}")
-
-hallmark = (ROOT / "references/hallmark-integration.md").read_text(encoding="utf-8")
-for term in ["--scope app", "--scope component", "04977e15f3dfd6ee4b74c887dac3eb52665d6c92", "audit-only", "NOT RUN"]:
-    require(term in hallmark, f"Hallmark integration safeguard missing: {term}")
-require("/hallmark" in skill, "Hallmark alias missing")
-
-impeccable = (ROOT / "references/impeccable-integration.md").read_text(encoding="utf-8")
-for term in ["85d0df9e210df6e5f88db32fd44657a2e34ce9f8", "Operate", "NOT RUN/BLOCKED", "--no-hooks", "DO_NOT_TRACK", "Exit 0", "exit 1", "exit 2"]:
-    require(term in impeccable, f"Impeccable safeguard missing: {term}")
-require("/impeccable" in skill, "Impeccable alias missing")
+native = (ROOT / "references/native-design.md").read_text(encoding="utf-8")
+for term in ["Persuade", "Operate", "Read", "Experience", "Mandatory", "scripts/design_scan.py", "No external design skill"]:
+    require(term in native, f"Native design capability missing: {term}")
+for rel in [".gitmodules", "vendor/taste-skill", ".agents/skills/design-taste-frontend", "scripts/run_uiux_search.py", "references/ui-ux-pro-max-integration.md", "references/taste-skill-integration.md", "references/hallmark-integration.md", "references/impeccable-integration.md", "workflows/10-design-taste-frontend.md"]:
+    require(not (ROOT / rel).exists(), f"Retired external skill integration remains: {rel}")
+for term in ["/website", "/ui-audit", "/harden", "/variants"]:
+    require(term in skill, f"Native design alias missing: {term}")
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")
