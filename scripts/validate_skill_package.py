@@ -60,6 +60,7 @@ required_artifacts = [
     "starter/decisions/ADR-template.md",
     "evals/aihero-workflow-evals.md",
     "references/taste-skill-integration.md",
+    "references/hallmark-integration.md",
     ".agents/skills/design-taste-frontend/SKILL.md",
     "evals/design-skill-evals.md",
 ]
@@ -112,6 +113,11 @@ require("name: design-taste-frontend" in taste_bridge and
 taste_workflow = (ROOT / "workflows/10-design-taste-frontend.md").read_text(encoding="utf-8").lower()
 for term in ["public-facing", "internal operational", "node 22", "gate:"]:
     require(term in taste_workflow, f"Taste Skill workflow safeguard missing: {term}")
+
+hallmark = (ROOT / "references/hallmark-integration.md").read_text(encoding="utf-8")
+for term in ["--scope app", "--scope component", "04977e15f3dfd6ee4b74c887dac3eb52665d6c92", "audit-only", "NOT RUN"]:
+    require(term in hallmark, f"Hallmark integration safeguard missing: {term}")
+require("/hallmark" in skill, "Hallmark alias missing")
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")

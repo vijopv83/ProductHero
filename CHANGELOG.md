@@ -1,6 +1,7 @@
 # Changelog
 
-## v1.3.2 — Taste Skill Frontend Integration
+## v1.3.2 — Design Specialist Integration
+- Added Hallmark v2.0.0 review and optional pinned external integration, scoped app/component audits, differentiated design gates, preservation checks and evaluation cases.
 - Added the optional MIT-licensed Taste Skill v2.5.1 as a pinned Git submodule, preserving upstream files and license.
 - Added a Codex skill bridge and `/taste` workflow for public-facing websites, landing pages and marketing experiences.
 - Added routing safeguards so Taste Skill's marketing composition rules do not override ProductHero's BFSI, fund operations and internal application design standards.

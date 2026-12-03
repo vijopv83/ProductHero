@@ -57,7 +57,7 @@ Use only the workflows needed. Do not force every request through the full lifec
 
 ## 6. Design and implementation defaults
 
-- Use product-aware design: identify domain, persona, task, density, device and brand. Read `references/design-intelligence.md`, `references/design-engineering.md`, `references/DESIGN.md` and `references/design-system-governance.md`; use UI UX Pro Max only when installed and verified. For public websites, use `/taste` and `workflows/10-design-taste-frontend.md`; do not apply marketing layouts to internal operational screens.
+- Use product-aware design: identify domain, persona, task, density, device and brand. Read `references/design-intelligence.md`, `references/design-engineering.md`, `references/DESIGN.md` and `references/design-system-governance.md`; use UI UX Pro Max only when installed and verified. Route design specialists via `references/hallmark-integration.md` (`/taste`, `/hallmark`); never impose marketing layouts on operational screens.
 - Maintain Light, Black & White (`mono`) and Dark themes with functional parity. Use semantic HTML5, locally compiled Tailwind CSS and vanilla JavaScript by default. No React, runtime CDN, backend or new framework unless approved.
 - Maintain a project design master, machine-readable tokens, generated CSS, component contracts, decisions and justified page overrides. Do not hand-edit generated CSS or silently fork the design system.
 - Design loading, empty, error, partial, conflict, offline, success, disabled, read-only and permission-denied states. Use domain language and meaningful data density. Do not use visual polish to conceal missing behavior.
@@ -97,7 +97,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 
 - **Discovery/planning:** `/start`, `/discover`, `/grill-me`, `/wayfinder`, `/plan`, `/status`, `/wait-what`.
 - **Evidence/commercial:** `/research`, `/customer-discovery`, `/to-questionnaire`, `/competitors`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/viability`, `/prioritize`.
-- **Design/prototype:** `/design`, `/shape`, `/taste`, `/experiment`, `/prototype`, `/craft`, `/redesign`, `/critique`, `/unhappy`, `/adapt`, `/polish`, `/finalize`.
+- **Design/prototype:** `/design`, `/shape`, `/taste`, `/hallmark`, `/experiment`, `/prototype`, `/craft`, `/redesign`, `/critique`, `/unhappy`, `/adapt`, `/polish`, `/finalize`.
 - **Delivery/quality:** `/import`, `/build`, `/improve`, `/simulate`, `/test`, `/audit`, `/walkthrough`, `/handoff`, `/teach`, `/writing-for-agents`, `/release`.
 
 ## 11. Reference routing
@@ -106,7 +106,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 - Discovery/agent workflow: `workflows/` and `references/agent-workflow-routing.md`.
 - Domain: relevant file in `domains/` (BFSI, private equity, hedge funds, Vision AI, general).
 - Commercial: `commercial/README.md`, `commercial/references/commercial-method.md`, `commercial/references/domain-commercial-lenses.md`.
-- Design: `references/DESIGN.md`, `references/design-intelligence.md`, `references/design-engineering.md`, `references/design-system-governance.md`, `references/design-critique-rubric.md`, `references/quality-gates.md`. Public websites: `/taste`, `workflows/10-design-taste-frontend.md`, `references/taste-skill-integration.md` and `.agents/skills/design-taste-frontend/SKILL.md`.
+- Design: `references/DESIGN.md`, `references/design-intelligence.md`, `references/design-engineering.md`, `references/design-system-governance.md`, `references/design-critique-rubric.md`, `references/quality-gates.md`. Specialists: `references/hallmark-integration.md`, `references/taste-skill-integration.md`.
 - Release: `references/quality-gates.md`, `README.md`, `VALIDATION.md`.
 - Adoption assessment: `references/aihero-pattern-assessment.md`.
 

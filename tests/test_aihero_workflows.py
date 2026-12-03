@@ -80,6 +80,14 @@ class WorkflowPackageTests(unittest.TestCase):
         self.assertIn("vendor/taste-skill/skills/taste-skill/SKILL.md", bridge)
         self.assertIn("do not apply", workflow)
 
+    def test_hallmark_scope_and_preservation(self):
+        reference = self.read("references/hallmark-integration.md")
+        for term in ["--scope app", "--scope component", "audit-only", "NOT RUN", "no changes to product source", "Select one generator"]:
+            self.assertIn(term, reference)
+        self.assertIn("/hallmark", self.read("SKILL.md"))
+        for case in range(1, 10):
+            self.assertIn(f"HM-{case:02}", self.read("evals/design-skill-evals.md"))
+
     def test_evaluation_cases_cover_all_nine_patterns(self):
         text = self.read("evals/aihero-workflow-evals.md")
         for case in [f"AH-{i:02d}" for i in range(1, 13)]:

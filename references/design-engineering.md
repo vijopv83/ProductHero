@@ -83,3 +83,7 @@ Marketing landing pages may use a five-part scaffold (hero, proof, features, pri
 ## Persistent artifacts
 
 Maintain `design-system/brief.md`, `MASTER.md`, `tokens.json`, generated `tokens.css`, `components.md`, `decisions.md`, `preview.html`, `pages/<page>.md`, and `specs/<surface>.md`. The project master is the source of truth. Page overrides may add only justified differences and must not silently fork global tokens.
+
+## Specialist selection
+
+Follow [Hallmark integration and specialist routing](hallmark-integration.md). ProductHero remains the design authority for internal apps. Apply transferable Hallmark review principles to app/component work, but use its external lint only within the corresponding scope; public-page styling is opt-in. Do not run both specialists' generators against the same surface.

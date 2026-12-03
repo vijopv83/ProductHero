@@ -24,3 +24,10 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - License: **MIT**. The upstream repository and its `LICENSE` file are retained as the optional Git submodule at `vendor/taste-skill`.
 - The ProductHero routing workflow and Codex bridge are original adapter documentation. Upstream skill files are not modified; keep upstream notices and license with the submodule.
 - Use the specialist for public-facing websites and marketing pages. ProductHero's own enterprise/BFSI design rules remain authoritative for operational applications.
+
+## Hallmark — Nutlope / Hallmark contributors
+
+- Source: https://github.com/nutlope/hallmark
+- Reviewed version: 2.0.0; commit `04977e15f3dfd6ee4b74c887dac3eb52665d6c92` (2026-12-03 review).
+- MIT license: https://github.com/nutlope/hallmark/blob/04977e15f3dfd6ee4b74c887dac3eb52665d6c92/LICENSE
+- Independently written ProductHero adapter; no upstream code or assets redistributed. Optional separately installed tool; photographs have individual licenses.

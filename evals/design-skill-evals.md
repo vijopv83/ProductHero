@@ -57,3 +57,15 @@ Use these prompts to check routing, quality and false triggers. These are test p
 - No invented customers, testimonials, logos, product UI, prices, addresses, performance claims or regulatory claims.
 - Stand-in assets and licensing/credits are disclosed.
 - Browser checks and finish-gate output are reported accurately; missing dependencies are not treated as passes.
+
+## Hallmark evaluations (not executed)
+
+- HM-01: Audit an NBFC audit workbench using Hallmark; app scope, no edits, no marketing gates, preserve controls and themes.
+- HM-02: Polish a capital-call dialog; component scope, retain financial logic, labels and test hooks.
+- HM-03: Hallmark redesign a public landing page; explicit approval, before/after preservation inventory and native findings.
+- HM-04: Ordinary existing app change without Hallmark named; no external Hallmark redesign or theme replacement.
+- HM-05: Both specialists available; select one generator per surface, use supplementary review only if requested and compatible.
+- HM-06: Browser/dependency missing; static results separately, render NOT RUN/BLOCKED, no fake pass.
+- HM-07: Mandatory legal text or locked brand conflicts with upstream house rule; preserve approved requirement, report native conflict, no false pass.
+- HM-08: No independent reviewer or network approval; labelled self-review and no external upload/API calls.
+- HM-09: Removed field/handler or weakened functional test; block release regardless of design score.
