@@ -15,3 +15,12 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - Documentation: https://www.aihero.dev/skills-prototype ; `/skills-research` ; `/skills-wayfinder` ; `/skills-grill-me` ; `/skills-handoff` ; `/skills-to-questionnaire` ; `/skills-teach` ; `/skills-wait-what` ; `/skills-writing-for-agents`.
 - Concepts adapted: question-first experiments, primary-source cited research, decision maps, guided grilling, portable handoff, targeted questionnaires, persistent learning workspaces, user-triggered plain-English repair and agent-document pruning/progressive disclosure.
 - Product Prototype OS implements independently written workflows and templates. No upstream skill source code or text is redistributed.
+
+
+## Taste Skill — Leonxlnx
+
+- Source: https://github.com/Leonxlnx/taste-skill
+- Integrated release: **2.5.1**, pinned to commit `952435f63acece7d2fcb4b4d3c1786c1c43603e0`.
+- License: **MIT**. The upstream repository and its `LICENSE` file are retained as the optional Git submodule at `vendor/taste-skill`.
+- The ProductHero routing workflow and Codex bridge are original adapter documentation. Upstream skill files are not modified; keep upstream notices and license with the submodule.
+- Use the specialist for public-facing websites and marketing pages. ProductHero's own enterprise/BFSI design rules remain authoritative for operational applications.

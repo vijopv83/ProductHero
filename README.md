@@ -14,6 +14,7 @@ ProductHero is a reusable AI product-development skill for product owners, produ
 | Requirements | Produce BRD, PRD, SRS, business rules, user stories, acceptance criteria, role matrices and field dictionaries. |
 | Project planning | Define scope, dependencies, milestones, risks, decisions and approval gates. |
 | UX and design | Develop product-specific design systems, wireframes, screen inventories, interaction states and reusable components. |
+| Website design craft | Use the optional Taste Skill specialist for distinctive public websites and browser-verified frontend quality, without overriding enterprise product standards. |
 | Interactive prototyping | Build static HTML5, locally compiled Tailwind CSS and vanilla JavaScript walkthroughs with synthetic data and simulated roles. |
 | Existing product improvement | Inspect existing HTML or repositories, protect approved functionality and implement scoped changes. |
 | Quality assurance | Generate test plans, test cases, requirements traceability matrices (RTM), role-based scenarios and regression checks. |
@@ -59,9 +60,11 @@ Clone the skill repository locally:
 
 ```bash
 git clone https://github.com/vijopv83/ProductHero.git
+cd ProductHero
+git submodule update --init vendor/taste-skill
 ```
 
-Open your product repository and instruct the agent to read ProductHero's `SKILL.md` and relevant references. Use a supported skill location if your agent provides one. Keep the product's `AGENTS.md`, requirements, decisions, tests and design system in its own repository.
+Open your product repository and instruct the agent to read ProductHero's `SKILL.md` and relevant references. The optional Taste Skill is pinned as a submodule at `vendor/taste-skill`; initialize it with the command above when building public-facing websites. The Codex bridge is `.agents/skills/design-taste-frontend/SKILL.md`; invoke `$design-taste-frontend` or use `/taste`. Internal operational screens remain governed by ProductHero's native design rules. Keep the product's `AGENTS.md`, requirements, decisions, tests and design system in its own repository.
 
 For a new static prototype, use [starter/](starter/) as the starting scaffold. For an existing application, inspect and protect its baseline rather than replacing it with starter code.
 
@@ -78,6 +81,7 @@ Use the following as prompt prefixes. They are conversational aliases, not autom
 | Assess commercial viability | `/viability`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/prioritize` |
 | Import an existing application | `/import` |
 | Design screens and components | `/design`, `/shape`, `/redesign`, `/critique`, `/unhappy`, `/polish` |
+| Public-facing websites and landing pages | `/taste`, `$design-taste-frontend` |
 | Test an uncertain design or rule | `/experiment` |
 | Build a durable prototype | `/prototype`, `/craft`, `/build` |
 | Improve an existing product | `/improve` |

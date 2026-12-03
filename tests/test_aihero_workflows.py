@@ -72,6 +72,14 @@ class WorkflowPackageTests(unittest.TestCase):
         self.assertIn("progressive disclosure", text)
         self.assertIn("no required capability, safety rule or acceptance condition has been removed", text)
 
+    def test_taste_skill_routes_public_sites_and_protects_internal_apps(self):
+        workflow = self.read("workflows/10-design-taste-frontend.md").lower()
+        bridge = self.read(".agents/skills/design-taste-frontend/SKILL.md")
+        self.assertIn("public-facing", workflow)
+        self.assertIn("internal operational", workflow)
+        self.assertIn("vendor/taste-skill/skills/taste-skill/SKILL.md", bridge)
+        self.assertIn("do not apply", workflow)
+
     def test_evaluation_cases_cover_all_nine_patterns(self):
         text = self.read("evals/aihero-workflow-evals.md")
         for case in [f"AH-{i:02d}" for i in range(1, 13)]:

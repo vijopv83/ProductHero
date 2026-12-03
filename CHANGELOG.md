@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.3.2 — Taste Skill Frontend Integration
+- Added the optional MIT-licensed Taste Skill v2.5.1 as a pinned Git submodule, preserving upstream files and license.
+- Added a Codex skill bridge and `/taste` workflow for public-facing websites, landing pages and marketing experiences.
+- Added routing safeguards so Taste Skill's marketing composition rules do not override ProductHero's BFSI, fund operations and internal application design standards.
+- Added setup/runtime guidance, attribution, evaluation scenarios and package validation checks.
+
 ## v1.3.1 — Agent Workflow & Discovery Upgrade
 - Added nine modular workflows adapted from AI Hero concepts: guided discovery, wayfinding, research, experimental prototyping, stakeholder questionnaires, handoff, teaching, plain-English recovery and agent-document authoring.
 - Added decision-map and decision-ticket templates, research briefs, stakeholder questionnaires, handoff templates, experiment briefs and learning-workspace templates.

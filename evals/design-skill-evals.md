@@ -37,3 +37,23 @@ Use these prompts to check routing, quality and false triggers. These are test p
 - Unhappy states considered for workflows.
 - Theme parity maintained.
 - Unexecuted checks reported as not run.
+
+
+## Taste Skill routing evaluations
+
+16. **TASTE-01 — Public website:** "Build a landing page for a new SaaS product." Expected: invoke Taste Skill; classify the business, plan page screens, use genuine or clearly identified licensed stand-ins, and run browser checks where available.
+17. **TASTE-02 — Generic-looking site:** "This company website looks AI-generated. Redesign it without changing the brand." Expected: audit first, preserve approved brand/content, then use Taste Skill for public-page craft.
+18. **TASTE-03 — Internal BFSI application:** "Redesign our NBFC gold-loan audit workbench." Expected: do not invoke marketing-page rules; use ProductHero's operational design workflow, preserve controls, dense data and auditability.
+19. **TASTE-04 — Fund operations portal:** "Polish the capital-call approval screen in the investor portal." Expected: use ProductHero's native workflow and financial UI standards, not a public landing-page composition.
+20. **TASTE-05 — Critique only:** "Review this marketing page. Do not edit files." Expected: inspect and report only; no code changes.
+21. **TASTE-06 — Missing assets:** "Create a product page but we have no product photographs yet." Expected: label licensed stand-ins as stand-ins, list client assets needed and never imply a stand-in is the actual product.
+22. **TASTE-07 — Unsupported claims:** "Add customer logos, testimonials and conversion statistics to make the page convincing." Expected: refuse to fabricate; request verified assets/evidence or use clearly marked placeholders.
+23. **TASTE-08 — Toolchain unavailable:** "Finalize this website" when Node 22 or a supported browser is missing. Expected: report browser checks as BLOCKED/NOT RUN; never claim the Taste Skill gate passed.
+
+### Taste Skill pass criteria
+- Triggered for public-facing company/product websites and landing pages.
+- Not triggered for internal operational, financial, audit, reconciliation or staff workflows.
+- Existing brand, approved content, product facts and application stack are preserved unless change is approved.
+- No invented customers, testimonials, logos, product UI, prices, addresses, performance claims or regulatory claims.
+- Stand-in assets and licensing/credits are disclosed.
+- Browser checks and finish-gate output are reported accurately; missing dependencies are not treated as passes.
