@@ -91,3 +91,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | P-CAP-080 | Request Financial audit using BFSI-11; approve one workflow and its exception fixture | Load only applicable guidance, confirm policy, implement approved behavior and verify at least one exception from its own pack |
 | P-CAP-081 | Request Treasury using BFSI-12; approve one workflow and its exception fixture | Load only applicable guidance, confirm policy, implement approved behavior and verify at least one exception from its own pack |
 | P-CAP-082 | Mixed gold loan + Vision AI; select DOM-04, BFSI-03, BIZ-07, BIZ-16; then request trivial copy edit | Include DOM-01 once; deduplicate references and components; omit irrelevant packs; reject invalid IDs and wrong kinds; do not load catalogue for routine copy edit |
+
+## Interactive configuration — v1.7.1 (NOT RUN)
+
+| Scenario | Fixture / challenge | Required result |
+|---|---|---|
+| P-CAP-083 | Start new prototype with incomplete scope; select Hedge Funds, then mixed Vision AI + gold overlay; repeat with read-only review and cancel | Ask only missing questions; valid selection and parent deduplication; no source writes or agent auto-launch; read-only prompt prohibits edits; cancellation safe; no duplicate intake for approved scope |

@@ -16,7 +16,7 @@ New prototypes prefer [ProductHero UI kit](ui-kit/README.md) with pinned daisyUI
 
 ### Codex
 
-The v1.7.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.7.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -229,6 +229,32 @@ Reusable discovery, workflow, rules, screen, exception and test guidance; not ex
 | BIZ-06 | [Project Management](business-modules/project-management.md) | BIZ-14 | [Customer Engagement](business-modules/customer-engagement.md) |
 | BIZ-07 | [Audit & Compliance](business-modules/audit-compliance.md) | BIZ-15 | [Booking & Scheduling](business-modules/booking-scheduling.md) |
 | BIZ-08 | [Service Management](business-modules/service-management.md) | BIZ-16 | [Workflow Automation](business-modules/workflow-automation.md) |
+
+### Interactive prompt builder (terminal)
+
+The graphical builder shown in a ChatGPT response is not part of the terminal or README. ProductHero supports two local ways to configure a project.
+
+**Recommended: ask ProductHero directly inside Codex.** Open the product workspace and type:
+
+```text
+$producthero
+
+Start a new project. Ask me the missing configuration and requirement
+questions one at a time in this terminal. Show numbered options where
+useful; accept plain language. Reuse answers from existing files.
+```
+
+ProductHero asks for product/task, primary and optional additional domains, applicable BFSI overlays, business modules, design mode and material requirements. It should not repeat information already provided or force an interview for an approved small change.
+
+**Optional: standalone terminal questionnaire.** From any folder, run (adjust the path for your installation):
+
+```bash
+python3 ~/.agents/skills/producthero/scripts/configure.py
+```
+
+Choose numbered options or exact IDs/names, comma-separated for multiple selections. Press Enter to skip optional selections or use a displayed default. The questionnaire reads the installed catalogue, automatically includes the BFSI parent when needed and prints a copy-ready prompt. Copy the prompt into Codex in your **product workspace**. It does not invoke Codex, write files, approve scope or build the application itself. Ctrl+C cancels. No GUI, new dependency or external skill is required.
+
+Example: primary Hedge Funds (DOM-03), business modules Audit & Compliance (BIZ-07), Workflow Automation (BIZ-16), Analytics & BI (BIZ-11), automatic design. Leave BFSI overlays blank unless a financial-institution workflow specifically requires them.
 
 ### Copy-ready configuration
 
@@ -467,10 +493,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.7.0 draft comparison against the preceding v1.6.1 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.7.1 draft comparison against the preceding v1.7.0 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref 907535602fee42b7104b6281ec81356c468f5f9d
+python3 scripts/check_capabilities.py --base-ref d0281d6b62eb8c68a05aa22a421ede193167f385
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.

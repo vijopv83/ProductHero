@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.7.0",
+  "version": "1.7.1",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -1643,6 +1643,34 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-082"
+      }
+    },
+    {
+      "id": "CAP-083",
+      "module": "requirements",
+      "name": "Interactive terminal configuration",
+      "contract": "For new or materially uncertain prototype scope, ask only missing configuration questions in the terminal conversation or optional interactive local questionnaire. Support numeric/ID selection, optional choices, validated pack dependencies, read-only task boundaries and cancellation without writes; emit a copy-ready prompt without launching an agent or requiring a graphical interface.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "def configure",
+            "def format_prompt",
+            "Read-only:",
+            "Cancelled; no files changed"
+          ]
+        },
+        {
+          "path": "SKILL.md",
+          "anchors": [
+            "terminal conversation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-083"
       }
     }
   ]

@@ -1,4 +1,4 @@
-# ProductHero v1.7.0 — validation record (draft)
+# ProductHero v1.7.1 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -25,3 +25,7 @@ Bootstrap approval must reference the exact reconstructed inventory SHA-256. No 
 ## Domain composition candidate
 
 15 industry packs, 12 BFSI overlays and 16 horizontal business modules. 43 prior capability contracts retained, 39 added; 82 behavioral evaluations NOT RUN. Six selector tests authored; full Python/package, browser, CSS and behavioral validation pending. Previous v1.6.1 draft is comparison only, not approved release baseline. Historical bootstrap approval outstanding. No new UI components or live integrations. Local GitHub DNS lookup failed again.
+
+## Terminal configuration
+
+Four deterministic questionnaire tests authored. Prior 82 capability contracts retained; CAP-083 added. Runtime and 83 behavioral evaluations pending; no release authorization. Prior draft is a comparison baseline only.

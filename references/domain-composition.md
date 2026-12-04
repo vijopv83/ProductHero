@@ -32,3 +32,7 @@ Only selected packs and required parent dependencies are emitted with stable IDs
 - FPO procurement: DOM-13 + BIZ-04 + BIZ-05 + BIZ-03.
 
 Return approved working static HTML, relevant docs and actual test evidence. No extra reports solely because more packs exist. Changes to ProductHero itself use the Capability Preservation Gate.
+
+## Interactive intake
+
+If configuration is incomplete, ask only missing questions one at a time in the agent's terminal conversation. Show numbered choices when useful; accept plain language or stable IDs, and allow optional selections to be skipped. No graphical interface is required. Users can run `python3 scripts/configure.py` from the skill root for a standalone questionnaire; it prints a prompt to paste into the product workspace and never writes a project or launches an agent. Do not invoke the interactive script from a noninteractive agent process. For fully specified scope or routine edits, proceed without re-running intake.

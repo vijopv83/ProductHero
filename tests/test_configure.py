@@ -1,0 +1,35 @@
+"""Questionnaire and prompt formatting tests; no subprocess or agent required."""
+from pathlib import Path
+import sys
+import unittest
+
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
+import configure
+
+class ConfigureTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.packs = configure.load_catalog()
+
+    def run_answers(self, answers):
+        it = iter(answers)
+        return configure.configure(self.packs,ask=lambda _:next(it),show=lambda _:None)
+
+    def test_mixed_parent_and_dedup(self):
+        c = self.run_answers(["Branch camera","1","DOM-04","","BFSI-03,BFSI-03","BIZ-07,BIZ-16","","Gold custody"])
+        self.assertEqual(["DOM-04","DOM-01","BFSI-03","BIZ-07","BIZ-16"],c["selection"]["selected_ids"])
+        self.assertIn("BFSI (DOM-01)",configure.format_prompt(c,self.packs))
+    def test_no_unselected_packs(self):
+        c = self.run_answers(["Learning","","8","","","BIZ-13","",""])
+        self.assertEqual(["DOM-08","BIZ-13"],c["selection"]["selected_ids"])
+    def test_invalid_choice_reprompts(self):
+        values = iter(["999","DOM-03"])
+        self.assertEqual("DOM-03",configure.choose("Domain",[("DOM-03","Hedge Funds")],ask=lambda _:next(values),show=lambda _:None))
+    def test_review_never_builds(self):
+        c = self.run_answers(["Review","3","3","","","","","Audit screens"])
+        p = configure.format_prompt(c,self.packs)
+        self.assertIn("Do not edit source",p)
+        self.assertNotIn("Build the actual interactive static HTML",p)
+
+if __name__=="__main__":
+    unittest.main()

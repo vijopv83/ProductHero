@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.1 — Terminal configuration (draft)
+- Native terminal-conversation intake and optional local numbered questionnaire using existing catalogue and selection logic.
+- Copy-ready prompt, read-only boundaries, optional selections and cancellation. No GUI or external skill required.
+- 82 prior contracts retained; one added, 83 total. Four questionnaire regression tests authored; execution pending.
+
 ## v1.7.0 — Composable domain intelligence (draft)
 - 10 new industry packs, 16 business modules, 12 BFSI specialist overlays; 43 selectable reference packs.
 - Local catalogue and selection utility, six selector unit tests, domain composition and README examples.
