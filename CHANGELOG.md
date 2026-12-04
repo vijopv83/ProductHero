@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6.0 — Reusable UI foundation (draft)
+- Preferred daisyUI 5.8.3 for new HTML applications; pinned local compile pipeline with build metadata and original fallback.
+- 13 registered common/BFSI/fund/Vision patterns, three themes, local interaction examples and smoke tests.
+- Existing starter and approved application stack unchanged. Compilation, lockfile and browser checks pending; no performance claim.
+
 ## v1.5.0 — Requirements-to-HTML (draft)
 - Six task-loaded modules; actual interactive static HTML is the core build output.
 - Consolidated repeated routing, design, planning and specialist instructions; preserved compatibility paths and focused methods.

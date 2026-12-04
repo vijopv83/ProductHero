@@ -17,7 +17,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.5.0" in skill, "SKILL.md version marker missing")
+require("v1.6.0" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -69,6 +69,17 @@ required_artifacts = [
     "evals/engineering-evals.md",
     "evals/modular-html-evals.md",
     "modules/README.md",
+    "ui-kit/README.md",
+    "ui-kit/components.json",
+    "ui-kit/package.json",
+    "ui-kit/src/ui.css",
+    "ui-kit/site/index.html",
+    "ui-kit/site/assets/foundation.css",
+    "ui-kit/site/assets/workbench.js",
+    "ui-kit/site/assets/build-info.js",
+    "ui-kit/scripts/build-info.mjs",
+    "ui-kit/scripts/check.mjs",
+    "ui-kit/tests/test_workbench.py",
     "modules/01-requirements.md",
     "modules/02-evidence.md",
     "modules/03-design.md",
@@ -129,7 +140,7 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.5.0", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.6.0", "Version mismatch")
 
 # Modular HTML delivery contract
 for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:

@@ -30,3 +30,7 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - Superpowers by Jesse Vincent and contributors, https://github.com/obra/superpowers, MIT (verified LICENSE), reviewed commit `22f0b463e7a5e579904dd6211a520321035526f7`. Concepts: design approval, scoped plans, workspace isolation, test-first execution, debugging, review and verification.
 - Karpathy-inspired guidelines, https://github.com/multica-ai/andrej-karpathy-skills, MIT as stated in README, reviewed commit `2c606141936f1eeef17fa3043a72095b4765b9c2`. Concepts: explicit assumptions, simplicity, surgical edits and goal-driven checks. Community-authored, not asserted to be Karpathy's own skill.
 - Independently written native playbook, templates and evaluations. No upstream code, external skill calls, plugins, hooks or dependencies added.
+
+## UI kit foundation
+
+- daisyUI 5.8.3 (MIT), https://github.com/saadeghi/daisyui/tree/v5.8.3; Tailwind CSS 4.1.18. Build dependencies only, not external AI skills. ProductHero original sample markup, theme adapter and interactions. Retain upstream notices in distributed compiled output. No compiled upstream CSS included in this candidate.
