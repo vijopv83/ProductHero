@@ -358,7 +358,7 @@ Keep all evidence truthful. Do not deploy or publish.
 | project-management | WBS, capacity, schedule, costs and execution plan |
 | complete | All applicable artifacts; missing inputs are blocked |
 
-Optional terminal setup: `python3 scripts/configure.py --extended`. Select the artifact mode in delivery preferences, or ask in conversation.
+Optional terminal setup: `python3 scripts/configure.py --extended`. Generate a searchable offline cookbook with `python scripts/capability_cookbook.py --out /tmp/producthero-cookbook.html`. Select the artifact mode in delivery preferences, or ask in conversation.
 
 ## Plan the actual delivery
 
