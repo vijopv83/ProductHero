@@ -51,6 +51,8 @@ For new/approved brand decisions use `references/palette-system.md`; ten origina
 
 For explicit single-file/offline delivery or a Pages-ready export, load `references/standalone-delivery.md`. Compile target-scoped local daisyUI, preserve source, embed approved assets, run direct-file/offline parity and report gaps. Never publish without separate approval.
 
+For requested structured product definition, multi-artifact handoff, delivery modes or actual-application implementation prompt, use `references/artifact-management.md`. Generate from reviewed canonical records, verify deterministic consistency and label actual execution separately. The implementation prompt is a handoff, not automatic authorization to change the static build scope.
+
 ## Completion
 
 For a build, implement actual HTML and verify in-scope task behavior. If writing or browser tools are unavailable, report exactly what could not be built/tested. Do not claim completion from a screenshot, code proposal, static lint or stale test. Release requires mandatory gates and explicit approval. Report actual PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN and MANUAL checks.

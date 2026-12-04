@@ -40,6 +40,13 @@ for command, filename in workflow_files.items():
     require(f"/{command}" in skill, f"Master router does not reference /{command}")
 
 required_artifacts = [
+    "scripts/artifact_engine.py",
+    "scripts/export_artifacts.py",
+    "templates/artifacts/product.example.json",
+    "templates/artifacts/build-actual-application.md",
+    "references/artifact-management.md",
+    "tests/test_artifact_engine.py",
+    "requirements-artifacts.txt",
     "references/aihero-pattern-assessment.md",
     "references/agent-workflow-routing.md",
     "templates/wayfinding/decision-map.md",
