@@ -9,6 +9,23 @@ from urllib.parse import urlsplit
 from ui_audit_advanced import run_steps
 from verify_package import serve
 
+def settle_visual_state(page):
+    # Compare finished CSS transitions rather than timing-dependent intermediate colors.
+    # Do not disable motion or weaken the exact parity comparison.
+    return page.evaluate("""async () => {
+      const frame=()=>new Promise(requestAnimationFrame);
+      await frame(); await frame();
+      const pending=document.getAnimations().filter(a=>a.playState==='running' &&
+        Number.isFinite(a.effect?.getComputedTiming().endTime));
+      let timer;
+      try {
+        await Promise.race([Promise.all(pending.map(a=>a.finished.catch(()=>{}))),
+          new Promise((_,reject)=>timer=setTimeout(()=>reject(new Error('Finite animations did not settle')),5000))]);
+      } finally {clearTimeout(timer);}
+      await frame(); await frame();
+      return pending.length;
+    }""")
+
 def snapshot(page, selectors):
     result={}
     for selector in selectors:
@@ -93,6 +110,7 @@ def verify(out,plan,report_path):
                                         raise AssertionError("Image failed to decode")
                                 else:
                                     run_steps(page,[step])
+                            info["settled_finite_animations"]=settle_visual_state(page)
                             info["observations"]=snapshot(page,case["observe"])
                             info["csp_violations"]=page.evaluate("window.phCspViolations")
                             if page.evaluate("document.documentElement.scrollWidth")>case.get("viewport",{"width":1280})["width"]:
