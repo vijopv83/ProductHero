@@ -40,6 +40,9 @@ for command, filename in workflow_files.items():
     require(f"/{command}" in skill, f"Master router does not reference /{command}")
 
 required_artifacts = [
+    "scripts/project_planning.py",
+    "references/project-planning.md",
+    "tests/test_project_planning.py",
     "scripts/artifact_engine.py",
     "scripts/export_artifacts.py",
     "templates/artifacts/product.example.json",

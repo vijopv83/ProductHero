@@ -53,6 +53,8 @@ For explicit single-file/offline delivery or a Pages-ready export, load `referen
 
 For requested structured product definition, multi-artifact handoff, delivery modes or actual-application implementation prompt, use `references/artifact-management.md`. Generate from reviewed canonical records, verify deterministic consistency and label actual execution separately. The implementation prompt is a handoff, not automatic authorization to change the static build scope.
 
+For Project Management delivery or requested project schedule, use `references/project-planning.md` and explicit planning inputs. Report dependency-only CPM separately from the capacity-based forecast, surface scope/test gaps and missing estimates, and never invent dates or commitments.
+
 ## Completion
 
 For a build, implement actual HTML and verify in-scope task behavior. If writing or browser tools are unavailable, report exactly what could not be built/tested. Do not claim completion from a screenshot, code proposal, static lint or stale test. Release requires mandatory gates and explicit approval. Report actual PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN and MANUAL checks.

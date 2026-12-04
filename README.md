@@ -310,7 +310,7 @@ if I authorize public synthetic content.
 
 ## From prototype to the actual application
 
-A demo is only the beginning. Ask ProductHero for an artifact delivery mode: experiment, client-demo, MVP, developer, QA or complete. The native artifact engine generates a canonical product snapshot, selected requirements and workflow documents, requirement–screen–feature–test mapping, private searchable documentation portal, version changes and release notes. It detects missing references and drift; it does not claim executed coverage or semantic approval from a mapping.
+A demo is only the beginning. Ask ProductHero for an artifact delivery mode: experiment, client-demo, MVP, developer, QA, project management or complete. The native artifact engine generates a canonical product snapshot, selected requirements and workflow documents, requirement–screen–feature–test mapping, private searchable documentation portal, version changes and release notes. It detects missing references and drift; it does not claim executed coverage or semantic approval from a mapping.
 
 Developer, QA and complete modes include a **build-the-actual-application prompt** for your coding agent. It guides real frontend/backend work, persistence, server-side authorization, API contracts, migrations, integrations and tests against approved requirements. ProductHero's default build remains static HTML; a mock is not production security.
 
@@ -326,6 +326,12 @@ Keep all evidence truthful. Do not deploy or publish.
 ```
 
 [Artifact management guide](references/artifact-management.md) · [Actual application prompt](templates/artifacts/build-actual-application.md). Optional native DOCX, XLSX, PDF and PPTX exports require approved local libraries and visual review.
+
+## Plan the actual delivery
+
+Choose **Project Management** mode to turn reviewed features into a task-linked delivery plan. Provide explicit task estimates, resource pools and working calendars. ProductHero calculates dependency-only critical path, a capacity-constrained forecast, sprint allocations, milestone dates and costs, and produces WBS, Gantt, RAID/RACI, traceability, change impact and an execution prompt. Complete mode includes the same plan when inputs are supplied. The plan remains a forecast until reviewed; missing inputs are blocked.
+
+[Project planning guide](references/project-planning.md).
 
 ## Quick commands
 
@@ -351,9 +357,9 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ## What is verified?
 
-ProductHero has 132 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
+ProductHero has 133 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
 
-The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 132 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
+The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 133 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
 Use ProductHero for supervised prototyping and improvement. Mock permissions are not production security, simulated calculations are not validated accounting, and static HTML is not a production backend. No real customer data, credentials or confidential assets should be published. [Validation records](VALIDATION.md) · [Capability registry](capabilities/registry.json) · [Evidence register](capabilities/review.json)
 

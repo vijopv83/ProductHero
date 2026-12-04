@@ -89,6 +89,7 @@ jobs:
       - name: Verify canonical generation and native exports
         run: |
           python -m unittest discover -s tests -p test_artifact_engine.py -v
+          python -m unittest discover -s tests -p test_project_planning.py -v
           mkdir artifact-results
           python scripts/artifact_engine.py generate templates/artifacts/product.example.json artifact-results/docs --mode complete
           python scripts/artifact_engine.py verify templates/artifacts/product.example.json artifact-results/docs

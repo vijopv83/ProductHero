@@ -24,7 +24,7 @@ class ArtifactEngineTests(unittest.TestCase):
         self.doc["tests"][0]["result"]="PASSED"
         with self.assertRaises(ValueError):index(self.doc)
     def test_modes_and_drift(self):
-        for mode in ["experiment","client-demo","mvp","developer","qa","complete"]:
+        for mode in ["experiment","client-demo","mvp","developer","qa","project-management","complete"]:
             out=self.root/mode;generate(self.doc,mode,out);self.assertEqual(verify(out,self.doc)["status"],"PASSED")
         self.assertTrue((self.root/"complete/implementation.md").is_file())
         p=self.root/"complete/prd.md";p.write_text("tampered")

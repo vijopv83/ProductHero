@@ -1059,6 +1059,14 @@
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
+    },
+    {
+      "id": "CAP-133",
+      "disposition": "added",
+      "rationale": "Project-management mode and native explicit-input planning; independent behavioral evaluation remains pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
     }
   ]
 }

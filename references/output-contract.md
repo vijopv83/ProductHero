@@ -36,3 +36,5 @@ Commercial deliverables for new products or major investment decisions:
 - Include formulas, source dates, geography, unit definitions, evidence confidence, exclusions and sensitivity ranges. Mark example values as illustrative.
 
 For the optional versioned artifact engine and native exports, see [artifact management](artifact-management.md). Include the [actual-application implementation prompt](../templates/artifacts/build-actual-application.md) for developer/QA/complete handoff when selected. ProductHero remains a prototype skill by default; the actual engineering implementation occurs in an authorized repository and stack with appropriate approvals.
+
+Project Management mode and Complete Product Package additionally support [project planning](project-planning.md): WBS, role capacity, estimates, dependency-only CPM, resource-levelled working-day forecast, cost, milestones, RAID/RACI, sprint capacity, baseline comparison, HTML Gantt and spreadsheet sheets from explicit planning inputs. Forecasts do not establish delivery commitments.

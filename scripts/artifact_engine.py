@@ -20,6 +20,7 @@ MODES={"experiment":["brief","rtm","tests"],"client-demo":["brief","workflows","
        "mvp":["brief","prd","workflows","screens","backlog","rules","rtm","tests"],
        "developer":["brief","prd","srs","rules","workflows","screens","roles","fields","integrations","backlog","rtm","tests","implementation"],
        "qa":["brief","rules","workflows","roles","rtm","tests","implementation"],
+       "project-management":["brief","prd","workflows","backlog","rtm","tests","risks","decisions","implementation"],
        "complete":["brief","prd","srs","rules","workflows","screens","roles","fields","integrations","backlog","rtm","tests","walkthrough","implementation","risks","decisions"]}
 def encoded(value):
     return (json.dumps(value,ensure_ascii=False,sort_keys=True,indent=2)+"\n").encode("utf-8")
@@ -190,6 +191,9 @@ def build_content(doc,mode,before=None):
         content["release-notes.md"]=("# Release notes — "+doc["version"]+"\n\nGenerated record changes, not a release approval.\n\n"+"\n".join("## "+k.replace("_"," ").title()+"\n"+"\n".join("- "+v for v in delta[k]) for k in ("added","changed","retired","impacted_candidates","metadata_changes"))+"\n").encode()
     else:
         content["release-notes.md"]=("# Initial artifact snapshot — "+doc["version"]+"\n\nNo prior snapshot provided. No release approval or test execution claimed.\n").encode()
+    if mode in ("project-management","complete"):
+        from project_planning import artifacts
+        content.update(artifacts(doc,before))
     return content
 
 def portal(content,doc):

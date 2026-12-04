@@ -167,5 +167,140 @@
         "F-002"
       ]
     }
-  ]
+  ],
+  "planning": {
+    "schema": 1,
+    "status": "proposed",
+    "estimate_basis": "Synthetic fixture for planning calculations only; not commercial estimate.",
+    "start_date": "2027-01-04",
+    "working_weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "holidays": [
+      "2027-01-06"
+    ],
+    "sprint_workdays": 5,
+    "currency": "INR",
+    "minor_unit_digits": 2,
+    "contingency_bps": 1000,
+    "resources": [
+      {
+        "id": "RES-001",
+        "name": "Synthetic engineering pool",
+        "role": "Engineering",
+        "hours_per_workday": 8,
+        "cost_minor_per_hour": 100000
+      },
+      {
+        "id": "RES-002",
+        "name": "Synthetic QA pool",
+        "role": "QA",
+        "hours_per_workday": 4,
+        "cost_minor_per_hour": 60000
+      }
+    ],
+    "tasks": [
+      {
+        "id": "TASK-001",
+        "name": "Implement submit",
+        "feature": "F-001",
+        "resource": "RES-001",
+        "hours": 16,
+        "estimate_basis": "Synthetic two-day task",
+        "priority": 1,
+        "epic": "Request workflow",
+        "story": "Submit request",
+        "accountable": "Product owner",
+        "depends_on": [],
+        "tests": []
+      },
+      {
+        "id": "TASK-002",
+        "name": "Implement independent review",
+        "feature": "F-002",
+        "resource": "RES-001",
+        "pert_hours": [
+          4,
+          8,
+          12
+        ],
+        "estimate_basis": "Synthetic PERT inputs",
+        "priority": 2,
+        "epic": "Request workflow",
+        "story": "Review request",
+        "accountable": "Product owner",
+        "depends_on": [],
+        "tests": []
+      },
+      {
+        "id": "TASK-003",
+        "name": "Verify submission",
+        "feature": "F-001",
+        "resource": "RES-002",
+        "hours": 4,
+        "estimate_basis": "Synthetic test task",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-001"
+        ],
+        "tests": [
+          "TC-001"
+        ]
+      },
+      {
+        "id": "TASK-004",
+        "name": "Verify reviewer restrictions",
+        "feature": "F-002",
+        "resource": "RES-002",
+        "hours": 4,
+        "estimate_basis": "Synthetic negative test task",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-002"
+        ],
+        "tests": [
+          "TC-002"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "MS-001",
+        "name": "Workflow verification",
+        "tasks": [
+          "TASK-003",
+          "TASK-004"
+        ],
+        "due_date": "2027-01-08",
+        "acceptance": "Execute and review the mapped test cases."
+      }
+    ],
+    "other_costs": [
+      {
+        "name": "Synthetic test infrastructure",
+        "cost_minor": 100000
+      }
+    ],
+    "raid": [
+      {
+        "id": "ASM-001",
+        "kind": "assumption",
+        "description": "Synthetic capacity assumed available.",
+        "owner": "Project manager",
+        "status": "proposed"
+      }
+    ],
+    "communication": [
+      {
+        "audience": "Product owner",
+        "cadence": "Weekly",
+        "owner": "Project manager",
+        "channel": "Project status report"
+      }
+    ]
+  }
 }
