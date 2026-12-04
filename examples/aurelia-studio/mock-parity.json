@@ -1,0 +1,207 @@
+{
+  "cases": [
+    {
+      "id": "TC-001-002-filter-detail",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "observe": [
+        "#products",
+        "#detail-name",
+        "#detail-stock",
+        "#stock-count"
+      ],
+      "steps": [
+        {
+          "action": "select",
+          "selector": "#category",
+          "value": "Pendants"
+        },
+        {
+          "action": "expect_count",
+          "selector": "#products article",
+          "value": 2
+        },
+        {
+          "action": "click",
+          "selector": "#view-AU-P02"
+        },
+        {
+          "action": "expect_disabled",
+          "selector": "#detail-add"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#detail-stock",
+          "value": "Sold out"
+        }
+      ]
+    },
+    {
+      "id": "TC-003-005-cart-payment",
+      "observe": [
+        "#total",
+        "#my-orders",
+        "#message",
+        "#products"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "click",
+          "selector": "#plus-AU-E01"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹4,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#payment",
+          "value": "failure"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Simulated payment failed"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹4,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#payment",
+          "value": "success"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹0.00"
+        }
+      ]
+    },
+    {
+      "id": "TC-006-007-staff-refund",
+      "observe": [
+        "#staff-orders",
+        "#order-count",
+        "#sales",
+        "#units"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-P01"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "select",
+          "selector": "#role",
+          "value": "staff"
+        },
+        {
+          "action": "expect_visible",
+          "selector": "#staff"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Packed"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Shipped"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Delivered"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Refunded"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#sales",
+          "value": "₹0.00"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#order-count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "UX-theme-reset",
+      "observe": [
+        "html",
+        "#total",
+        "#stock-count",
+        "#message"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "select",
+          "selector": "#theme",
+          "value": "dark"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹2,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#theme",
+          "value": "mono"
+        },
+        {
+          "action": "click",
+          "selector": "#reset"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Demo reset"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹0.00"
+        }
+      ]
+    }
+  ]
+}

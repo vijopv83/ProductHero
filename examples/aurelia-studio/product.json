@@ -1,0 +1,1166 @@
+{
+  "schema": 1,
+  "name": "Aurelia Studio — synthetic commerce showcase",
+  "version": "1.0.0",
+  "objective": "Demonstrate an end-to-end fictional ready-to-ship jewellery store and staff operations journey from product definition to local application.",
+  "scope": "Four fictional SKUs, customer browse/detail/cart/simulated checkout/order view, staff inventory and order workbench, full simulated refund after delivery, three themes, offline mock and limited localhost SQLite application. No production payments, real customer addresses, tax, shipping integrations, actual stock reservation expiry, partial refunds, catalogue editing or deployment.",
+  "classification": "synthetic",
+  "status": "proposed",
+  "open_questions": [
+    "Confirm tax, discounts, shipping and real stock reservation expiry policy.",
+    "Choose real identity provider, hosted commerce versus custom architecture and security/retention controls.",
+    "Approve payment provider, signed events, sandbox reconciliation, late success and refund rules.",
+    "Confirm catalogue editing, independent refund approval, partial fulfilment, returns and restocking.",
+    "Approve deployment, data classification, operations and actual acceptance targets."
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "text": "Browse the catalogue",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-002",
+      "text": "Select a sellable SKU",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-003",
+      "text": "Calculate cart totals",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-004",
+      "text": "Place an order atomically",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-005",
+      "text": "Handle simulated payment and replay",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-006",
+      "text": "Fulfil confirmed orders",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-007",
+      "text": "Control simulated refunds",
+      "status": "proposed",
+      "priority": "Must"
+    }
+  ],
+  "rules": [
+    {
+      "id": "BR-001",
+      "text": "Search by product name, SKU or finish; filter category; sold-out products remain visible.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-001"
+      ]
+    },
+    {
+      "id": "BR-002",
+      "text": "Each SKU has its own fixed integer-minor-unit price and stock. Do not exceed stock.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-002"
+      ]
+    },
+    {
+      "id": "BR-003",
+      "text": "Server computes authoritative merchandise total; demo excludes tax, shipping and discounts.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-003"
+      ]
+    },
+    {
+      "id": "BR-004",
+      "text": "A successful simulated checkout atomically decrements all stock and creates one order/history event; insufficient stock rolls back all lines.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-004"
+      ]
+    },
+    {
+      "id": "BR-005",
+      "text": "Simulated failure creates no order or stock decrement; repeated successful attempt key with same items returns existing order; conflicting key is rejected. No payment gateway, real payment or asynchronous reservation.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-005"
+      ]
+    },
+    {
+      "id": "BR-006",
+      "text": "Staff alone can advance Confirmed to Packed to Shipped to Delivered. Customers see only their own orders in the real backend.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-006"
+      ]
+    },
+    {
+      "id": "BR-007",
+      "text": "Staff may mark a Delivered order Refunded once, for demonstration only; no real money or restock. Policy, split roles and partial refunds remain open.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-007"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "ROLE-001",
+      "text": "Customer: browse, cart, place simulated order and view own orders.",
+      "status": "proposed"
+    },
+    {
+      "id": "ROLE-002",
+      "text": "Staff: view inventory and all demo orders, advance fulfilment and mark delivered order refunded. Production permission separation unresolved.",
+      "status": "proposed"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "WF-001",
+      "text": "Browse -> product details -> cart -> simulated checkout -> confirmed order or recoverable error.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-001",
+        "REQ-002",
+        "REQ-003",
+        "REQ-004",
+        "REQ-005"
+      ],
+      "rules": [
+        "BR-001",
+        "BR-002",
+        "BR-003",
+        "BR-004",
+        "BR-005"
+      ],
+      "roles": [
+        "ROLE-001"
+      ]
+    },
+    {
+      "id": "WF-002",
+      "text": "Confirmed -> Packed -> Shipped -> Delivered -> Refunded (simulated full refund only).",
+      "status": "proposed",
+      "requirements": [
+        "REQ-006",
+        "REQ-007"
+      ],
+      "rules": [
+        "BR-006",
+        "BR-007"
+      ],
+      "roles": [
+        "ROLE-002"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "UI-001",
+      "text": "Collection",
+      "status": "proposed",
+      "route": "#products",
+      "workflows": [
+        "WF-001"
+      ]
+    },
+    {
+      "id": "UI-002",
+      "text": "Product details",
+      "status": "proposed",
+      "route": "#detail",
+      "workflows": [
+        "WF-001"
+      ]
+    },
+    {
+      "id": "UI-003",
+      "text": "Shopping bag",
+      "status": "proposed",
+      "route": "#cart",
+      "workflows": [
+        "WF-001"
+      ]
+    },
+    {
+      "id": "UI-004",
+      "text": "Checkout",
+      "status": "proposed",
+      "route": "#checkout",
+      "workflows": [
+        "WF-001"
+      ]
+    },
+    {
+      "id": "UI-005",
+      "text": "My orders",
+      "status": "proposed",
+      "route": "#my-orders",
+      "workflows": [
+        "WF-001"
+      ]
+    },
+    {
+      "id": "UI-006",
+      "text": "Staff fulfilment",
+      "status": "proposed",
+      "route": "#staff-orders",
+      "workflows": [
+        "WF-002"
+      ]
+    },
+    {
+      "id": "UI-007",
+      "text": "Demo refunds",
+      "status": "proposed",
+      "route": "#staff-orders",
+      "workflows": [
+        "WF-002"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "FLD-001",
+      "text": "SKU, name, category, finish, description, integer price minor units and stock quantity.",
+      "status": "proposed",
+      "screens": [
+        "UI-001",
+        "UI-002",
+        "UI-003"
+      ]
+    },
+    {
+      "id": "FLD-002",
+      "text": "Checkout: unique SKU lines, positive integer quantity, synthetic delivery reference, outcome, attempt key.",
+      "status": "proposed",
+      "screens": [
+        "UI-004"
+      ]
+    },
+    {
+      "id": "FLD-003",
+      "text": "Order: ID, owner, status, total minor units, immutable line snapshot and status history.",
+      "status": "proposed",
+      "screens": [
+        "UI-005",
+        "UI-006",
+        "UI-007"
+      ]
+    }
+  ],
+  "integrations": [],
+  "features": [
+    {
+      "id": "F-001",
+      "text": "Browse the catalogue",
+      "status": "proposed",
+      "requirements": [
+        "REQ-001"
+      ],
+      "screens": [
+        "UI-001"
+      ],
+      "rules": [
+        "BR-001"
+      ],
+      "fields": [
+        "FLD-001"
+      ],
+      "acceptance": "Two pendant designs in mock; API exposes four synthetic SKUs."
+    },
+    {
+      "id": "F-002",
+      "text": "Select a sellable SKU",
+      "status": "proposed",
+      "requirements": [
+        "REQ-002"
+      ],
+      "screens": [
+        "UI-002"
+      ],
+      "rules": [
+        "BR-002"
+      ],
+      "fields": [
+        "FLD-001"
+      ],
+      "acceptance": "Sold-out add disabled; invalid/duplicate SKU rejected."
+    },
+    {
+      "id": "F-003",
+      "text": "Calculate cart totals",
+      "status": "proposed",
+      "requirements": [
+        "REQ-003"
+      ],
+      "screens": [
+        "UI-003"
+      ],
+      "rules": [
+        "BR-003"
+      ],
+      "fields": [
+        "FLD-001"
+      ],
+      "acceptance": "₹4,000.00 for two studs; server uses 400000 minor units."
+    },
+    {
+      "id": "F-004",
+      "text": "Place an order atomically",
+      "status": "proposed",
+      "requirements": [
+        "REQ-004"
+      ],
+      "screens": [
+        "UI-004"
+      ],
+      "rules": [
+        "BR-004"
+      ],
+      "fields": [
+        "FLD-002"
+      ],
+      "acceptance": "One 201 and one 409; inventory never below zero."
+    },
+    {
+      "id": "F-005",
+      "text": "Handle simulated payment and replay",
+      "status": "proposed",
+      "requirements": [
+        "REQ-005"
+      ],
+      "screens": [
+        "UI-005"
+      ],
+      "rules": [
+        "BR-005"
+      ],
+      "fields": [
+        "FLD-003"
+      ],
+      "acceptance": "Failure/invalid stock leave inventory unchanged; replay returns same order; conflicting key 409."
+    },
+    {
+      "id": "F-006",
+      "text": "Fulfil confirmed orders",
+      "status": "proposed",
+      "requirements": [
+        "REQ-006"
+      ],
+      "screens": [
+        "UI-006"
+      ],
+      "rules": [
+        "BR-006"
+      ],
+      "fields": [
+        "FLD-003"
+      ],
+      "acceptance": "Invalid transitions 409, customer transition 403; unrelated customer sees no order; history persisted."
+    },
+    {
+      "id": "F-007",
+      "text": "Control simulated refunds",
+      "status": "proposed",
+      "requirements": [
+        "REQ-007"
+      ],
+      "screens": [
+        "UI-007"
+      ],
+      "rules": [
+        "BR-007"
+      ],
+      "fields": [
+        "FLD-003"
+      ],
+      "acceptance": "Only staff can mark Delivered as Refunded once; stock unchanged; no money moved."
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC-001",
+      "text": "Browse the catalogue",
+      "status": "proposed",
+      "features": [
+        "F-001"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Filter Pendants and open a product.",
+      "expected": "Two pendant designs in mock; API exposes four synthetic SKUs.",
+      "test_type": "positive"
+    },
+    {
+      "id": "TC-002",
+      "text": "Select a sellable SKU",
+      "status": "proposed",
+      "features": [
+        "F-002"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Attempt sold-out item and invalid SKU.",
+      "expected": "Sold-out add disabled; invalid/duplicate SKU rejected.",
+      "test_type": "functional/negative"
+    },
+    {
+      "id": "TC-003",
+      "text": "Calculate cart totals",
+      "status": "proposed",
+      "features": [
+        "F-003"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Add two Solstice studs; submit a tampered client total.",
+      "expected": "₹4,000.00 for two studs; server uses 400000 minor units.",
+      "test_type": "functional/negative"
+    },
+    {
+      "id": "TC-004",
+      "text": "Place an order atomically",
+      "status": "proposed",
+      "features": [
+        "F-004"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Send two simultaneous checkouts for the single Halo pendant.",
+      "expected": "One 201 and one 409; inventory never below zero.",
+      "test_type": "functional/negative"
+    },
+    {
+      "id": "TC-005",
+      "text": "Handle simulated payment and replay",
+      "status": "proposed",
+      "features": [
+        "F-005"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Fail simulated payment, attempt a multi-item order with unavailable SKU, repeat successful key and change payload.",
+      "expected": "Failure/invalid stock leave inventory unchanged; replay returns same order; conflicting key 409.",
+      "test_type": "functional/negative"
+    },
+    {
+      "id": "TC-006",
+      "text": "Fulfil confirmed orders",
+      "status": "proposed",
+      "features": [
+        "F-006"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Attempt invalid state skip and customer action; staff progresses all states.",
+      "expected": "Invalid transitions 409, customer transition 403; unrelated customer sees no order; history persisted.",
+      "test_type": "functional/negative"
+    },
+    {
+      "id": "TC-007",
+      "text": "Control simulated refunds",
+      "status": "proposed",
+      "features": [
+        "F-007"
+      ],
+      "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
+      "steps": "Attempt premature, unauthorized and duplicate refund; staff refunds Delivered.",
+      "expected": "Only staff can mark Delivered as Refunded once; stock unchanged; no money moved.",
+      "test_type": "functional/negative"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "text": "Use fixed prices and integer minor units; no tax/shipping in demo.",
+      "status": "proposed",
+      "affects": [
+        "F-003",
+        "F-004"
+      ]
+    },
+    {
+      "id": "DEC-002",
+      "text": "Mock and local backend deliberately use simulated outcomes; no asynchronous gateway or production identity.",
+      "status": "proposed",
+      "affects": [
+        "F-005",
+        "F-007"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK-001",
+      "text": "Mock payment mistaken for real payment; label simulation and prohibit real customer data.",
+      "status": "proposed",
+      "affects": [
+        "F-005"
+      ]
+    },
+    {
+      "id": "RISK-002",
+      "text": "Concurrent stock and replay errors; enforce transactional updates and test contention.",
+      "status": "proposed",
+      "affects": [
+        "F-004",
+        "F-005"
+      ]
+    },
+    {
+      "id": "RISK-003",
+      "text": "Staff refund privileges are simplified; production segregation and restocking policy unresolved.",
+      "status": "proposed",
+      "affects": [
+        "F-007"
+      ]
+    }
+  ],
+  "design": {
+    "schema": 1,
+    "status": "proposed",
+    "direction": "Premium task-first jewellery storefront; compact operational staff workbench",
+    "rationale": "Warm ivory and restrained brown accents, CSS-only illustrative jewellery, legible prices, responsive cards and explicit demo states.",
+    "density": "comfortable",
+    "font": "system-ui",
+    "themes": {
+      "light": {
+        "canvas": "#F8F5EF",
+        "panel": "#FFFFFF",
+        "ink": "#292522",
+        "muted": "#60594F",
+        "accent": "#6E4D24",
+        "on-accent": "#FFFFFF",
+        "focus": "#1B5094",
+        "danger": "#A62626",
+        "success": "#176647",
+        "line": "#B5AA9C"
+      },
+      "mono": {
+        "canvas": "#FFFFFF",
+        "panel": "#FFFFFF",
+        "ink": "#111111",
+        "muted": "#454545",
+        "accent": "#111111",
+        "on-accent": "#FFFFFF",
+        "focus": "#111111",
+        "danger": "#111111",
+        "success": "#111111",
+        "line": "#777777"
+      },
+      "dark": {
+        "canvas": "#171513",
+        "panel": "#24211E",
+        "ink": "#F7EFE4",
+        "muted": "#C8BDB0",
+        "accent": "#EBC68D",
+        "on-accent": "#211910",
+        "focus": "#9DCAFF",
+        "danger": "#FFB4B4",
+        "success": "#83DDB4",
+        "line": "#827468"
+      }
+    },
+    "components": [
+      {
+        "id": "CMP-001",
+        "name": "Collection pattern",
+        "anatomy": "Search, category and product cards",
+        "behavior": "Search by product name, SKU or finish; filter category; sold-out products remain visible.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-002",
+        "name": "Product details pattern",
+        "anatomy": "Product title, price, description, availability and add",
+        "behavior": "Each SKU has its own fixed integer-minor-unit price and stock. Do not exceed stock.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-003",
+        "name": "Shopping bag pattern",
+        "anatomy": "Quantity controls, line totals, subtotal",
+        "behavior": "Server computes authoritative merchandise total; demo excludes tax, shipping and discounts.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-004",
+        "name": "Checkout pattern",
+        "anatomy": "Synthetic delivery reference, outcome selector, submit",
+        "behavior": "A successful simulated checkout atomically decrements all stock and creates one order/history event; insufficient stock rolls back all lines.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-005",
+        "name": "My orders pattern",
+        "anatomy": "Order ID, status and amount",
+        "behavior": "Simulated failure creates no order or stock decrement; repeated successful attempt key with same items returns existing order; conflicting key is rejected. No payment gateway, real payment or asynchronous reservation.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-006",
+        "name": "Staff fulfilment pattern",
+        "anatomy": "Inventory and state actions",
+        "behavior": "Staff alone can advance Confirmed to Packed to Shipped to Delivered. Customers see only their own orders in the real backend.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      },
+      {
+        "id": "CMP-007",
+        "name": "Demo refunds pattern",
+        "anatomy": "Final status and controlled simulated refund",
+        "behavior": "Staff may mark a Delivered order Refunded once, for demonstration only; no real money or restock. Policy, split roles and partial refunds remain open.",
+        "keyboard": "Native labelled inputs and buttons; visible focus; logical DOM order.",
+        "responsive": "Stack on narrow screens; avoid horizontal overflow.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      }
+    ],
+    "screens": [
+      {
+        "id": "UI-001",
+        "persona": "Customer",
+        "primary_action": "Collection",
+        "layout": "Responsive storefront sections with clear primary action.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-001"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-002",
+        "persona": "Customer",
+        "primary_action": "Product details",
+        "layout": "Responsive storefront sections with clear primary action.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-002"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-003",
+        "persona": "Customer",
+        "primary_action": "Shopping bag",
+        "layout": "Responsive storefront sections with clear primary action.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-003"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-004",
+        "persona": "Customer",
+        "primary_action": "Checkout",
+        "layout": "Responsive storefront sections with clear primary action.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-004"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-005",
+        "persona": "Customer",
+        "primary_action": "My orders",
+        "layout": "Responsive storefront sections with clear primary action.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-005"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-006",
+        "persona": "Staff",
+        "primary_action": "Staff fulfilment",
+        "layout": "Operational summary and stacked order/inventory rows.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-006"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      },
+      {
+        "id": "UI-007",
+        "persona": "Staff",
+        "primary_action": "Demo refunds",
+        "layout": "Operational summary and stacked order/inventory rows.",
+        "mobile": "Single-column layout and wrapping action controls.",
+        "keyboard": "Tab through labelled controls and activate buttons with Enter.",
+        "components": [
+          "CMP-007"
+        ],
+        "states": {
+          "default": "Display relevant data and next action.",
+          "loading": "Indicate pending request; no duplicate action.",
+          "empty": "Explain absent records.",
+          "error": "Show recoverable message and preserve valid input.",
+          "disabled": "Unavailable action with clear context.",
+          "read-only": "Display final status without editing.",
+          "permission-denied": "Hide forbidden action and enforce real server checks.",
+          "success": "Confirm change with visible status."
+        }
+      }
+    ]
+  },
+  "planning": {
+    "schema": 1,
+    "status": "proposed",
+    "estimate_basis": "Illustrative synthetic work packages for limited reference scope; not commercial quote or measured actual effort.",
+    "start_date": "2027-01-04",
+    "working_weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "holidays": [
+      "2027-01-06"
+    ],
+    "sprint_workdays": 10,
+    "currency": "INR",
+    "minor_unit_digits": 2,
+    "contingency_bps": 1500,
+    "resources": [
+      {
+        "id": "RES-001",
+        "name": "Product/BA",
+        "role": "Product/BA",
+        "hours_per_workday": 6,
+        "cost_minor_per_hour": 80000
+      },
+      {
+        "id": "RES-002",
+        "name": "Design/frontend",
+        "role": "Design/frontend",
+        "hours_per_workday": 6,
+        "cost_minor_per_hour": 100000
+      },
+      {
+        "id": "RES-003",
+        "name": "Backend",
+        "role": "Backend",
+        "hours_per_workday": 6,
+        "cost_minor_per_hour": 120000
+      },
+      {
+        "id": "RES-004",
+        "name": "QA",
+        "role": "QA",
+        "hours_per_workday": 5,
+        "cost_minor_per_hour": 70000
+      }
+    ],
+    "tasks": [
+      {
+        "id": "TASK-001",
+        "name": "Implement browse the catalogue",
+        "feature": "F-001",
+        "resource": "RES-002",
+        "hours": 16,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 1,
+        "epic": "Shopping",
+        "story": "Browse the catalogue",
+        "accountable": "Engineering lead",
+        "depends_on": [],
+        "tests": []
+      },
+      {
+        "id": "TASK-002",
+        "name": "Verify browse the catalogue",
+        "feature": "F-001",
+        "resource": "RES-004",
+        "hours": 6,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-001"
+        ],
+        "tests": [
+          "TC-001"
+        ]
+      },
+      {
+        "id": "TASK-003",
+        "name": "Implement select a sellable sku",
+        "feature": "F-002",
+        "resource": "RES-002",
+        "hours": 12,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 2,
+        "epic": "Shopping",
+        "story": "Select a sellable SKU",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-001"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-004",
+        "name": "Verify select a sellable sku",
+        "feature": "F-002",
+        "resource": "RES-004",
+        "hours": 6,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-003"
+        ],
+        "tests": [
+          "TC-002"
+        ]
+      },
+      {
+        "id": "TASK-005",
+        "name": "Implement calculate cart totals",
+        "feature": "F-003",
+        "resource": "RES-002",
+        "hours": 16,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 3,
+        "epic": "Shopping",
+        "story": "Calculate cart totals",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-003"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-006",
+        "name": "Verify calculate cart totals",
+        "feature": "F-003",
+        "resource": "RES-004",
+        "hours": 8,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-005"
+        ],
+        "tests": [
+          "TC-003"
+        ]
+      },
+      {
+        "id": "TASK-007",
+        "name": "Implement place an order atomically",
+        "feature": "F-004",
+        "resource": "RES-003",
+        "hours": 32,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 4,
+        "epic": "Shopping",
+        "story": "Place an order atomically",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-005"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-008",
+        "name": "Verify place an order atomically",
+        "feature": "F-004",
+        "resource": "RES-004",
+        "hours": 12,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-007"
+        ],
+        "tests": [
+          "TC-004"
+        ]
+      },
+      {
+        "id": "TASK-009",
+        "name": "Implement handle simulated payment and replay",
+        "feature": "F-005",
+        "resource": "RES-003",
+        "hours": 20,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 5,
+        "epic": "Shopping",
+        "story": "Handle simulated payment and replay",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-007"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-010",
+        "name": "Verify handle simulated payment and replay",
+        "feature": "F-005",
+        "resource": "RES-004",
+        "hours": 10,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-009"
+        ],
+        "tests": [
+          "TC-005"
+        ]
+      },
+      {
+        "id": "TASK-011",
+        "name": "Implement fulfil confirmed orders",
+        "feature": "F-006",
+        "resource": "RES-003",
+        "hours": 24,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 6,
+        "epic": "Staff operations",
+        "story": "Fulfil confirmed orders",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-009"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-012",
+        "name": "Verify fulfil confirmed orders",
+        "feature": "F-006",
+        "resource": "RES-004",
+        "hours": 8,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-011"
+        ],
+        "tests": [
+          "TC-006"
+        ]
+      },
+      {
+        "id": "TASK-013",
+        "name": "Implement control simulated refunds",
+        "feature": "F-007",
+        "resource": "RES-003",
+        "hours": 12,
+        "estimate_basis": "Synthetic estimate supplied for example",
+        "priority": 7,
+        "epic": "Staff operations",
+        "story": "Control simulated refunds",
+        "accountable": "Engineering lead",
+        "depends_on": [
+          "TASK-011"
+        ],
+        "tests": []
+      },
+      {
+        "id": "TASK-014",
+        "name": "Verify control simulated refunds",
+        "feature": "F-007",
+        "resource": "RES-004",
+        "hours": 8,
+        "estimate_basis": "Synthetic test effort",
+        "accountable": "QA lead",
+        "depends_on": [
+          "TASK-013"
+        ],
+        "tests": [
+          "TC-007"
+        ]
+      }
+    ],
+    "milestones": [
+      {
+        "id": "MS-001",
+        "name": "Prototype and scope reviewed",
+        "tasks": [
+          "TASK-002",
+          "TASK-004",
+          "TASK-006"
+        ],
+        "acceptance": "Review synthetic catalogue, details and cart."
+      },
+      {
+        "id": "MS-002",
+        "name": "Local reference acceptance",
+        "tasks": [
+          "TASK-002",
+          "TASK-004",
+          "TASK-006",
+          "TASK-008",
+          "TASK-010",
+          "TASK-012",
+          "TASK-014"
+        ],
+        "acceptance": "Review executed selected local tests; production acceptance remains separate."
+      }
+    ],
+    "other_costs": [
+      {
+        "name": "Illustrative local lab overhead",
+        "cost_minor": 300000
+      }
+    ],
+    "raid": [
+      {
+        "id": "ASM-001",
+        "kind": "assumption",
+        "description": "Resource capacities and rates are synthetic; no real provider onboarding.",
+        "owner": "Project manager",
+        "status": "proposed"
+      }
+    ],
+    "communication": [
+      {
+        "audience": "Product team",
+        "cadence": "Weekly",
+        "owner": "Project manager",
+        "channel": "Status report and risk review"
+      }
+    ]
+  }
+}

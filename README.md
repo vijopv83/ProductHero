@@ -63,7 +63,7 @@ Imagine a small jewellery retailer called **Aurelia Studio** (a fictional busine
 
 The owner wants an online storefront. A product owner needs to define scope, a designer needs to make it usable, developers need precise rules, QA needs testable acceptance criteria and the project manager needs a credible plan.
 
-**This e-commerce story is an illustrative worked design and implementation scenario, not an already built or tested e-commerce application.** All sample decisions, prices, orders and estimates below are synthetic. The repository's separately runnable [request-review reference](examples/review-journey/README.md) demonstrates verified prototype-to-real-application mechanics. It is not an e-commerce acceptance test.
+**The story now has a limited executable [Aurelia Studio showcase](examples/aurelia-studio/README.md).** All sample decisions, prices, orders and estimates below are synthetic. The runnable subset is deliberately narrower than the proposed production story: simulated payments, no real tax/shipping, local identity and SQLite. The separately runnable request-review reference remains available. See the showcase CI evidence for actual checks; no production acceptance is implied.
 
 Follow the story in sequence, or start at whichever chapter matches your current problem.
 
@@ -421,7 +421,7 @@ accessibility and performance checks. Maintain stable IDs and actual evidence.
 Prepare migration, rollback and operational plans. Do not deploy without approval.
 ```
 
-**Deliverables:** actual source when implemented, architecture decisions, schema/migrations, API contracts, configuration without secrets, test suite, operational readiness and rollback plan. Engineering gates E0–E5 apply from scope through acceptance. The store described here is not implemented in the repository.
+**Deliverables:** actual source when implemented, architecture decisions, schema/migrations, API contracts, configuration without secrets, test suite, operational readiness and rollback plan. Engineering gates E0–E5 apply from scope through acceptance. The limited [Aurelia reference](examples/aurelia-studio/README.md) implements catalogue, cart, atomic simulated checkout, local authorization, fulfilment and simulated refund; the full production architecture remains proposed.
 
 [Actual application engineering](references/actual-application-engineering.md) · [Implementation prompt template](templates/artifacts/build-actual-application.md) · [Runnable limited technical reference](examples/review-journey/README.md) · [Detailed technical story](REFERENCE-JOURNEY.md)
 
@@ -466,6 +466,10 @@ until authorized and the required real checks pass.
 
 [Artifact management](references/artifact-management.md) · [Generated technical sample package](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15899887192) (request-review, not e-commerce; Actions retention applies).
 
+### Run Aurelia Studio yourself
+
+[Build the complete executable showcase](examples/aurelia-studio/README.md) from its permanent source. Generate the offline HTML, modular files, canonical requirements, design, planning, commercial model, implementation prompt, quality dashboard and local backend evidence. Actual CI status is separate from this documentation.
+
 ### One story, one evolving product definition
 
 An example logical workspace:
@@ -490,7 +494,7 @@ This is an illustrative organization, not an automatic inventory. Native canonic
 
 ## Try the reference project
 
-The verified technical reference is a small independent request-review application, not the jewellery store above. It demonstrates real mock-to-API/persistence mechanics, artifact generation and planning. The e-commerce story is a proposed walkthrough; it does not have a runnable implementation here. The technical example is available as code, not only as a suggested prompt. Use a local authorized checkout, fresh output directories and a synthetic database. Install the approved prerequisites for the tasks you run; Python 3.12 and Node 22 are used in CI.
+The verified technical reference is a small independent request-review application, separate from the jewellery store above. It demonstrates real mock-to-API/persistence mechanics, artifact generation and planning. The e-commerce story has its own limited executable [showcase](examples/aurelia-studio/README.md); this older technical reference remains available as an independent example. The technical example is available as code, not only as a suggested prompt. Use a local authorized checkout, fresh output directories and a synthetic database. Install the approved prerequisites for the tasks you run; Python 3.12 and Node 22 are used in CI.
 
 **1. Generate and inspect the complete product artifacts** (from the ProductHero root):
 
