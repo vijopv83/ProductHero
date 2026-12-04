@@ -16,7 +16,8 @@ def snapshot(page, selectors):
           text:e.innerText??e.textContent, value:e.value??null, disabled:e.disabled??null,
           hidden:!!e.hidden, theme:e.getAttribute('data-theme'), palette:e.getAttribute('data-palette'),
           width:getComputedStyle(e).width, color:getComputedStyle(e).color,
-          background:getComputedStyle(e).backgroundColor, padding:getComputedStyle(e).padding
+          background:getComputedStyle(e).backgroundColor, padding:getComputedStyle(e).padding,
+          naturalWidth:e.naturalWidth??null, naturalHeight:e.naturalHeight??null
         }))""")
     return result
 
@@ -83,6 +84,13 @@ def verify(out,plan,report_path):
                                     if step.get("contains") and step["contains"].encode() not in data:
                                         raise AssertionError("Download missing expected content")
                                     downloads.append({"filename":d.suggested_filename,"sha256":hashlib.sha256(data).hexdigest()})
+                                elif step["action"]=="expect_style":
+                                    actual=page.locator(step["selector"]).evaluate("(e,p)=>getComputedStyle(e).getPropertyValue(p)",step["property"])
+                                    if actual!=step["value"]: raise AssertionError("Style mismatch: "+str(actual))
+                                elif step["action"]=="expect_image":
+                                    expect(page.locator(step["selector"])).to_be_visible()
+                                    if not page.locator(step["selector"]).evaluate("e=>e.complete&&e.naturalWidth>0"):
+                                        raise AssertionError("Image failed to decode")
                                 else:
                                     run_steps(page,[step])
                             info["observations"]=snapshot(page,case["observe"])

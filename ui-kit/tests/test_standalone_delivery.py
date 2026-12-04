@@ -30,13 +30,14 @@ def main(out):
             assert z.read("index.html")== (out/"standalone.html").read_bytes()
         plan={"cases":[
           {"id":"maker-checker-reset-and-download","observe":["#compile-proof","#embedded-logo","#detail-state","#all-count","#pending-count","#theme","#feedback"],"steps":[
-            step("click","button:has-text('Open REQ-001')"),step("expect_disabled","#approve"),
+            step("expect_style","#compile-proof","17px",property="padding-top"),step("expect_image","#embedded-logo"),
+            step("click","button[aria-label='Open REQ-001']"),step("expect_disabled","#approve"),
             step("click","#submit"),step("expect_text","#detail-state","Submitted"),
             step("select","#role","checker"),step("click","#return"),step("fill","#reason","Correction"),
             step("click","#return"),step("expect_text","#detail-state","Returned"),
             step("select","#theme","dark"),step("expect_text","#detail-state","Returned"),
             step("select","#theme","mono"),step("expect_text","#detail-state","Returned"),
-            step("click","#reset-demo-now"),step("click","button:has-text('Open REQ-001')"),step("expect_text","#detail-state","Draft"),
+            step("click","#reset-demo-now"),step("click","button[aria-label='Open REQ-001']"),step("expect_text","#detail-state","Draft"),
             step("download","#export",contains="REQ-001")]},
           {"id":"responsive-keyboard","viewport":{"width":360,"height":800},"observe":["#compile-proof","#embedded-logo","#tab-context","#context-panel","#theme"],"steps":[
             step("fill","input[type=search]","not present"),step("expect_visible","text=No matching records"),
