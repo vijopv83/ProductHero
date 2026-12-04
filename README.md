@@ -4,7 +4,7 @@
 
 Most product ideas do not begin with a specification. They begin with a problem, a conversation, a screenshot, an existing application or a sentence like: "We need a better way to manage approvals."
 
-ProductHero helps you turn that starting point into an interactive product prototype, a connected set of design and business artifacts, a tested project plan, and a handoff for building the actual application.
+ProductHero helps you turn that starting point into an interactive product prototype, a connected set of design and business artifacts, an input-driven project plan, and a handoff for building the actual application.
 
 One standalone AI skill. No external AI skills required. Designed for Codex and other compatible agents with authorized workspace and execution tools.
 
@@ -418,7 +418,8 @@ Office and PDF files require visual review; PDF currently has a limited characte
 
 ```bash
 cd ui-kit
-npm ci
+# If a reviewed package-lock.json exists, use npm ci; otherwise npm install.
+npm install
 cd ..
 python scripts/standalone_delivery.py examples/review-journey/mock /tmp/ph-story-mock --version synthetic-1
 python -m pip install -r starter/requirements-dev.txt

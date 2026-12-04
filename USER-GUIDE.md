@@ -432,7 +432,7 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ## What is verified?
 
-ProductHero has 135 registered capability contracts. The prior integrated planning candidate's [native core, browser, standalone and artifact CI](https://github.com/vijopv83/ProductHero/actions/runs/47444561915) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
+ProductHero has 135 registered capability contracts. The integrated reference candidate's [native core, browser, standalone, benchmark and artifact CI](https://github.com/vijopv83/ProductHero/actions/runs/47446179235) passed, including local CSS compilation, synthetic workflow assertions, design artifacts and the real local application approval test. See the [README evidence table](README.md#evidence-not-promises) for the exact scope. These are package checks, not complete agent behavior or product acceptance.
 
 The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 135 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
