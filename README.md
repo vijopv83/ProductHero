@@ -2,7 +2,7 @@
 
 **From a rough idea to a product you can demonstrate, test, plan and build.**
 
-Most product ideas do not begin with a specification. They begin with a problem, a conversation, a screenshot, an existing application or a sentence like: "We need a better way to manage approvals."
+Most product ideas do not begin with a specification. They begin with a problem, a conversation, a screenshot, an existing application or a sentence like: "We want customers to buy our products online."
 
 ProductHero helps you turn that starting point into an interactive product prototype, a connected set of design and business artifacts, an input-driven project plan, and a handoff for building the actual application.
 
@@ -10,7 +10,7 @@ One standalone AI skill. No external AI skills required. Designed for Codex and 
 
 **Idea → Research → Requirements → Design → Prototype → Testing → Project Planning → Actual Application → Delivery**
 
-[Get started](#get-started) · [Follow the worked example](#follow-one-product-from-idea-to-delivery) · [Try the actual example](#try-the-reference-project) · [Choose a delivery mode](#choose-your-delivery-mode) · [Full user guide](USER-GUIDE.md)
+[Get started](#get-started) · [Follow the worked example](#follow-one-product-from-idea-to-delivery) · [Run the verified technical reference](#try-the-reference-project) · [Choose a delivery mode](#choose-your-delivery-mode) · [Full user guide](USER-GUIDE.md) · [Technical story](REFERENCE-JOURNEY.md)
 
 ## Get started
 
@@ -38,7 +38,8 @@ Design and build a working interactive HTML prototype.
 Test the agreed workflows and produce actual evidence.
 Generate the applicable design, requirements, QA and project planning artifacts.
 When I approve the engineering handoff, prepare the actual-application
-implementation prompt and plan. Do not deploy without explicit approval.
+implementation prompt and plan. Include release, rollback, operations and
+maintenance decisions. Do not deploy without explicit approval.
 ```
 
 You do not have to answer a large questionnaire before seeing progress. ProductHero should ask deeper questions when risk or ambiguity warrants it, propose assumptions when appropriate, and proceed with confirmed work. A clear, approved task does not require repeated discovery. The actual application and any external deployment are separately scoped decisions.
@@ -56,345 +57,440 @@ For project-only installation, use the product's `.agents/skills/producthero/` f
 
 ## Follow one product from idea to delivery
 
-### Meet the use case: independent request approval
+### Meet the shop owner: a jewellery business wants to sell online
 
-Imagine an operations team that currently receives requests through email and spreadsheets. They need a single place for makers to submit requests, independent reviewers to approve or reject them, and everyone to understand the outcome.
+Imagine a small jewellery retailer called **Aurelia Studio** (a fictional business). Its owner sells through a shop and messages, repeatedly answering questions about designs, prices, sizes and availability. Customers have no dependable way to browse products, place an order or track delivery.
 
-This is our **synthetic reference use case**, not a real client's data or a market research finding. The repository contains a runnable mock, a canonical sample definition, a local real HTTP/SQLite application and executed CI tests. The conversations below are illustrative examples of how an agent should clarify decisions, not a recorded user interview or actual approval.
+The owner wants an online storefront. A product owner needs to define scope, a designer needs to make it usable, developers need precise rules, QA needs testable acceptance criteria and the project manager needs a credible plan.
 
-### 01 — Idea: start with the problem
+**This e-commerce story is an illustrative worked design and implementation scenario, not an already built or tested e-commerce application.** All sample decisions, prices, orders and estimates below are synthetic. The repository's separately runnable [request-review reference](examples/review-journey/README.md) demonstrates verified prototype-to-real-application mechanics. It is not an e-commerce acceptance test.
 
-> **You:** I want to build a request approval application. People should submit requests and someone should approve them.
+Follow the story in sequence, or start at whichever chapter matches your current problem.
 
-ProductHero does not start by choosing a dashboard template. It first establishes what problem the application should solve.
+### 01 — Idea: what are we actually trying to solve?
 
-| ProductHero asks | Example answer | Why it matters |
-|---|---|---|
-| Who submits requests? | Operations staff, acting as makers | Defines the primary user |
-| Who makes the decision? | A separate reviewer | Defines independence |
-| What problem exists today? | Requests are difficult to track in email | Sets the product objective |
-| Which request type comes first? | A simple amount-based request | Limits the MVP |
-| What should success look like? | Every submission has a visible decision and recorded history | Defines a measurable outcome |
-| What is out of scope? | Payments, external integrations and production rollout | Prevents scope creep |
+> **Owner:** I want an e-commerce website for my jewellery business. Make it premium and easy to buy from.
+>
+> **ProductHero:** Who should be able to buy, and what are they buying first?
+>
+> **Owner:** Start with ready-to-ship earrings and pendants at fixed prices.
+>
+> **ProductHero:** Does each design have its own stock, or do size, finish and other variants have independent stock and prices?
 
-A follow-up might be: "Does independent reviewer mean a different person, a distinct role, or both?" The example adopts separate maker/reviewer identities and roles; it does not infer an institution's actual policy.
+That answer changes the data model, product page and checkout. ProductHero should not choose a design before understanding the product.
 
-**Output:** problem brief, stakeholder map, scope, open questions, decision log and initial success criteria.
+| Adaptive discovery | Illustrative decision |
+|---|---|
+| Who buys? | Retail customers, primarily mobile users |
+| What is sold? | Ready-to-ship fixed-price jewellery |
+| Where are orders fulfilled? | One inventory location, domestic delivery only |
+| What distinguishes the shop? | Curated designs, clear product details and dependable order updates |
+| What is the first release? | Catalogue, product detail, cart, checkout, orders and staff fulfilment |
+| What is deferred? | Live gold-rate pricing, custom manufacture, marketplace sellers and international shipping |
+
+If the owner says made-to-order products are essential, ask about lead times, deposit, cancellations and stock semantics. If fixed-price stock is confirmed, do not interrogate them about gold-price formulas unnecessarily.
+
+**Success criteria:** agree on measurable goals such as checkout completion, accurate stock, payment/order reconciliation and fulfilment time. No baseline or target is assumed without evidence.
 
 ```text
 $producthero
-Discover this idea. Ask me one important question at a time.
-Separate known facts, proposed decisions and unknowns.
-Propose a small MVP and explain the trade-offs.
-Do not build until material scope and rules are agreed.
+
+I want an online jewellery store for ready-to-ship products.
+Help me discover the problem and define a practical MVP.
+Ask one material question at a time. Explain the trade-offs,
+reuse my answers and follow up when they expose another decision.
+Do not invent business policies or build unapproved scope.
 ```
+
+**Deliverables:** problem brief, personas, scope and exclusions, decision log, open questions and proposed success measures.
 
 [Discovery workflow](workflows/01-grill-me.md) · [Requirements module](modules/01-requirements.md)
 
-### 02 — Research: decide whether it is worth building
+### 02 — Research: should we build, configure or buy?
 
-> **You:** Should we build our own approval application or use an existing workflow tool?
+> **Owner:** Wouldn't it be cheaper to use an existing e-commerce platform?
+>
+> **ProductHero:** Which matters more in the first release: getting online quickly, retaining control over custom workflows, or minimizing long-term cost? What is your actual operating budget?
 
-Now ProductHero helps compare alternatives rather than assuming that software development is the answer. It can research competitors, identify differentiation, validate customer demand and calculate commercial scenarios.
+ProductHero can compare hosted commerce, an existing commerce stack, and a custom implementation. It should investigate real alternatives only when current evidence is available, not assert that custom development is always best.
 
-Questions to clarify:
+Ask about current sales volume, average order value, product photography costs, platform fees, payment processing, shipping, returns, inventory accuracy and required integrations. If the owner already has a platform, inspect its supported extension points before proposing a replacement.
 
-- Is the application for an internal team or a commercial SaaS product?
-- Which workflow tools are already available, and what exactly is missing?
-- How many requests, users and teams are expected?
-- What is the current time or cost per request? How will it be measured?
-- What are the budget, integration, data residency and audit constraints?
-- Which mandatory controls would rule out an alternative?
+An illustrative unit-economics input for a single ₹2,000 order might be:
 
-For the reference project, the assumed objective is to learn how an independent approval workflow works. No market sizing, competitor claim, measured customer ROI or purchasing decision has been established.
+| Assumption | Amount |
+|---|---:|
+| Net sales revenue, excluding tax | ₹2,000 |
+| Product cost | ₹1,100 |
+| Packaging | ₹80 |
+| Shipping subsidy | ₹120 |
+| Payment fee | ₹40 |
+| Expected return-related variable cost | ₹60 |
+| Contribution before acquisition and fixed overhead | ₹600 (30%) |
 
-For a commercial product, ProductHero can create a dated evidence register, competitor matrix, TAM/SAM/SOM assumptions, pricing hypotheses, unit economics, break-even and customer ROI calculations, sensitivity cases and MVP prioritization. Supplied figures and hypotheses must remain separate from sourced facts.
+These figures are arithmetic examples, not sourced rates or actual business margins. Taxes, discounts, acquisition costs, refunds, fixed overhead and revenue recognition must be modelled according to the approved rules; do not confuse contribution with net profit.
 
 ```text
 $producthero
-Compare building this request workflow with using existing tools.
-Ask about users, transaction volumes, current costs and mandatory controls.
-Use dated sources for competitor claims. Show assumptions separately.
-Recommend a validation experiment and an MVP decision; do not invent ROI.
+
+Compare hosted commerce, extending an existing platform and custom build.
+Research alternatives using dated sources, geography and current pricing.
+Ask about volumes, costs, fulfilment, returns, budget and differentiation.
+Prepare a competitor matrix, pricing assumptions, unit economics and
+MVP recommendation. Show sensitivity and evidence gaps.
 ```
 
-**Output:** research brief, customer discovery plan, alternatives, evidence, assumptions, commercial model and build-versus-buy decision.
+**Deliverables:** research brief, competitor/evidence matrix, customer discovery plan, alternatives, commercial model, ROI and assumptions where applicable.
 
-[Research module](modules/02-evidence.md) · [Commercial toolkit](commercial/README.md) · [Runnable calculator examples](commercial/examples/)
+[Evidence module](modules/02-evidence.md) · [Commercial toolkit](commercial/README.md) · [Calculator examples](commercial/examples/)
 
-### 03 — Requirements: make the behavior explicit
+### 03 — Requirements: turn buying and selling into explicit rules
 
-> **You:** We need a maker and a checker. The checker should be able to reject a request.
+> **Owner:** Customers should choose a product, pay and get it delivered.
+>
+> **ProductHero:** What happens if two customers try to buy the last available item? When should the stock be reserved, and when should that reservation expire?
 
-That sounds clear until ProductHero asks what happens outside the happy path.
+A store is not merely a catalogue. It contains business rules for money, inventory, identity, order state and fulfilment. The following are example proposals, not merchant policy.
 
-| Question | Reference answer / decision |
+| Decision area | Example clarification and proposed answer |
 |---|---|
-| Can the maker approve their own request? | No |
-| Can a reviewer submit requests? | No, under this example's separate roles |
-| Who can view a maker's requests? | That maker and the reviewer; not an unrelated maker |
-| What is required to reject? | A nonblank reason |
-| What happens after approval? | The request is no longer eligible for a second decision |
-| Can a rejected request be corrected and resubmitted? | Proposed in the canonical workflow; not implemented in the reference |
-| Which amount precision and limits apply? | Local reference accepts positive integer minor units up to 100,000,000; actual business limits require approval |
-| What real identity provider, retention and hosting policies apply? | Unresolved; confirm before production work |
+| Catalogue | Product, SKU, finish, dimensions, images, material and care information; each sellable variant has an SKU |
+| Price | Fixed SKU price for MVP; approve currency, tax inclusion, rounding and discounts |
+| Inventory | Track available and reserved quantities; reject a sale beyond availability |
+| Cart | Recheck price and stock at checkout; explain changes |
+| Customer | Guest checkout proposed; clarify consent, address and receipt requirements |
+| Shipping | Confirm serviceable locations, fees, dispatch estimates and tracking |
+| Payment | Use an approved provider; confirm success server-side, not from browser redirect alone |
+| Refunds | Confirm cancellation window, return eligibility, restocking and refund approval rules |
+| Staff roles | Catalogue editor, fulfilment operator and authorized refund approver; exact permissions require review |
 
-A question about rejection may expose another: "Should a correction replace the original request or create a linked version?" ProductHero records this as an open decision instead of silently implementing either approach.
+A follow-up about payment failure leads to another decision: what happens to the stock reservation if payment times out but a valid success event arrives later? Record the policy before implementing that path. Never assume payment status or use browser totals as the authoritative amount.
 
-The [canonical product definition](templates/artifacts/product.example.json) connects stable IDs:
+A proposed order lifecycle, with payment and fulfilment tracked separately where necessary:
+
+```mermaid
+flowchart LR
+    A[Cart] --> B[Validate price and stock]
+    B --> C{Available?}
+    C -->|No| D[Explain changes and return to cart]
+    C -->|Yes| E[Pending payment]
+    E --> F{Verified payment result}
+    F -->|Failure or timeout| G[Retry or resolve reservation]
+    F -->|Success| H[Confirmed]
+    H --> I[Packed]
+    I --> J[Shipped]
+    J --> K[Delivered]
+    H -.-> L[Cancellation or return request]
+    K -.-> L
+    L --> M[Reviewed refund or rejection]
+```
+
+This diagram is a proposal, not a final state machine. Late events, partial fulfilment, reservation expiry, return eligibility and refund state need explicit transition rules.
+
+Sample traceability:
 
 | Requirement | Feature | Screen | Test |
 |---|---|---|---|
-| REQ-001 — valid submission | F-001 | UI-001 | TC-001 — successful submit |
-| REQ-002 — independent decision | F-002 | UI-001 | TC-002 — deny maker approval |
+| REQ-001 — browse available products | F-001 Catalogue | UI-001 | TC-001 Filter and open product |
+| REQ-002 — choose a valid SKU | F-002 Product detail | UI-002 | TC-002 Unavailable variant |
+| REQ-003 — calculate cart total | F-003 Cart | UI-003 | TC-003 Price and quantity boundaries |
+| REQ-004 — place order safely | F-004 Checkout | UI-004 | TC-004 Last-item contention |
+| REQ-005 — verify payment | F-005 Payment | UI-005 | TC-005 Duplicate payment event |
+| REQ-006 — fulfil order | F-006 Staff workbench | UI-006 | TC-006 Invalid transition |
+| REQ-007 — controlled refund | F-007 Returns | UI-007 | TC-007 Unauthorized refund |
 
-BR-001 records independent approval and the rejection reason. The sample records are proposed, not real stakeholder approvals.
-
-```mermaid
-flowchart LR
-    A[Enter request] --> B{Valid input?}
-    B -->|No| C[Show validation]
-    C --> A
-    B -->|Yes| D[Submitted]
-    D --> E{Independent reviewer decision}
-    E -->|Approve| F[Approved]
-    E -->|Reject with reason| G[Rejected]
-    G -.-> H[Correction and resubmission: unresolved]
-```
-
-This is the illustrative workflow; the runnable reference submits directly and does not persist a Draft state or implement resubmission.
+Example acceptance criteria for REQ-004: Given one unit remains, when two customers attempt to reserve it concurrently, only one valid reservation may succeed; the other receives an understandable stock message. The actual implementation must verify this under concurrency, not simply simulate it.
 
 ```text
 $producthero
-Define BRD, PRD, SRS, workflows, roles, rules, field definitions and
-acceptance criteria. Use stable IDs. Ask follow-up questions about
-permissions, exceptions, data precision, history, integration and NFRs.
-Keep unapproved or unresolved rules explicit. Map requirements to tests.
+
+Define the e-commerce BRD, PRD, SRS and canonical product records.
+Ask about catalogue, variants, pricing, tax, stock, reservation expiry,
+checkout, payments, order state, fulfilment, refunds and permissions.
+Clarify one material uncertainty at a time; capture decisions.
+Produce workflow diagrams, rules, field dictionary, NFRs, backlog
+and requirement-to-feature-to-screen-to-test traceability.
 ```
 
-**Output:** reviewed product definition, specifications, workflows, rules, roles, backlog, test definitions, risks and decisions.
+**Deliverables:** versioned product.json, approved requirements and rules, workflows, role-permission contracts, data fields, acceptance criteria, test definitions and open decisions.
 
-[Canonical artifact engine](references/artifact-management.md) · [Output contract](references/output-contract.md)
+[Artifact management](references/artifact-management.md) · [Output contract](references/output-contract.md)
 
-### 04 — Design: decide how people will use it
+### 04 — Design: make jewellery easy to discover and trust
 
-> **You:** Make it look like a professional enterprise application, not a landing page.
+> **Owner:** I want it to feel premium, but I don't want the customer to struggle to find the Buy button.
+>
+> **ProductHero:** Should the design emphasize browsing the collection, product craftsmanship, or fast repeat purchase? Do you have approved photography, branding and font assets?
 
-ProductHero chooses task-first design. The maker needs a simple submission form; the reviewer needs a queue, request details and decision actions. A rejected request must show its reason; denied actions must not look available.
+A storefront and staff workbench have different jobs. The customer experience can use an expressive Persuade/Experience direction; the operational interface should emphasize Operate: clear status, efficient actions and data accuracy. ProductHero should propose alternatives when direction is open, not impose a luxury aesthetic on every screen.
 
-Before choosing colours or components, ask:
-
-- Desktop, mobile or both? Sidebar, top navigation or a compact workspace?
-- Is this a dense operations queue or a low-frequency approval form?
-- Which data and decisions must remain visible without scrolling?
-- What happens when the queue is empty, loading, read-only or unavailable?
-- Are there approved brand colours, fonts, accessibility targets and component standards?
-- Should appearance support Light, Dark and Black & White? Which design choices may change?
-
-The canonical sample describes UI-001 and CMP-001, a comfortable task-first design, system fonts and three semantic palettes. It specifies eight screen states, including permission denied and error. These are design contracts, not proof that the reference implements every state or theme.
-
-| Design artifact | Why it is useful |
+| Screen | Design intent |
 |---|---|
-| Design master and rationale | Agreed visual direction and decision history |
-| Screen map, layouts and wireframes | Navigation and task flow |
-| Screen and component contracts | Anatomy, behavior, keyboard and responsive rules |
-| Theme tokens JSON and CSS | Consistent editable design values |
-| Typography and brand guidelines | Visual hierarchy and asset governance |
-| State matrix | Loading, empty, error, disabled and permission states |
-| Theme preview and design traceability | Review appearance and link screens to requirements |
-| Design review | Static contrast and coverage gaps; actual rendered checks separately |
+| Home and collections | Editorial presentation, clear category entry, factual product claims |
+| Product listing | Mobile-friendly grid, search/filter, visible prices and availability |
+| Product detail | Licensed imagery, variant selector, dimensions, material, care and delivery details |
+| Cart | Editable quantities, clear totals, stock warnings and primary checkout action |
+| Checkout | Focused steps, address validation, explicit totals, accessible errors |
+| Confirmation and order tracking | Understandable payment and fulfilment status |
+| Staff order workbench | Filterable queue, clear transitions, permissions and exceptions |
+| Returns/refunds | Policy explanation, reason, decision and visible progress |
+
+Example proposed brand: warm ivory, charcoal text and restrained gold accents; use system typography until an approved local font is available. Gold is an accent, not a justification for poor contrast. Ask about small-screen layouts, keyboard/focus behavior, reduced motion, image alternatives, currency formatting and loading/empty/error/disabled/permission states.
+
+**Design artifacts are handoff material, not merely screenshots.**
+
+| Artifact | Contents |
+|---|---|
+| Design brief and master | Audience, direction, brand rationale and decisions |
+| Information architecture | Navigation, screen map and customer journeys |
+| Wireframes and screen contracts | Layout, mobile behavior, tasks and interaction rules |
+| Component contracts | Product card, variant selector, cart line, order row, validation and states |
+| Editable tokens and generated CSS | Semantic palettes, typography, spacing and density |
+| Theme preview | Light, Dark and Black & White where appropriate; review storefront and staff needs separately |
+| Asset and font governance | Source, usage rights, notices, fallback and local embedding |
+| Design trace and review | Screen/feature/test links, static contrast and missing-state checks; rendered review separately |
 
 ```text
 $producthero
-Design the maker and reviewer experience before coding.
-Ask about brand, information density, devices, navigation, typography
-and accessibility. Compare materially different directions if needed.
-Create screen contracts, component specs, states, semantic tokens,
-three themes and a design preview. Reuse approved components.
+
+Design a premium, mobile-first jewellery storefront and a task-first
+staff order workbench. Ask about brand, assets, devices, navigation,
+information hierarchy, accessibility and density.
+Propose alternatives if the visual direction is not approved.
+Deliver design master, screen and component contracts, states,
+tokens, CSS, typography, preview and traceability.
+Use licensed assets; don't claim a font is embedded unless it is.
 ```
 
-**Output:** design artifacts, not just a screenshot. The native generator creates eight design files from explicit inputs and checks 18 semantic text contrast pairs. System fonts are the offline default; named font profiles do not mean font files are embedded.
+**Deliverables:** reviewed design system, screen and component inventory, tokens, CSS, theme preview and design review evidence. The native design engine generates eight files from explicit canonical design inputs and performs 18 static semantic text contrast checks; those checks are not rendered accessibility certification.
 
-[Design artifact guide](references/design-artifacts.md) · [Design system starter](starter/design-system/) · [UI kit](ui-kit/README.md) · [Palette system](references/palette-system.md) · [Typography profiles](examples/font-profiles.md)
+[Design artifacts](references/design-artifacts.md) · [UI kit](ui-kit/README.md) · [Palettes](references/palette-system.md) · [Typography profiles](examples/font-profiles.md)
 
-### 05 — Prototype: make it work before building the backend
+### 05 — Prototype: let the owner experience the store
 
-> **You:** I want to show my stakeholders something they can actually use.
+> **Owner:** Can I see a working shopping journey before I commit to the full build?
+>
+> **ProductHero:** Yes. Should the demo include only customer shopping, or also stock, order fulfilment and refund handling by staff?
 
-ProductHero now builds an interactive static HTML application rather than a collection of screen images. For a new approved prototype it prefers locally compiled daisyUI, Tailwind CSS and vanilla JavaScript; it preserves an existing approved stack.
+Build the approved interactive static HTML scope, normally using compiled daisyUI, Tailwind CSS and vanilla JavaScript for new prototypes. Preserve the existing approved stack when extending an application.
 
-In the reference mock you can:
+Example walkthrough, using fictional products and in-memory or approved synthetic local data:
 
-1. Select the Maker role, enter 100 minor units and submit.
-2. Switch to Reviewer, inspect the Submitted request and approve or reject.
-3. Observe the changed status and reset the synthetic data to repeat the demo.
+1. Browse the collection and filter by category or finish.
+2. Open a pendant, choose an available variant and add it to the cart.
+3. Change quantity and see the recalculated totals.
+4. Enter a synthetic shipping address and select a simulated payment outcome.
+5. Show the order confirmation or a recoverable failure.
+6. Switch to the mock staff role and advance an order through fulfilment.
+7. Reset synthetic data for the next demonstration.
 
-The role selector and records are simulated. They are not a login system or real business persistence. The mock implements a small subset of the design and workflow contracts.
+A simulated payment must be visibly labelled. Do not collect real card details, connect a gateway, send messages, accept real orders or use production customer data. Mock role selection is not authentication.
 
 ```text
 $producthero
-Build the approved mock with daisyUI, Tailwind and JavaScript.
-Use realistic synthetic records and working forms, validation,
-role-based actions and rejection reasons. Preserve approved design.
-Keep modular source and deliver a self-contained offline HTML file.
-Include build metadata and parity verification; do not use runtime CDN.
+
+Build the approved e-commerce mock as working interactive HTML using
+compiled daisyUI, Tailwind CSS and JavaScript. Include customer and staff
+journeys, realistic synthetic products, variants, stock and order states.
+Simulate checkout and payment outcomes; never request real card data.
+Maintain modular source and export a self-contained offline HTML file.
+Test direct-file and modular HTTP behavior, reset and relevant parity.
 ```
 
-**Output:** modular HTML/CSS/JS, standalone.html, build report, verification report and optionally a Pages-ready ZIP after public-synthetic approval.
+**Deliverables:** runnable HTML, local assets, synthetic data, modular development source, standalone.html, build report, test evidence and optional approved public-synthetic Pages ZIP. Only supported static applications can be bundled; dependencies and asset licenses must be checked.
 
-[Reference mock source](examples/review-journey/mock/index.html) · [Standalone delivery engine](references/standalone-delivery.md) · [Build module](modules/04-build-html.md)
+[Build module](modules/04-build-html.md) · [Standalone delivery](references/standalone-delivery.md) · [Verified technical mock sample](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15901285050) (request-review, not e-commerce; Actions retention applies).
 
-[Download the tested reference mock and parity evidence from CI](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15901285050) (subject to Actions retention).
+### 06 — Testing: challenge the happy path
 
-### 06 — Testing: prove the agreed behavior
+> **Owner:** The demo looks good. Can we release it?
+>
+> **ProductHero:** A good-looking prototype proves neither real payments nor real stock integrity. Which checks must pass at the prototype gate, and which require a real backend and provider sandbox?
 
-> **You:** The screen works in my demo. What happens if someone tries to bypass the rules?
-
-ProductHero builds a test plan around requirements and failure paths rather than just checking whether pages open.
-
-| Scenario | Expected result | Evidence boundary |
+| Scenario | Prototype evidence | Actual application evidence |
 |---|---|---|
-| Submit a valid amount | Submitted request | Mock parity and real API/browser tests |
-| Maker attempts approval | Denied | Real API test; mock is not security |
-| Reviewer rejects without a reason | Denied | Real API test |
-| Unrelated maker reads records | Does not see the other maker's request | Real API test |
-| Reviewer repeats a final decision | Conflict; no second decision | Real API test |
-| Offline demo | Same exercised behavior as modular HTTP version | Chromium parity test |
-| Persisted decision and history | Stored in SQLite, visible after refresh | Real integration/browser tests |
+| Valid shopping journey | Working synthetic cart and checkout | E2E order and persisted state |
+| Out-of-stock SKU | Disabled/unavailable behavior | Server validation and concurrent reservation |
+| Price changes | Clear warning and recalculated mock totals | Server repricing, tax/rounding tests |
+| Payment failure or timeout | Simulated error/retry | Provider sandbox, reconciliation and recovery |
+| Duplicate payment notification | Simulated explanation | Verified event replay and idempotency |
+| Unauthorized staff action | Mock role visibility | Negative API authorization tests |
+| Refund request | Simulated workflow | Approved policy, provider refund and ledger reconciliation |
+| Mobile, keyboard and themes | Rendered browser checks | Real integrated user journey and accessibility checks |
 
-Ask which browsers, devices, role combinations, security boundaries, performance limits and accessibility targets matter. Check protected regression before and after changes. Do not treat a score as permission to ignore blockers.
-
-```text
-$producthero
-Audit the existing prototype and test its approved workflows.
-Cover role, negative, boundary, responsive, accessibility, visual
-and regression cases as applicable. Run the available tests.
-Generate actual evidence and an HTML quality report. Separate
-PASSED, FAILED, BLOCKED, NOT RUN, SKIPPED and MANUAL checks.
-```
-
-**Output:** test strategy, test cases, RTM, executable checks, screenshots, defect records, remediation/retest and quality report. Native tooling includes a 100-check UI/UX catalogue, 13 delivery gates, visual comparisons and selected browser evidence. Full accessibility and security acceptance require separate appropriate testing.
-
-[Verification module](modules/05-verify.md) · [Advanced verification](references/ui-ux/advanced-verification.md) · [CI benchmark sample](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15900138922)
-
-### 07 — Project Planning: turn scope into a delivery forecast
-
-> **You:** Now tell me how long the actual application will take and how much it will cost.
-
-ProductHero asks for the inputs that make a schedule defensible. It does not estimate cost from the number of screens.
-
-- What is the approved engineering scope? Who owns each work package?
-- What are the estimates, predecessors and effective daily capacities?
-- What is the start date, working calendar, holidays and sprint length?
-- What are the resource rates, additional costs and contingency?
-- Which milestone dates are targets versus commitments?
-- How will actual progress and changes be reported?
-
-The canonical example includes explicit synthetic task estimates, two resource pools, a holiday and cost rates.
-
-| Task | Effort | Forecast dates |
-|---|---:|---|
-| TASK-001 — implement submit | 16 h | Jan 4–5, 2027 |
-| TASK-002 — implement review (PERT 4/8/12 h) | 8 h | Jan 7, 2027 |
-| TASK-003 — verify submit | 4 h | Jan 7, 2027 |
-| TASK-004 — verify reviewer restrictions | 4 h | Jan 8, 2027 |
-
-With Jan 6 treated as a holiday in this fixture, the dependency-only critical path is 3 workdays; the resource-constrained forecast is 4 workdays. Engineering uses 8 effective hours/day at ₹1,000/hour, QA 4 at ₹600/hour. Total effort is 32 hours. The calculated budget is ₹32,780, including ₹1,000 other cost and 10% contingency. These are synthetic planning inputs, not a quote, approved commitment or real project estimate.
+Ask about browsers, devices, agreed performance limits, coverage, security controls and release blockers. Record actual executed results separately from authored tests. ProductHero's 100-check UI/UX catalogue and 13 delivery gates are a quality framework, not automatic certification of every store.
 
 ```text
 $producthero
-Use project-management delivery mode. Derive task candidates from
-the approved features and confirm estimates, dependencies, capacity,
-calendar and rates. Calculate CPM and resource forecast separately.
-Generate WBS, Gantt, milestone, sprint, budget, RAID, RACI, traceability,
-planned/actual tracking and project/sprint execution prompts.
+
+Audit the e-commerce prototype and execute applicable test cases.
+Cover shopping, variants, inventory, cart calculations, payment simulations,
+permissions, failures, mobile, keyboard, accessibility and visual regression.
+Separate actual evidence from unexecuted or manual checks.
+Create a detailed HTML quality report, defect list, remediation and retest.
+Plan real API, concurrency, payment-sandbox and security tests separately.
 ```
 
-**Output:** project charter, plan JSON, schedule and resource CSV/XLSX, dependency matrix, Gantt HTML, budget, milestone/sprint plan, RAID/RACI and baseline change impact. The engine calculates from explicit inputs; it does not provide optimal resource scheduling or automated effort inference.
+**Deliverables:** test strategy, manual and automation cases, RTM, actual results, screenshots, quality report, defect register and readiness decision.
 
-[Project planning guide](references/project-planning.md) · [Synthetic planning input](templates/artifacts/product.example.json)
+[Verification module](modules/05-verify.md) · [Advanced verification](references/ui-ux/advanced-verification.md)
 
-### 08 — Actual Application: replace simulated behavior with real engineering
+### 07 — Project Planning: estimate delivery with evidence
 
-> **You:** The demo is approved for the next stage. Build the real application.
+> **Owner:** What will it take to build the actual online store?
+>
+> **ProductHero:** Which scope is approved, who is available, what are their effective working hours and rates, and which dependencies must finish before another task can start?
 
-At this stage the agent must stop treating the mock as the system of record. ProductHero's default is still a static prototype; actual-application engineering is opt-in, in an authorized repository with reviewed scope and tools.
+The following is an illustrative planning input, not an executed ProductHero forecast or a commitment. It excludes a platform selection decision, legal review, provider onboarding, production migration and launch support until those tasks are explicitly estimated.
 
-Clarify again before committing to architecture:
+| Work package | Role | Illustrative hours | Predecessors |
+|---|---|---:|---|
+| WP-01 Approved commerce scope and contracts | BA | 16 | — |
+| WP-02 Storefront and staff design | Designer | 24 | WP-01 |
+| WP-03 Catalogue, SKU and inventory API | Backend | 40 | WP-01 |
+| WP-04 Storefront and cart | Frontend | 40 | WP-02, WP-03 |
+| WP-05 Checkout, payment sandbox and order state | Backend | 48 | WP-03 |
+| WP-06 Staff fulfilment and return flows | Frontend | 32 | WP-02, WP-05 |
+| WP-07 Integration, negative and concurrency tests | QA | 32 | WP-04, WP-05, WP-06 |
+| Total | | 232 | |
 
-- Is there an existing stack, database or approved hosting platform?
-- Which identity provider, session policy, tenant and record-level permissions apply?
-- Which operations need transactions, idempotency, audit events and recovery?
-- What data retention, encryption, migration and integration policies apply?
-- What performance and operational targets must be measured?
-- Who approves the release, security review, rollback and deployment?
+An actual forecast requires stable TASK IDs linked to canonical features, separate task estimates, calendars, effective resource capacities, hourly rates, milestone targets and explicit costs. A dependency-only CPM forecast is not the same as a resource-constrained schedule; the engine calculates both after valid inputs are supplied. No completion date or budget is implied by this sample table.
 
-The example is deliberately limited: local Python HTTP server, HTML frontend, SQLite storage and simple local Basic authentication with server-side maker/reviewer roles. The actual application has real API calls rather than simulated role switching.
+```text
+$producthero
+
+Use project-management delivery mode for the approved e-commerce scope.
+Derive work packages, confirm estimates with owners, and ask for available
+resource pools, rates, working calendar, holidays and milestone targets.
+Calculate CPM separately from the capacity-constrained schedule.
+Deliver WBS, Gantt, budget, sprint plan, milestones, RAID/RACI,
+requirement-task-test links, actuals tracking and execution prompts.
+Compare any change with the approved baseline; do not invent commitments.
+```
+
+**Deliverables:** project charter, schedule, WBS, Gantt, resource plan, budget, sprint allocations, RAID/RACI, milestone plan, change impact, XLSX/CSV and project/sprint execution prompts. The engine supports explicit inputs, not automatic reliable effort inference or optimal scheduling.
+
+[Project planning guide](references/project-planning.md) · [Runnable planning fixture](templates/artifacts/product.example.json) (independent request review).
+
+### 08 — Actual Application: replace mock behavior with real engineering
+
+> **Owner:** The prototype is approved. Build the actual store.
+>
+> **ProductHero:** Are we extending an approved commerce platform, integrating existing inventory systems, or building custom services? Who approves the security and payment architecture?
+
+The actual implementation is explicitly authorized work in the chosen product repository. ProductHero's normal build remains a static prototype. The engineering handoff is not itself a deployed commerce system.
 
 ```mermaid
 flowchart LR
-    A[Browser UI] --> B[HTTP API]
-    B --> C[Server authorization and validation]
-    C --> D[SQLite requests]
-    C --> E[Transactional history]
+    A[Storefront] --> B[Commerce backend]
+    S[Staff portal] --> B
+    B --> C[(Product, inventory and order data)]
+    B --> D[Approved payment provider]
+    D --> E[Verified events]
+    E --> B
+    B --> F[Approved shipping integration]
+    B --> G[Audit and reconciliation]
 ```
 
-| Mock | Actual local reference |
+This is a proposed logical architecture; a hosted commerce platform may provide several of these boundaries. Confirm the actual stack, hosting, data model and responsibilities before implementing.
+
+| Replace this in the mock | With this in the actual application |
 |---|---|
-| Demo role selector | Authenticated local identities |
-| In-memory requests | SQLite persisted records |
-| Simulated submit | POST /api/requests |
-| Simulated approve/reject | POST /api/decision |
-| UI-only visibility | Server-side role and record checks |
-| Reset synthetic demo | Actual test databases created for isolation |
+| Synthetic product array | Approved catalogue and SKU persistence |
+| Browser totals | Server-calculated authoritative prices and approved tax rules |
+| Simulated stock | Transactional inventory reservation and expiry policy |
+| Demo role switch | Actual identity, server-side roles and record permissions |
+| Mock payment outcome | Approved provider integration, verified events and idempotency |
+| Local order list | Persistent order state, history and reconciliation |
+| Fake tracking | Authorized fulfilment/shipping integration with retry handling |
+
+Follow-up questions include: guest vs account identity, data retention, price snapshots, handling late payment success, refunds, backup/recovery, deployment environment, accessibility and performance targets. Keep unknown policies open rather than choosing silently. Avoid handling raw card data where an approved provider-hosted approach suffices; actual compliance requirements need qualified review.
 
 ```text
 $producthero
-Use the approved product definition, design artifacts, prototype,
-test cases and implementation prompt to build actual vertical slices.
-Inspect the target repository and confirm material architecture and
-security decisions. Implement real APIs, data, authorization, business
-transactions and tests. Preserve approved behavior and report gaps.
-Do not deploy or use production credentials without separate approval.
+
+Build the actual e-commerce application, not another static mock.
+Use the approved canonical definition, design, prototype, plan and tests.
+Inspect the target repo and confirm the commerce architecture and
+material identity, payment, inventory and security decisions.
+Implement authorized vertical slices with real persistence, API validation,
+server-side permissions, transactions, verified payment events, fulfilment
+and refund workflows. Use approved sandbox integrations and secret management.
+Run unit, integration, E2E, negative authorization, concurrency, recovery,
+accessibility and performance checks. Maintain stable IDs and actual evidence.
+Prepare migration, rollback and operational plans. Do not deploy without approval.
 ```
 
-**Output:** runnable source, reviewed architecture decisions, API and data contracts, setup, tests and evidence. The engineering workflow covers E0–E5 from scope through release acceptance. A full production system also requires real identity, TLS, tenant isolation where applicable, operations, backup/recovery, migrations and security acceptance. These are not certified by the local reference.
+**Deliverables:** actual source when implemented, architecture decisions, schema/migrations, API contracts, configuration without secrets, test suite, operational readiness and rollback plan. Engineering gates E0–E5 apply from scope through acceptance. The store described here is not implemented in the repository.
 
-[Actual application engineering workflow](references/actual-application-engineering.md) · [Implementation prompt](templates/artifacts/build-actual-application.md) · [Runnable reference application](examples/review-journey/README.md)
+[Actual application engineering](references/actual-application-engineering.md) · [Implementation prompt template](templates/artifacts/build-actual-application.md) · [Runnable limited technical reference](examples/review-journey/README.md) · [Detailed technical story](REFERENCE-JOURNEY.md)
 
-### 09 — Delivery: give everyone the right artifacts
+### 09 — Delivery: launch responsibly and keep improving
 
-> **You:** I need one package for the client, developers, testers and project manager.
+> **Owner:** We have a working application. Who needs what before launch, and what happens after?
+>
+> **ProductHero:** Who signs off on business policy, security, testing, payments and fulfilment? What is the rollback trigger, and who owns incidents after launch?
 
-ProductHero connects artifacts to stable IDs and a versioned canonical snapshot. It can regenerate and verify deterministic outputs, compare revisions and identify candidate change impacts. Semantic business accuracy and actual source behavior still require review.
+The complete package should support stakeholders from the first demo through ongoing maintenance.
 
-| Audience | What they receive |
+| Audience | Handoff |
 |---|---|
-| Product owner / BA | Brief, requirements, workflows, business rules, decisions and backlog |
-| Designer | Master, tokens, CSS, screen/component contracts, preview and review |
-| Client | Interactive offline HTML, walkthrough, UAT scenarios and open decisions |
-| Developer | Specifications, design, fields, integration assumptions and actual-application prompt |
-| QA | Test strategy, cases, RTM, evidence, defects and retest scope |
-| Project manager | Charter, WBS, estimates, resource forecast, Gantt, cost, RAID/RACI |
-| Engineering lead | Actual source when explicitly implemented, tests, setup and release/rollback decisions |
+| Founder/product owner | Business case, MVP decisions, roadmap, risks, launch metrics |
+| BA | Canonical records, BRD/PRD/SRS, workflows and rules |
+| Designer | Master, tokens, CSS, screen/component specs and review |
+| Client/merchant | Offline prototype, walkthrough, UAT scenarios and unresolved decisions |
+| Developer | Specifications, actual-application prompt, reviewed implementation and setup |
+| QA | Cases, RTM, automation, actual evidence, defects and retest scope |
+| Project manager | Charter, schedule, budget, milestones, RAID/RACI and execution prompts |
+| Operations/release owner | Runbook, monitoring, backup/restore, incident contacts and rollback decisions |
+
+Before release, review the target environment, migrations, secrets, payment sandbox evidence, order/payment reconciliation, accessibility/security checks, privacy and operational acceptance. Obtain explicit sign-off and authorization for deployment. Do not mark these complete from a mock or a generated checklist.
+
+After release, the ongoing workflow should review agreed metrics (conversion, payment failures, stock mismatches, dispatch SLA, return/refund rates and incidents), triage defects, assess change impacts, regenerate affected artifacts and retest. Metric baselines, alert thresholds, owners, frequency and service targets must be established from actual operations; do not invent them. Monitoring infrastructure and maintenance execution require the real environment and tools.
 
 ```text
 $producthero
-Use complete delivery mode. Generate applicable specifications,
-design and planning artifacts, test cases and traceability,
-implementation and execution prompts, and a searchable documentation portal.
-Export DOCX, XLSX, PDF and PPTX if requested and supported.
-Verify the canonical outputs and package only reviewed private attachments.
-Show actual test results, remaining gaps and release decision.
+
+Use complete delivery mode and prepare the launch and maintenance handoff.
+Generate applicable requirements, design, quality and planning artifacts,
+actual-application and execution prompts, native document exports if requested,
+and a private hash-verified delivery package.
+Review the approved release criteria, deployment and rollback plan,
+security/privacy acceptance, monitoring, recovery and support ownership.
+Define a change-control and maintenance workflow with actual evidence.
+Do not publish, deploy, send customer data or claim release readiness
+until authorized and the required real checks pass.
 ```
 
-**Output:** canonical artifact folder, optional native Office/PDF exports, private ZIP and hash inventory. The ZIP does not automatically gather the whole workspace. Explicitly approve each attachment, including source, mock and evidence. No public hosting, GitHub release or application deployment without authorization.
+**Deliverables:** complete product package, walkthrough, quality evidence, release notes, acceptance and operations plans, maintenance/change procedure and explicit blockers. The native artifact generator does not itself deploy or operate a production store.
 
-[Artifact engine](references/artifact-management.md) · [Download the generated design, planning and Office sample](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15899887192) (subject to Actions retention).
+[Artifact management](references/artifact-management.md) · [Generated technical sample package](https://github.com/vijopv83/ProductHero/actions/runs/47446179235/artifacts/15899887192) (request-review, not e-commerce; Actions retention applies).
+
+### One story, one evolving product definition
+
+An example logical workspace:
+
+```text
+aurelia-store/
+  product.json                # reviewed canonical scope and decisions
+  research/                   # sources, alternatives and assumptions
+  design-system/              # design master, tokens and contracts
+  site/                       # maintainable static mock
+  dist/standalone.html        # offline demo
+  artifacts/                  # generated specs, design, RTM, planning, prompts
+  office/                     # optional native documents
+  application/                # real code only after explicit engineering approval
+  tests/                      # actual executable suites
+  evidence/                   # executed results and unresolved gaps
+  operations/                 # approved runbooks, rollback and maintenance plans
+  delivery.zip                # explicit reviewed private attachments
+```
+
+This is an illustrative organization, not an automatic inventory. Native canonical outputs are flat and manifest-verified; keep them intact until verification. Actual runtime code, deployment and operational artifacts depend on authorized engineering scope.
 
 ## Try the reference project
 
-The example is available as code, not only as a suggested prompt. Use a local authorized checkout, fresh output directories and a synthetic database. Install the approved prerequisites for the tasks you run; Python 3.12 and Node 22 are used in CI.
+The verified technical reference is a small independent request-review application, not the jewellery store above. It demonstrates real mock-to-API/persistence mechanics, artifact generation and planning. The e-commerce story is a proposed walkthrough; it does not have a runnable implementation here. The technical example is available as code, not only as a suggested prompt. Use a local authorized checkout, fresh output directories and a synthetic database. Install the approved prerequisites for the tasks you run; Python 3.12 and Node 22 are used in CI.
 
 **1. Generate and inspect the complete product artifacts** (from the ProductHero root):
 
@@ -471,15 +567,15 @@ The [full user guide](USER-GUIDE.md) preserves the detailed prompts, domain cata
 
 ## What happens when requirements change?
 
-Suppose the operations owner now asks for a second reviewer above a threshold. ProductHero should first ask: What threshold? Which roles? Is approval sequential? What happens to in-flight requests? Who can override? Which rules are approved?
+Suppose the jewellery store owner now requests split shipments and partial refunds. ProductHero should first ask: Which order lines can ship separately? How are shipping fees, discounts and taxes allocated? What is the refund limit? What happens to in-flight orders? Which staff roles approve exceptions? Which rules are approved?
 
 It then maps the proposed change to requirement, business rule, screen, component, feature, test, task and release impacts; preserves stable IDs; regenerates affected records; verifies actual source dependencies and runs relevant regression. Compare the new canonical snapshot to the previous baseline. Recalculate project dates and costs only from reviewed planning inputs.
 
 ```text
 $producthero
-Add a second reviewer above an approved amount threshold.
-First inspect the existing application and clarify the threshold,
-approval sequence, in-flight cases and permissions.
+Add split shipments and partial refunds to the approved store.
+Inspect actual source and clarify allocation rules, provider behavior,
+in-flight orders, inventory changes, refund limits and permissions.
 Show impacted requirements, design, source, tests, tasks and budget.
 After approval implement the change, preserve existing features,
 regenerate affected artifacts and execute protected regression.
