@@ -12,11 +12,43 @@ Semantic HTML5, local compiled Tailwind CSS, vanilla JavaScript by default. Work
 
 New prototypes prefer [ProductHero UI kit](ui-kit/README.md) with pinned daisyUI 5.8.3, Tailwind 4.1.18 and local HTML/JS. Reuse the [13 registered component patterns](ui-kit/components.json) and inspect the [workbench](ui-kit/site/index.html) rather than generating routine markup repeatedly. Existing products retain their approved UI stack. Compile once with `cd ui-kit && npm install && npm run build && npm run check`; store the generated CSS locally and regenerate when classes change. This candidate has original fallback CSS, but daisyUI compilation/lockfile are pending. No runtime CDN. Theme parity and real browser tests are required. No measured time saving yet.
 
+## Reusable prototype runtime and new-project scaffold
+
+For new projects use the [runtime foundation](prototype-runtime/README.md) alongside the existing 13 UI kit examples. Seven runtime patterns (scoped data table, keyboard tabs, disclosure, live feedback, CSV export, theme and native dialog) share reusable state, validation, transitions and synthetic history utilities. They are not a complete component library or production security/accounting layer.
+
+From the skill checkout:
+
+```bash
+cd ~/.agents/skills/producthero/ui-kit
+npm install
+npm run build
+npm run check
+cd ..
+python3 scripts/scaffold.py ~/my-new-prototype
+python3 -m http.server 8000 --directory ~/my-new-prototype/site
+```
+
+Open http://localhost:8000. The destination must not already exist and its parent must exist. If CSS compilation is blocked, explicitly use `python3 scripts/scaffold.py ~/my-new-prototype --allow-fallback` to use original local CSS (not compiled daisyUI). The scaffold refuses a stale or mismatched compiled build. Use a new path; do not overwrite an existing application. New class usage requires recompilation. The scaffold example is a synthetic review workflow, not your completed product.
+
+Then open the product workspace in Codex:
+
+```text
+$producthero
+
+Inspect the approved requirements. Reuse the runtime and existing UI
+components. Replace the illustrative workflow and data with our approved
+roles, rules, screens, exceptions and tests. Ask only material gaps.
+Implement working HTML, not just a specification. Preserve existing
+approved features and report actual verification evidence.
+```
+
+Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the scaffold example start the local server and run `python3 prototype-runtime/tests/test_browser.py` with approved Python Playwright/Chromium prerequisites. The current candidate has ten core cases exercised in a JavaScript sandbox with assertion shim; native Node, scaffold Python and browser execution are pending. No measured effort reduction.
+
 ## Install and invoke
 
 ### Codex
 
-The v1.7.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.8.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -178,7 +210,7 @@ ProductHero uses domain knowledge to choose the correct business workflows, cont
 
 ### How to select and combine packs
 
-ProductHero has **15 industry packs, 12 BFSI specialist overlays and 16 reusable business modules** — 43 selectively loaded local references, not separate skills or completed applications. Use the [full catalogue](domains/README.md) and [composition procedure](references/domain-composition.md). The six lifecycle modules remain unchanged.
+ProductHero has **16 industry packs, 12 BFSI specialist overlays, 20 Fund Administration overlays and 16 reusable business modules** — 64 selectively loaded local references, not separate skills or completed applications. Use the [full catalogue](domains/README.md) and [composition procedure](references/domain-composition.md). The six lifecycle modules remain unchanged.
 
 Choose a primary domain, optional additional domains, applicable BFSI overlays and only the horizontal business modules needed by the approved requirements. Ordinary language is sufficient; IDs make selection repeatable. Overlapping guidance is reconciled in one canonical requirements/rules register; no pack automatically authorizes scope expansion.
 
@@ -201,6 +233,45 @@ Choose a primary domain, optional additional domains, applicable BFSI overlays a
 | DOM-13 | [Agriculture & AgriTech](domains/agriculture-agritech.md) | Operate / Branch desk |
 | DOM-14 | [Government & Public Services](domains/government-public-services.md) | Operate / Guided setup |
 | DOM-15 | [Hospitality & Travel](domains/hospitality-travel.md) | Operate / Guided setup |
+
+| DOM-16 | [Fund Administration](domains/fund-administration.md) | Operate / Ledger clarity |
+
+#### Fund Administration specialist overlays
+
+Use DOM-16 for cross-fund administration, adding DOM-02 (PE) and/or DOM-03 (HF) only when applicable. The selector accepts repeated `--fund` flags; selecting an FA overlay automatically includes DOM-16. The terminal questionnaire offers these overlays for fund-related domain choices.
+
+| ID | Overlay |
+|---|---|
+| FA-01 | [Fund setup](domains/fund-administration/fund-setup.md) |
+| FA-02 | [Investor relations](domains/fund-administration/investor-relations.md) |
+| FA-03 | [Investor onboarding](domains/fund-administration/investor-onboarding.md) |
+| FA-04 | [Transfer agency](domains/fund-administration/transfer-agency.md) |
+| FA-05 | [Commitments & closings](domains/fund-administration/commitments-closings.md) |
+| FA-06 | [Capital calls](domains/fund-administration/capital-calls.md) |
+| FA-07 | [Equalization & rebalancing](domains/fund-administration/equalization-rebalancing.md) |
+| FA-08 | [Distributions](domains/fund-administration/distributions.md) |
+| FA-09 | [Subscriptions & redemptions](domains/fund-administration/subscriptions-redemptions.md) |
+| FA-10 | [Fund accounting](domains/fund-administration/fund-accounting.md) |
+| FA-11 | [NAV & valuation](domains/fund-administration/nav-valuation.md) |
+| FA-12 | [Fees & expenses](domains/fund-administration/fees-expenses.md) |
+| FA-13 | [Treasury & cash](domains/fund-administration/treasury-cash.md) |
+| FA-14 | [Portfolio administration](domains/fund-administration/portfolio-administration.md) |
+| FA-15 | [Reconciliation](domains/fund-administration/reconciliation.md) |
+| FA-16 | [Regulatory compliance](domains/fund-administration/regulatory-compliance.md) |
+| FA-17 | [Reporting](domains/fund-administration/reporting.md) |
+| FA-18 | [Document management](domains/fund-administration/document-management.md) |
+| FA-19 | [Integration](domains/fund-administration/integration.md) |
+| FA-20 | [Fund operations oversight](domains/fund-administration/operations-oversight.md) |
+
+Opera-style example:
+
+```bash
+python3 scripts/select_packs.py select --primary DOM-16 \
+  --domain DOM-02 --domain DOM-03 --fund FA-03 --fund FA-06 \
+  --fund FA-07 --fund FA-19 --business BIZ-03 --business BIZ-16
+```
+
+Keep actual fund-specific capital-call, closing, equalization, NAV and accounting rules separate; confirm them against fund documents and SME examples. Integration overlays do not establish vendor API capabilities.
 
 #### BFSI specialist overlays
 
@@ -493,10 +564,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.7.1 draft comparison against the preceding v1.7.0 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.0 draft comparison against the preceding v1.7.1 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref d0281d6b62eb8c68a05aa22a421ede193167f385
+python3 scripts/check_capabilities.py --base-ref 5da81c3a2c3e1467e41c8947fe585120bc736a0d
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.

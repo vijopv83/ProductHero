@@ -41,3 +41,6 @@ Reuse before generating; select a component ID and record any deviation. Existin
 Compare against the same requirement fixture using current native-only starter versus UI kit: elapsed implementation time, changed lines, new bespoke CSS, input/output tokens (if measured), confirmed functional defects, accessibility findings and task completion. No savings claim until measured.
 
 Sources: https://daisyui.com/docs/install/ ; https://daisyui.com/docs/themes/ ; https://github.com/saadeghi/daisyui/tree/v5.8.3 (MIT). Original ProductHero markup/CSS/JS; no external skill or upstream asset copy. Retain library notices when distributing compiled CSS.
+
+## Reusable runtime starter
+The original 13 examples remain intact. See [runtime and scaffold](../prototype-runtime/README.md) for scoped behavior helpers and the new starter. The CSS build now scans both workbench and runtime template, and records a source fingerprint for scaffold reuse. Rebuild after source changes. Generated CSS and lockfile remain pending.

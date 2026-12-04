@@ -16,7 +16,9 @@ function render(){const s=store.get();table.setRows(s.records);$("all-count").te
 function action(event){const r=record();const role=$("role").value;const reason=$("reason").value;const result=R.transition(r,event,{role,reason},rules);if(!result.ok){C.notify($("feedback"),result.reason);return;}store.update(s=>({...s,records:s.records.map(x=>x.id===r.id?result.record:x),history:R.appendHistory(s.history,{id:r.id,role,action:event,reason})}));C.notify($("feedback"),"Simulated state: "+result.record.state);$("reason").value="";}
 for(const e of ["submit","approve","return"])$(e).addEventListener("click",()=>action(e));
 $("role").addEventListener("change",renderDetail);
-$("theme").addEventListener("change",()=>{C.theme(document.documentElement,$("theme").value);});
+const themeKey="producthero:"+location.pathname+":theme";
+try{const saved=storage?.getItem(themeKey);if(["light","mono","dark"].includes(saved)){$("theme").value=saved;C.theme(document.documentElement,saved);}}catch(_){}
+$("theme").addEventListener("change",()=>{C.theme(document.documentElement,$("theme").value);try{storage?.setItem(themeKey,$("theme").value);}catch(_){} });
 $("export").addEventListener("click",()=>C.download("synthetic-queue.csv",R.csv(store.get().records,columns),"text/csv;charset=utf-8"));
 $("reset").addEventListener("click",()=>{$("confirm").returnValue="";$("confirm").showModal();});
 $("confirm").addEventListener("close",()=>{if($("confirm").returnValue==="reset"){selected=null;$("reason").value="";store.reset();C.notify($("feedback"),"Synthetic scenario reset.");}});

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.8.0 — Fund administration and reusable runtime (draft)
+- Added DOM-16 and 20 FA overlays; 64 selectable guidance packs; catalogue/terminal selection support.
+- Added validated local state and transition helpers, scoped browser components, reusable synthetic HTML starter and non-overwriting scaffold. Local daisyUI build scans runtime sources and records fingerprint.
+- 83 previous capability contracts retained; 24 added; 107 total. Ten core tests exercised in sandbox; native Node/Python/browser/behavioral release validation pending. No new external AI skills.
+
 ## v1.7.1 — Terminal configuration (draft)
 - Native terminal-conversation intake and optional local numbered questionnaire using existing catalogue and selection logic.
 - Copy-ready prompt, read-only boundaries, optional selections and cancellation. No GUI or external skill required.

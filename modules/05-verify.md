@@ -14,3 +14,5 @@ For substantial verification load relevant [specialist contracts](../references/
 **Gate G3:** Mandatory acceptance and protected regression pass for release; otherwise explicit blockers/untested scope. Draft can be delivered with limitations, not release-ready. Read-only /critique, /ui-audit, /code-review and /finalize stop at findings unless edits separately authorized.
 
 Trace applicable selected-pack exceptions to project acceptance tests; check cross-domain conflicts and actual browser behavior. Loading a pack is not domain verification.
+
+Runtime consumers: run `node prototype-runtime/tests/core.test.cjs` from the skill checkout, verify the product's actual workflows with browser tests, storage disabled/reload, denied transitions, theme state and reset. Use `prototype-runtime/tests/test_browser.py` for the scaffold example (separate HTTP server). Core checks are not browser or product acceptance evidence.

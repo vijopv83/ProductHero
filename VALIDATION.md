@@ -1,4 +1,4 @@
-# ProductHero v1.7.1 — validation record (draft)
+# ProductHero v1.8.0 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -29,3 +29,7 @@ Bootstrap approval must reference the exact reconstructed inventory SHA-256. No 
 ## Terminal configuration
 
 Four deterministic questionnaire tests authored. Prior 82 capability contracts retained; CAP-083 added. Runtime and 83 behavioral evaluations pending; no release authorization. Prior draft is a comparison baseline only.
+
+## Runtime and fund administration
+
+Ten exact core test bodies executed in a JavaScript sandbox with minimal assert shim; 10 passed. This is not native Node or browser execution. Node test script, four scaffold unit tests and two Playwright scenarios supplied; native execution pending. Local git ls-remote failed DNS and npm view daisyui@5.8.3 returned EAI_AGAIN. No compiled CSS or lockfile created. 107 behavioral records NOT RUN, prior approval outstanding. Existing 83 contracts unchanged. 64 guidance packs; 13 prior UI examples + seven runtime patterns. No measured speedup or full component-runtime readiness claim.

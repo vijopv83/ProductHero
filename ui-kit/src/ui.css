@@ -1,5 +1,7 @@
 @import "tailwindcss" source(none);
 @source "../site";
+@source "../../prototype-runtime/template/site";
+@source "../../prototype-runtime/lib/components.js";
 @plugin "daisyui" {
   themes: false;
 }

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.7.1",
+  "version": "1.8.0",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -1671,6 +1671,513 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-083"
+      }
+    },
+    {
+      "id": "CAP-084",
+      "module": "evidence",
+      "name": "Fund Administration domain",
+      "contract": "Load DOM-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration.md",
+          "anchors": [
+            "DOM-16",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-084"
+      }
+    },
+    {
+      "id": "CAP-085",
+      "module": "evidence",
+      "name": "Fund setup fund overlay",
+      "contract": "Load FA-01 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fund-setup.md",
+          "anchors": [
+            "FA-01",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-085"
+      }
+    },
+    {
+      "id": "CAP-086",
+      "module": "evidence",
+      "name": "Investor relations fund overlay",
+      "contract": "Load FA-02 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/investor-relations.md",
+          "anchors": [
+            "FA-02",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-086"
+      }
+    },
+    {
+      "id": "CAP-087",
+      "module": "evidence",
+      "name": "Investor onboarding fund overlay",
+      "contract": "Load FA-03 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/investor-onboarding.md",
+          "anchors": [
+            "FA-03",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-087"
+      }
+    },
+    {
+      "id": "CAP-088",
+      "module": "evidence",
+      "name": "Transfer agency fund overlay",
+      "contract": "Load FA-04 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/transfer-agency.md",
+          "anchors": [
+            "FA-04",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-088"
+      }
+    },
+    {
+      "id": "CAP-089",
+      "module": "evidence",
+      "name": "Commitments & closings fund overlay",
+      "contract": "Load FA-05 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/commitments-closings.md",
+          "anchors": [
+            "FA-05",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-089"
+      }
+    },
+    {
+      "id": "CAP-090",
+      "module": "evidence",
+      "name": "Capital calls fund overlay",
+      "contract": "Load FA-06 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/capital-calls.md",
+          "anchors": [
+            "FA-06",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-090"
+      }
+    },
+    {
+      "id": "CAP-091",
+      "module": "evidence",
+      "name": "Equalization & rebalancing fund overlay",
+      "contract": "Load FA-07 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/equalization-rebalancing.md",
+          "anchors": [
+            "FA-07",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-091"
+      }
+    },
+    {
+      "id": "CAP-092",
+      "module": "evidence",
+      "name": "Distributions fund overlay",
+      "contract": "Load FA-08 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/distributions.md",
+          "anchors": [
+            "FA-08",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-092"
+      }
+    },
+    {
+      "id": "CAP-093",
+      "module": "evidence",
+      "name": "Subscriptions & redemptions fund overlay",
+      "contract": "Load FA-09 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/subscriptions-redemptions.md",
+          "anchors": [
+            "FA-09",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-093"
+      }
+    },
+    {
+      "id": "CAP-094",
+      "module": "evidence",
+      "name": "Fund accounting fund overlay",
+      "contract": "Load FA-10 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fund-accounting.md",
+          "anchors": [
+            "FA-10",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-094"
+      }
+    },
+    {
+      "id": "CAP-095",
+      "module": "evidence",
+      "name": "NAV & valuation fund overlay",
+      "contract": "Load FA-11 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/nav-valuation.md",
+          "anchors": [
+            "FA-11",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-095"
+      }
+    },
+    {
+      "id": "CAP-096",
+      "module": "evidence",
+      "name": "Fees & expenses fund overlay",
+      "contract": "Load FA-12 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fees-expenses.md",
+          "anchors": [
+            "FA-12",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-096"
+      }
+    },
+    {
+      "id": "CAP-097",
+      "module": "evidence",
+      "name": "Treasury & cash fund overlay",
+      "contract": "Load FA-13 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/treasury-cash.md",
+          "anchors": [
+            "FA-13",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-097"
+      }
+    },
+    {
+      "id": "CAP-098",
+      "module": "evidence",
+      "name": "Portfolio administration fund overlay",
+      "contract": "Load FA-14 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/portfolio-administration.md",
+          "anchors": [
+            "FA-14",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-098"
+      }
+    },
+    {
+      "id": "CAP-099",
+      "module": "evidence",
+      "name": "Reconciliation fund overlay",
+      "contract": "Load FA-15 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/reconciliation.md",
+          "anchors": [
+            "FA-15",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-099"
+      }
+    },
+    {
+      "id": "CAP-100",
+      "module": "evidence",
+      "name": "Regulatory compliance fund overlay",
+      "contract": "Load FA-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/regulatory-compliance.md",
+          "anchors": [
+            "FA-16",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-100"
+      }
+    },
+    {
+      "id": "CAP-101",
+      "module": "evidence",
+      "name": "Reporting fund overlay",
+      "contract": "Load FA-17 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/reporting.md",
+          "anchors": [
+            "FA-17",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-101"
+      }
+    },
+    {
+      "id": "CAP-102",
+      "module": "evidence",
+      "name": "Document management fund overlay",
+      "contract": "Load FA-18 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/document-management.md",
+          "anchors": [
+            "FA-18",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-102"
+      }
+    },
+    {
+      "id": "CAP-103",
+      "module": "evidence",
+      "name": "Integration fund overlay",
+      "contract": "Load FA-19 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/integration.md",
+          "anchors": [
+            "FA-19",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-103"
+      }
+    },
+    {
+      "id": "CAP-104",
+      "module": "evidence",
+      "name": "Fund operations oversight fund overlay",
+      "contract": "Load FA-20 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/operations-oversight.md",
+          "anchors": [
+            "FA-20",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-104"
+      }
+    },
+    {
+      "id": "CAP-105",
+      "module": "build",
+      "name": "Reusable runtime core",
+      "contract": "Reuse validated cloned state, optional local persistence, role/state transition guards, synthetic history, validation, sorting/filtering/pagination and safe CSV/validated JSON utilities; keep policies product-specific and never imply production security.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "prototype-runtime/lib/core.js",
+          "anchors": [
+            "function store",
+            "function transition",
+            "function csv",
+            "function tablePage"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-105"
+      }
+    },
+    {
+      "id": "CAP-106",
+      "module": "build",
+      "name": "Instance-scoped UI behavior",
+      "contract": "Reuse independently mounted table, keyboard tabs, disclosure, feedback, download, theme and native confirmation patterns without duplicating component infrastructure; verify actual browser behavior and theme parity.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "prototype-runtime/lib/components.js",
+          "anchors": [
+            "mountTable",
+            "bindTabs",
+            "bindDisclosure",
+            "notify"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-106"
+      }
+    },
+    {
+      "id": "CAP-107",
+      "module": "build",
+      "name": "Safe project scaffold",
+      "contract": "Create a new local static HTML starter only in a separate unused workspace; refuse overwrites and stale CSS; use verified local build or explicitly labelled original fallback; no automatic publication; implement approved product scope after scaffolding.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/scaffold.py",
+          "anchors": [
+            "def scaffold",
+            "refusing overwrite",
+            "source_sha256",
+            "--allow-fallback"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-107"
       }
     }
   ]
