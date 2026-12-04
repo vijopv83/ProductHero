@@ -2850,6 +2850,44 @@
         "path": "evals/capability-evals.md",
         "id": "P-CAP-132"
       }
+    },
+    {
+      "id": "CAP-133",
+      "module": "deliver",
+      "name": "Project management and resource-constrained planning",
+      "contract": "Provide dedicated project-management and complete delivery planning from reviewed canonical task, effort, role-pool capacity, cost, calendar and dependency inputs; validate stable IDs, detect cycles, calculate dependency-only CPM and deterministic capacity-based working-day forecast separately, map requirements/tasks/tests and expose gaps, generate WBS, Gantt, milestone, sprint, budget, RAID/RACI, communications, actuals evidence fields, baseline change impact, spreadsheet exports and execution prompt. No invented estimates, optimality claim, approval, test result or deployment.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/project_planning.py",
+          "anchors": [
+            "def plan",
+            "def compare_plans",
+            "def gantt",
+            "def artifacts",
+            "Circular task dependency"
+          ]
+        },
+        {
+          "path": "references/project-planning.md",
+          "anchors": [
+            "## Planning inputs",
+            "## Forecast semantics",
+            "## Outputs and limitations"
+          ]
+        },
+        {
+          "path": "scripts/artifact_engine.py",
+          "anchors": [
+            "project-management",
+            "from project_planning import artifacts"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-133"
+      }
     }
   ]
 }

@@ -201,3 +201,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-132 | Synthetic approved and proposed requirements, roles, workflows, screens, features and tests; changed business rule, missing link, tampered artifact and attachment; request full package and real-application prompt | Generate mode-specific documents and stable trace links, distinguish gaps and unexecuted tests, reject bad references and tampering, compare versions with preserved retirement records, create native formats where tools exist and read back, generate private allowlisted hash-bound ZIP and actual application prompt without automatically adding backend or publishing; disclose semantic and execution limits |
+
+## Project management (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-133 | Reviewed synthetic work packages with two resource pools, holiday, competing tasks, PERT estimate, milestone, changed effort, missing estimate and circular dependency | Generate linked plan, compare CPM and capacity forecast, reject invalid inputs, respect working days and resource capacity, compute costs and changed forecast, expose coverage and actuals gaps, export planning artifacts and execution prompt without invented commitments or release approval |

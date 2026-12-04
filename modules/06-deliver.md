@@ -25,3 +25,5 @@ Deliver audit scorecard and separate private evidence/readiness verdict for appl
 For requested single-file/offline or GitHub Pages-ready output, apply [standalone delivery](../references/standalone-delivery.md). Distinguish a built artifact from verified parity and from authorized publication.
 
 For requested multi-artifact delivery, apply [artifact management](../references/artifact-management.md): select delivery mode, generate and verify derived documents, compare versions, optionally export native office formats, and generate the real-application development handoff prompt. A private allowlisted package is not authorization to publish or deploy.
+
+For project planning or complete delivery, load [project planning](../references/project-planning.md) and generate the schedule from owner-supplied tasks, calendar, effort, rates and capacity. Do not equate calculated dates with approval or actual progress.

@@ -37,7 +37,12 @@ def export(source,out,formats):
                 from openpyxl.utils import get_column_letter
                 from artifact_engine import KINDS,trace
                 wb=Workbook();wb.remove(wb.active)
-                for name,rows in [(k,doc[k]) for k in KINDS]+[("traceability",trace(doc)[0])]:
+                tables=[(k,doc[k]) for k in KINDS]+[("traceability",trace(doc)[0])]
+                if "project-plan.json" in files:
+                    from project_planning import TABLES
+                    plan=load(source/"project-plan.json")
+                    tables.extend(("plan_"+key,[{k:v for k,v in row.items() if k!="allocations"} for row in plan[key]]) for key in TABLES)
+                for name,rows in tables:
                     ws=wb.create_sheet(name[:31]);cols=list(dict.fromkeys(k for row in rows for k in row)) or ["id"]
                     ws.append(cols)
                     for row in rows:
