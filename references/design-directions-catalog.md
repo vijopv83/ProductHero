@@ -16,7 +16,6 @@ Original local starting points, not imported theme assets or fixed templates. Ea
 | Editorial field guide | Read: training, reports | Contents, sections, examples, references and review questions | Readable prose, consistent tables and diagrams |
 | Evidence notebook | Read/Operate: research | Evidence list, source context, comparison and decision log | Quiet hierarchy, clear provenance |
 | Interactive showcase | Experience: product demo | Main artifact, contextual controls, explanation and fallback | Distinctive motion only where useful; accessibility and performance first |
-
 | Narrative sequence | Persuade/Read: explain a process or proposition | Intro, ordered evidence stages, summary, CTA; optional user-controlled progression | A coherent visual metaphor, quiet transitions and clear reading order |
 | Editorial spotlight | Persuade/Read: brand, portfolio, feature story | Typographic lead, asymmetric editorial grid, deliberate image and text rhythm | Original art direction, generous hierarchy, readable typography |
 | Transformation lens | Persuade/Experience: comparison or change | Accessible before/after panels or labelled range control, evidence and conclusion | Matched framing, explicit labels, restrained crossfade |

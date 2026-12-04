@@ -461,7 +461,6 @@ Use an approved existing design system first. When the direction is genuinely op
 | Editorial field guide | Training and reporting | Contents, examples, references, review questions |
 | Evidence notebook | Research and decision review | Evidence list, provenance, comparison, decision log |
 | Interactive showcase | Product demo | Main artifact, controls, explanation and fallback |
-
 | Narrative sequence | Persuade/Read: explain a process or proposition | Intro, ordered evidence stages, summary, CTA; optional user-controlled progression |
 | Editorial spotlight | Persuade/Read: brand, portfolio, feature story | Typographic lead, asymmetric editorial grid, deliberate image and text rhythm |
 | Transformation lens | Persuade/Experience: comparison or change | Accessible before/after panels or labelled range control, evidence and conclusion |
