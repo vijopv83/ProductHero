@@ -28,7 +28,7 @@ python examples/aurelia-studio/build_showcase.py /tmp/aurelia-showcase
 
 Platform browser prerequisites may also be required. Open /tmp/aurelia-showcase/mock/standalone.html for the offline mock and /tmp/aurelia-showcase/quality-dashboard.html for execution evidence. Use the modular directory for local HTTP or the actual backend. No build output is falsely pre-labelled as passed.
 
-Output includes docs/ (manifest, product JSON, brief/PRD/SRS, workflows, tests/RTM, design preview/tokens, planning JSON/Gantt, implementation prompt), office/ (optional native exports), mock/ (standalone and modular build plus parity report), screenshots/, commercial-report.json, quality-results.json, quality-dashboard.html and delivery.zip. The ZIP is a subset of reviewed generated outputs; the dashboard's relative screenshot/portal links are intended for the full output folder. Retain the complete output tree. GitHub Actions publishes the full synthetic CI output for reproducibility subject to retention, not automatic public hosting.
+Output includes docs/ (manifest, product JSON, brief/PRD/SRS, workflows, tests/RTM, design preview/tokens, planning JSON/Gantt, implementation prompt), office/ (optional native exports), mock/ (standalone and modular build plus parity report), screenshots/, commercial-report.json, quality-results.json, quality-dashboard.html and delivery.zip. The ZIP retains the generated output paths, screenshots, source files and hash inventory; use the extracted quality-dashboard.html to navigate. The source subfolder is a reference snapshot; rebuild with the full ProductHero checkout. GitHub Actions publishes the full synthetic CI output for reproducibility subject to retention, not automatic public hosting.
 
 ## Run the actual local application
 
@@ -47,6 +47,6 @@ python -m unittest -v test_backend.py
 
 ## Source and evidence
 
-[Discovery](discovery.md) · [Canonical definition](product.json) · [Commercial inputs](commercial-input.json) · [Mock source](mock/index.html) · [Parity cases](mock-parity.json) · [Backend](backend.py) · [API tests](test_backend.py) · [Browser test](browser_test.py) · [Build runner](build_showcase.py)
+[Discovery](discovery.md) · [Canonical definition](product.json) · [Commercial inputs](commercial-input.json) · [Mock source](mock/index.html) · [Parity cases](mock-parity.json) · [Backend](backend.py) · [API tests](test_backend.py) · [Browser test](browser_test.py) · [Build runner](build_showcase.py) · [Store-specific implementation prompt](implementation-prompt.md)
 
 Actual results belong to the generated dashboard and specific CI run. Structural artifact mapping, synthetic lab tests and native Office readback do not certify production behavior. The release and operations questions in the README remain separate acceptance gates.
