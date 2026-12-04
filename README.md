@@ -292,6 +292,22 @@ python3 -m http.server 8000 --directory site
 
 Open http://localhost:8000 in your browser. Exact paths and outputs depend on your project. Markdown, CSV, Mermaid and HTML are standard outputs; DOCX, PDF, XLSX and PPTX can be generated when requested and supported by the host's tools.
 
+## Deliver one HTML file — or keep modular source
+
+Ask ProductHero for a portable standalone demo. The native delivery engine compiles daisyUI for the actual product, embeds approved local CSS, classic JavaScript and licensed media, preserves the source, and produces a build report. A separate Chromium parity gate checks selected tasks on the modular HTTP version and the offline file version. A reviewed synthetic demo can also be packaged for GitHub Pages; no automatic deployment.
+
+```text
+$producthero
+
+Build a working daisyUI prototype with modular development source.
+Deliver a self-contained HTML file for offline walkthroughs.
+Verify the same approved workflows in both delivery forms and provide
+the build and browser verification reports. Prepare a Pages ZIP only
+if I authorize public synthetic content.
+```
+
+[Standalone delivery guide](references/standalone-delivery.md) explains the supported subset, licensing, commands and verification limits.
+
 ## Quick commands
 
 Use any of these conversational aliases after invoking ProductHero, or describe the task in plain English.
@@ -316,9 +332,9 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ## What is verified?
 
-ProductHero has 130 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
+ProductHero has 131 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
 
-The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 130 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the remediation requires a passing retest. See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
+The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 131 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
 Use ProductHero for supervised prototyping and improvement. Mock permissions are not production security, simulated calculations are not validated accounting, and static HTML is not a production backend. No real customer data, credentials or confidential assets should be published. [Validation records](VALIDATION.md) · [Capability registry](capabilities/registry.json) · [Evidence register](capabilities/review.json)
 

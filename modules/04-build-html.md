@@ -29,3 +29,5 @@ For approved expressive pages/demos implement the selected [motion and interacti
 For applicable enterprise screens prefer the independently mountable [Enterprise Component Lab](../references/enterprise-components.md) (EL-101–EL-105) alongside earlier workbench/runtime patterns. Use exact decimal-string utilities with explicit approved precision/limits, preserve actual business rules, and wire callbacks to real scoped outcomes. Do not replace approved existing components automatically.
 
 Implement the approved design contract and reuse existing component patterns. Record interaction classification and actual synthetic behavior. Follow [UI/UX lifecycle](../references/ui-ux/lifecycle.md); no dead controls or invented workflows. Reconcile fixtures and preserve approved storage.
+
+For requested standalone HTML or portable delivery, follow [standalone delivery](../references/standalone-delivery.md): compile the actual target, preserve modular source, bundle approved local assets and verify both lanes with actual product assertions. No automatic external deployment.

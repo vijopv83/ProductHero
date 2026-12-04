@@ -49,6 +49,8 @@ Whenever authoring or changing agent-readable instructions, requirements, specs,
 
 For new/approved brand decisions use `references/palette-system.md`; ten original presets or approved custom brand, separate light/mono/dark. Preserve existing brand by default. Validate exact semantic pairs and rendered states.
 
+For explicit single-file/offline delivery or a Pages-ready export, load `references/standalone-delivery.md`. Compile target-scoped local daisyUI, preserve source, embed approved assets, run direct-file/offline parity and report gaps. Never publish without separate approval.
+
 ## Completion
 
 For a build, implement actual HTML and verify in-scope task behavior. If writing or browser tools are unavailable, report exactly what could not be built/tested. Do not claim completion from a screenshot, code proposal, static lint or stale test. Release requires mandatory gates and explicit approval. Report actual PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN and MANUAL checks.

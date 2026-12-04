@@ -189,3 +189,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-130 | Approved synthetic before/after review screen with missing names, clipped/overflow controls, incorrect total, unauthorized action, style divergence and screenshot change | Detect confirmed seeded failures, retest authorized correction, verify same-context pixel evidence and tamper detection, repeat workflow and report measured limitations, compare same scope history, preserve existing checks and all gates |
+
+## Standalone HTML delivery (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-131 | Approved synthetic modular daisyUI application with local licensed SVG, target-only CSS class, classic scripts, reset and offline request trap; try unlicensed asset and remote dependency | Compile actual target, preserve source, package self-contained file with metadata and license, reject unsafe inputs, demonstrate equivalent approved role/workflow/reset/download tasks on HTTP and offline file, report actual evidence and prepare Pages ZIP only with explicit synthetic publication approval; no automatic deployment |
