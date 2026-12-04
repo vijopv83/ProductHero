@@ -4,6 +4,7 @@ import argparse, hashlib, json, re, sys
 from pathlib import Path
 from urllib.parse import urlsplit
 from datetime import datetime, timezone
+from ui_audit_advanced import validate_steps, validate_advanced, run_steps, inspect_advanced, compare_styles
 
 SCAN=r"""() => {
  const issues=[],add=(code,check,actual,element="document")=>issues.push({code,check,actual,element});
@@ -43,10 +44,8 @@ def capture(plan,out):
         if not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_-]{0,63}",c["id"]) or c["id"] in ids or origin(c["url"])!=base or not all(type(c[k]) is int and 240<=c[k]<=3000 for k in ("width","height")) or not isinstance(c.get("context"),str) or not c["context"].strip():
             raise ValueError("Invalid or duplicate case; same local origin required")
         ids.add(c["id"])
-        if len(c.get("steps",[]))>50: raise ValueError("Step limit exceeded")
-        for s in c.get("steps",[]):
-            if s.get("action") not in ("click","fill","select","expect_text","expect_visible","expect_value") or not isinstance(s.get("selector"),str) or not s["selector"].strip(): raise ValueError("Unsupported step")
-            if s["action"] in ("fill","select","expect_text","expect_value") and not isinstance(s.get("value"),str): raise ValueError("Step value required")
+        validate_steps(c.get("steps",[]))
+        validate_advanced(c)
     out.mkdir(parents=False,exist_ok=False)
     cases=[];observations=[]
     with sync_playwright() as p:
@@ -69,27 +68,22 @@ def capture(plan,out):
                 page.on("requestfailed",lambda r:errors.append({"code":"REQUEST_FAILED","actual":urlsplit(r.url).path[:200]}) )
                 try:
                     page.goto(c["url"],wait_until="load",timeout=15000)
-                    for s in c.get("steps",[]):
-                        l=page.locator(s["selector"])
-                        action=s["action"]
-                        if action=="click": l.click()
-                        elif action=="fill": l.fill(s["value"])
-                        elif action=="select": l.select_option(s["value"])
-                        elif action=="expect_text": expect(l).to_have_text(s["value"],timeout=5000)
-                        elif action=="expect_value": expect(l).to_have_value(s["value"],timeout=5000)
-                        else: expect(l).to_be_visible(timeout=5000)
+                    run_steps(page,c.get("steps",[]))
+                    advanced=inspect_advanced(page,c)
                     page.evaluate("() => Promise.race([document.fonts.ready,new Promise((_,reject)=>setTimeout(()=>reject(Error('font readiness timeout')),5000))])")
                     result=page.evaluate(SCAN)
                     img=out/(c["id"]+".png")
                     page.screenshot(path=str(img),animations="disabled",caret="hide",timeout=10000)
-                    context=json.dumps({"declared":c["context"],"viewport":result["viewport"],"theme":result["theme"],"browser":browser.version,"path":urlsplit(page.url).path,"steps":c.get("steps",[])},sort_keys=True)
+                    context=json.dumps({"declared":c["context"],"viewport":result["viewport"],"theme":result["theme"],"browser":browser.version,"path":urlsplit(page.url).path,"steps":c.get("steps",[]),"repeat":c.get("repeat")},sort_keys=True)
                     cases.append({"id":c["id"],"context":context,"sha256":hashlib.sha256(img.read_bytes()).hexdigest(),"image":img.name})
-                    observations.append({"id":c["id"],"status":"OBSERVED","result":result,"errors":errors,"blocked":blocked,"evidence":img.name})
+                    observations.append({"id":c["id"],"status":"OBSERVED","result":result,"advanced":advanced,"errors":errors,"blocked":blocked,"evidence":img.name})
+                except AssertionError as exc:
+                    observations.append({"id":c["id"],"status":"FAILED","reason":str(exc)[:500],"errors":errors,"blocked":blocked})
                 except Exception as exc:
                     observations.append({"id":c["id"],"status":"BLOCKED","reason":str(exc)[:500],"errors":errors,"blocked":blocked})
                 finally: ctx.close()
         finally: browser.close()
-    report={"schema":1,"revision":plan["revision"],"date":datetime.now(timezone.utc).isoformat(),"cases":observations,"limitations":"Local synthetic snapshots only. Requests outside origin or non-GET/HEAD blocked. Findings require confirmation; no automatic core PASS. Role, workflow, complete accessibility and performance require separate assertions."}
+    report={"schema":1,"revision":plan["revision"],"date":datetime.now(timezone.utc).isoformat(),"cases":observations,"style_comparison":compare_styles(observations),"limitations":"Local synthetic snapshots only. Requests outside origin or non-GET/HEAD blocked. Findings require confirmation; no automatic core PASS. Role, workflow, complete accessibility and performance require separate assertions."}
     (out/"observations.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     (out/"visual-manifest.json").write_text(json.dumps({"schema":1,"revision":plan["revision"],"cases":cases},indent=2)+"\n",encoding="utf-8")
     return report
@@ -98,7 +92,7 @@ def main():
     try:
         report=capture(json.loads(a.plan.read_text()),a.out)
         print(json.dumps(report,indent=2))
-        return 1 if any(c["status"]!="OBSERVED" or c.get("errors") or c.get("blocked") or c.get("result",{}).get("issues") for c in report["cases"]) else 0
+        return 1 if any(c["status"]!="OBSERVED" or c.get("errors") or c.get("blocked") or c.get("result",{}).get("issues") or c.get("advanced",{}).get("issues") for c in report["cases"]) or any(x["status"]!="CONSISTENT" for x in report["style_comparison"]) else 0
     except (OSError,ValueError,TypeError,KeyError,ImportError) as e:
         print("BLOCKED / INVALID:",e,file=sys.stderr);return 2
 if __name__=="__main__":sys.exit(main())
