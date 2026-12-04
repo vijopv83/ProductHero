@@ -17,6 +17,7 @@ class ScaffoldTests(unittest.TestCase):
             (self.root/path).mkdir(parents=True)
         (self.root/"ui-kit/site/assets/build-info.js").write_text('window.PH_BUILD = {"ready":false,"version":"5.8.3"};')
         (self.root/"ui-kit/site/assets/foundation.css").write_text("/* fixture */")
+        (self.root/"ui-kit/site/assets/palettes.css").write_text("/* fixture palette */")
         (self.root/"prototype-runtime/template/site/index.html").write_text("<html>fixture</html>")
         for n in ["core.js","components.js","runtime.css"]:
             (self.root/"prototype-runtime/lib"/n).write_text("fixture")

@@ -1,10 +1,17 @@
 #!/usr/bin/env python3
 """Interactive local ProductHero configuration; prints a prompt, never launches an agent."""
 import sys
+import json
+from pathlib import Path
 from select_packs import load_catalog, resolve_selection
 
 TASKS = ["Build new prototype", "Improve existing prototype", "Read-only review"]
 MODES = ["Automatic", "Operate", "Persuade", "Read", "Experience"]
+PALETTE_PATH=Path(__file__).resolve().parents[1]/"ui-kit/palettes/catalog.json"
+
+def palette_options():
+    items=json.loads(PALETTE_PATH.read_text(encoding="utf-8"))["palettes"]
+    return [("automatic","Automatic / preserve approved brand")]+[(p["id"],p["name"]) for p in items]+[("custom","Custom approved brand")]
 
 def choose(label, options, ask=input, show=print, multiple=False, default=None):
     """Options are (stable value, display label); accept numbers or exact IDs/names."""
@@ -57,9 +64,15 @@ def configure(packs, ask=input, show=print):
     business = choose("Business modules (optional)",
                       [(p["id"],p["name"]) for p in packs.values() if p["kind"]=="business"], ask, show, multiple=True)
     mode = choose("Design mode", [(x,x) for x in MODES], ask, show, default=MODES[0])
+    palette="automatic"
+    brand=""
+    if task != TASKS[2]:
+        palette=choose("Colour palette (optional; independent of appearance)",palette_options(),ask,show,default="automatic")
+        if palette=="custom":
+            brand=ask("Approved brand guideline or token file reference (optional): ").strip()
     scope = ask("Approved requirements / change / review scope (optional): ").strip() or "Inspect approved requirements in the product workspace; clarify material gaps."
     selected = resolve_selection(packs, primary, secondary, overlays, business, fund)
-    return {"name":name,"task":task,"mode":mode,"scope":scope,"selection":selected}
+    return {"name":name,"task":task,"mode":mode,"palette":palette,"brand":brand,"scope":scope,"selection":selected}
 
 def format_prompt(config, packs):
     sel = config["selection"]
@@ -76,6 +89,11 @@ def format_prompt(config, packs):
              "Selected pack IDs: "+", ".join(sel["selected_ids"])+".",
              "Ask only unresolved material questions, one at a time in the terminal conversation. Do not repeat this configuration if already supplied.",
              "Preserve approved business rules, permissions, tests and existing UI stack. No external skills or automatic publication."]
+    if config["task"] != TASKS[2]:
+        palette=config.get("palette","automatic")
+        lines += ["Colour palette: "+palette, "Preserve approved brand unless a change is authorized; validate semantic token contrast across light/mono/dark."]
+        if palette=="custom":
+            lines += ["Approved brand reference: "+(config.get("brand") or "Obtain from user; do not invent or silently change brand tokens.")]
     if config["task"] == TASKS[2]:
         lines += ["Read-only: report evidence-backed findings and next steps. Do not edit source, tests or baseline."]
     else:

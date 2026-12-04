@@ -53,6 +53,7 @@ def scaffold(destination, allow_fallback=False, root=ROOT):
     shutil.copytree(template/"site",dest/"site")
     assets = dest/"site/assets"
     shutil.copy2(root/"ui-kit/site/assets/foundation.css",assets)
+    shutil.copy2(root/"ui-kit/site/assets/palettes.css",assets)
     for name in ["core.js","components.js","runtime.css"]:
         shutil.copy2(root/"prototype-runtime/lib"/name,assets)
     if css is not None:
