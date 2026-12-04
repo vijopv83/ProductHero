@@ -61,7 +61,7 @@ function mountGrid(container,{columns,rows,filterKey=null,pageSize=5,label="Reco
 function mountChoice(container,{label,options,value="",onChange=()=>{}}){
  if(!Array.isArray(options)||options.some(o=>!o||typeof o.value!=="string"||!o.value||typeof o.label!=="string")||new Set(options.map(o=>o.value)).size!==options.length)throw Error("Invalid choices");
  if(value&&!options.some(o=>o.value===value))throw Error("Unknown initial choice");
- const search=el("input"),select=el("select"),msg=status();search.className="input";search.type="search";select.className="select";let current=value;
+ const search=el("input"),select=el("select"),msg=status();search.className="input";search.type="search";select.className="select";select.setAttribute("aria-label",label);search.setAttribute("aria-label","Search "+label);let current=value;
  function render(){const q=search.value.trim().toLowerCase(),matches=options.filter(o=>o.label.toLowerCase().includes(q));select.replaceChildren(new Option("Choose…",""));for(const o of options.filter(o=>matches.includes(o)||o.value===current))select.add(new Option(o.label,o.value));select.value=current;msg.textContent=matches.length+" matches"+(current&&!matches.some(o=>o.value===current)?" · current selection retained":"");}
  search.addEventListener("input",render);select.addEventListener("change",()=>{current=select.value;render();onChange(current);});mount(container,[field("Search "+label,search),field(label,select),msg]);render();return {getValue:()=>current,destroy(){container.replaceChildren();}};
 }

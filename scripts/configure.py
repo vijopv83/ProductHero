@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Interactive local ProductHero configuration; prints a prompt, never launches an agent."""
 import sys
+import argparse
 import json
 from pathlib import Path
 from select_packs import load_catalog, resolve_selection
@@ -48,7 +49,96 @@ def choose(label, options, ask=input, show=print, multiple=False, default=None):
         else:
             return found if multiple else found[0]
 
-def configure(packs, ask=input, show=print):
+DESIGN_PREFERENCES = {
+  "product_type": [
+    "Enterprise SaaS",
+    "Customer portal",
+    "Website",
+    "Dashboard",
+    "Mobile-first application"
+  ],
+  "personality": [
+    "Professional",
+    "Minimal",
+    "Premium",
+    "Functional",
+    "Editorial",
+    "Playful"
+  ],
+  "density": [
+    "Comfortable",
+    "Compact",
+    "Data-dense"
+  ],
+  "layout": [
+    "Sidebar",
+    "Top navigation",
+    "Hybrid"
+  ],
+  "appearance": [
+    "Light",
+    "Dark",
+    "Monochrome",
+    "Custom",
+    "System preference"
+  ],
+  "device": [
+    "Desktop-first",
+    "Mobile-first",
+    "Responsive"
+  ],
+  "accessibility": [
+    "WCAG 2.2 AA",
+    "Other explicitly approved target"
+  ],
+  "fidelity": [
+    "Wireframe",
+    "Functional prototype",
+    "High fidelity"
+  ],
+  "audit_mode": [
+    "Quick",
+    "Comprehensive",
+    "Targeted",
+    "Regression",
+    "Design Review",
+    "Design System Audit",
+    "Accessibility Audit",
+    "Responsive Audit",
+    "Workflow Audit",
+    "Theme Audit",
+    "Role Audit",
+    "Performance Audit",
+    "Visual Regression",
+    "Feature Preservation",
+    "Change Impact Audit",
+    "Delivery Audit",
+    "Audit and Improve"
+  ],
+  "delivery": [
+    "Client demonstration",
+    "Requirements validation",
+    "Developer handoff"
+  ],
+  "redesign": [
+    "Preserve existing design",
+    "Incremental improvement",
+    "Full redesign"
+  ]
+}
+def design_preferences(ask=input, show=print):
+    return {key:choose(key.replace("_"," ").title(), [("automatic","Automatic / preserve approved choice")]+[(x,x) for x in options],ask,show,default=("WCAG 2.2 AA" if key=="accessibility" else "automatic")) for key,options in DESIGN_PREFERENCES.items()}
+
+def load_preferences(path):
+    value=json.loads(Path(path).read_text(encoding="utf-8"))
+    if value.get("schema")!=1 or not isinstance(value.get("preferences"),dict):
+        raise ValueError("Invalid design preference file")
+    result=value["preferences"]
+    if set(result)!=set(DESIGN_PREFERENCES) or any(v not in ["automatic",*DESIGN_PREFERENCES[k]] for k,v in result.items()):
+        raise ValueError("Invalid saved preference choices")
+    return result
+
+def configure(packs, ask=input, show=print, extended=False, preferences=None):
     show("ProductHero — project configuration")
     show("Choose relevant guidance only. Blank optional answers remain unspecified.")
     name = ask("Product name: ").strip() or "[Product name]"
@@ -72,7 +162,10 @@ def configure(packs, ask=input, show=print):
             brand=ask("Approved brand guideline or token file reference (optional): ").strip()
     scope = ask("Approved requirements / change / review scope (optional): ").strip() or "Inspect approved requirements in the product workspace; clarify material gaps."
     selected = resolve_selection(packs, primary, secondary, overlays, business, fund)
-    return {"name":name,"task":task,"mode":mode,"palette":palette,"brand":brand,"scope":scope,"selection":selected}
+    result={"name":name,"task":task,"mode":mode,"palette":palette,"brand":brand,"scope":scope,"selection":selected}
+    if preferences is not None: result["design_preferences"]=preferences
+    elif extended: result["design_preferences"]=design_preferences(ask,show)
+    return result
 
 def format_prompt(config, packs):
     sel = config["selection"]
@@ -98,15 +191,27 @@ def format_prompt(config, packs):
         lines += ["Read-only: report evidence-backed findings and next steps. Do not edit source, tests or baseline."]
     else:
         lines += ["Reuse approved local UI components and CSS. Build the actual interactive static HTML with synthetic data and three application themes. Verify relevant workflows and protected regression; return runnable HTML, traceability, actual test evidence and blockers."]
+    if config.get("design_preferences"):
+        lines += ["Design preferences (proposals until approved):"]+[key+": "+value for key,value in config["design_preferences"].items()]
+    lines += ["Apply native UI/UX audit and preservation gates proportionately; never treat untested checks as passed. WCAG 2.2 AA is the default target unless explicitly changed."]
     return "\n".join(lines)
 
 def main():
     if not sys.stdin.isatty():
         print("Run interactively in a terminal. In Codex, ask the configuration questions in the conversation instead; do not start a blocking subprocess.",file=sys.stderr)
         return 2
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--extended",action="store_true",help="Ask optional detailed design preferences")
+    parser.add_argument("--reuse-preferences",type=Path)
+    parser.add_argument("--save-preferences",type=Path,help="New file in authorized product workspace; never overwrite")
+    args=parser.parse_args()
     try:
         packs = load_catalog()
-        config = configure(packs)
+        saved=load_preferences(args.reuse_preferences) if args.reuse_preferences else None
+        config = configure(packs,extended=args.extended or bool(args.save_preferences),preferences=saved)
+        if args.save_preferences:
+            with args.save_preferences.open("x",encoding="utf-8") as out:
+                json.dump({"schema":1,"preferences":config["design_preferences"]},out,indent=2);out.write("\n")
         print("\n--- Copy the prompt below into Codex in your product workspace ---\n")
         print(format_prompt(config,packs))
         return 0

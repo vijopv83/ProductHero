@@ -1,5 +1,7 @@
 "use strict";
-const assert=require("node:assert/strict"),E=require("../site/assets/enterprise.js");
+const assert=require("node:assert/strict");
+(async()=>{
+const mod=await import("../site/assets/enterprise.js"), E=mod.default||globalThis.PHEnterprise;
 assert.equal(E.minorUnits("0.10"),"10");
 assert.equal(E.minorUnits("123456789012345.67"),"12345678901234567");
 assert.equal(E.minorUnits("-0.00"),"0");
@@ -18,3 +20,5 @@ assert.equal(E.validateForm(schema,{decision:"Return",pct:"100.01"}).ok,false);
 assert.equal(E.validateForm(schema,{decision:"Other",pct:"0"}).ok,false);
 assert.throws(()=>E.validateForm([{key:"constructor",type:"text",label:"bad"}],{}));
 console.log("PASS 16 enterprise pure assertions");
+
+})().catch(e=>{console.error(e);process.exitCode=1;});
