@@ -1,6 +1,7 @@
 # Changelog
 
 ## v1.9.2 — Stabilization (draft)
+- First actual CI run: all core check groups pass, daisyUI compiles, scaffold/palette browser suites pass, one workbench assertion fails. Await exact asynchronous dialog outcome and add cancellation/Escape coverage; rerun required.
 - Add unified native package runner, non-deploying root CI, explicit evidence statuses and optional JSON report.
 - Share CSS build-input manifest and require lockfile/source provenance for reuse/scaffold; expand browser and graph CLI regression cases.
 - 124 prior capability contracts unchanged, one added. Full CI/browser/behavioral execution and approved baseline pending.

@@ -864,12 +864,16 @@ Run from the skill root unless noted. All local scripts are native ProductHero u
 | Palette contrast | 1,320/1,320 declared opaque semantic token checks passed in JavaScript isolate; browser conformance not established |
 | Core prototype runtime | 10 checks passed in JavaScript isolate with assertion shim; native/browser execution pending |
 | Project intelligence | 15 core assertions passed in JavaScript isolate with path/assertion shims; CLI filesystem/browser behavior pending |
-| Native Python and Node suites | Unified runner and root CI authored; full execution pending |
-| Local daisyUI build and lockfile | Pending; previous registry/DNS blocker; original local CSS fallback included |
+| Native Python and Node suites | First v1.9.2 CI run: 51 package tests, 15 commercial tests, 10 runtime tests, 15 graph assertions and native CLI checks passed |
+| Local daisyUI build and lockfile | First CI build passed; 38,801-byte compiled CSS and lockfile available in run artifacts, not yet committed; local fallback remains |
 | Actual product workflows, browser accessibility, performance and time/context savings | Not established by package/source checks |
 | Release | Draft candidate; approved baseline and behavioral evidence outstanding |
 
 See [validation record](VALIDATION.md), [evaluation scenarios](evals/capability-evals.md) and [candidate review](capabilities/review.json). Never treat an authored test or calculated token ratio as evidence of rendered application correctness.
+
+### First executed CI baseline (v1.9.2)
+
+[Run 47345577676](https://github.com/vijopv83/ProductHero/actions/runs/47345577676), exact candidate `3e226472ab098d80aeadde868a5361e80392d925`, 2026-12-04. Core: all ten check groups passed, including 453 structural checks, 51 package tests, 15 commercial tests, ten runtime tests, 15 graph assertions, native graph CLI and 1,320 computed token checks. Browser: compiled CSS/provenance, scaffold (2/2) and palette suite (all 30 variants) passed; workbench 3/4 with one failed immediate form-result assertion after native dialog confirmation. Source review indicates asynchronous close-event timing; the candidate now waits for the exact outcome using a web-first assertion and adds cancel/Escape coverage. The fix requires a fresh CI result; no confirmed application defect or full release approval. Legacy starter and 125 behavioral evaluations remain NOT RUN. Actual build artifacts can be downloaded from the linked run.
 
 ### Unified package verification (v1.9.2)
 
