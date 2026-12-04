@@ -1,6 +1,6 @@
 # Domain and business capability catalogue
 
-16 industry packs, 12 BFSI overlays, 20 Fund Administration overlays and 16 business modules. Load only selected paths, not every pack. See [selection procedure](../references/domain-composition.md). IDs are stable; do not rename or remove without preservation review. Component IDs refer to existing [UI kit registry](../ui-kit/components.json), not new domain implementations.
+28 industry packs, 12 BFSI overlays, 20 Fund Administration overlays and 16 business modules. Load only selected paths, not every pack. See [selection procedure](../references/domain-composition.md). IDs are stable; do not rename or remove without preservation review. Component IDs refer to existing [UI kit registry](../ui-kit/components.json), not new domain implementations.
 
 ## Industry packs
 
@@ -21,6 +21,19 @@
 | DOM-13 | [Agriculture & AgriTech](agriculture-agritech.md) | Operate / Branch desk |
 | DOM-14 | [Government & Public Services](government-public-services.md) | Operate / Guided setup |
 | DOM-15 | [Hospitality & Travel](hospitality-travel.md) | Operate / Guided setup |
+| DOM-16 | [Fund Administration](fund-administration.md) | Operate / Ledger clarity |
+| DOM-17 | [Cybersecurity](cybersecurity.md) | Operate / Signal room |
+| DOM-18 | [Telecommunications](telecommunications.md) | Operate / Signal room |
+| DOM-19 | [Energy & Utilities](energy-utilities.md) | Operate / Signal room |
+| DOM-20 | [LegalTech](legaltech.md) | Operate / Evidence notebook |
+| DOM-21 | [Pharma & Life Sciences](pharma-life-sciences.md) | Operate / Controlled workflow |
+| DOM-22 | [Automotive](automotive.md) | Operate / Branch desk |
+| DOM-23 | [Media & Entertainment](media-entertainment.md) | Operate / Editorial spotlight |
+| DOM-24 | [IT Operations](it-operations.md) | Operate / Signal room |
+| DOM-25 | [Environmental & ESG](environmental-esg.md) | Operate / Portfolio lens |
+| DOM-26 | [Nonprofit & NGO](nonprofit-ngo.md) | Operate / Controlled workflow |
+| DOM-27 | [Professional Services](professional-services.md) | Operate / Ledger clarity |
+| DOM-28 | [Food & Beverage](food-beverage.md) | Operate / Local commerce |
 
 ## BFSI specialist overlays
 

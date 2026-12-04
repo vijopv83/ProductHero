@@ -865,6 +865,174 @@
         "PH-104",
         "PH-108"
       ]
+    },
+    {
+      "id": "DOM-17",
+      "kind": "domain",
+      "name": "Cybersecurity",
+      "path": "domains/cybersecurity.md",
+      "mode": "Operate",
+      "direction": "Signal room",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "DOM-18",
+      "kind": "domain",
+      "name": "Telecommunications",
+      "path": "domains/telecommunications.md",
+      "mode": "Operate",
+      "direction": "Signal room",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-105",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-19",
+      "kind": "domain",
+      "name": "Energy & Utilities",
+      "path": "domains/energy-utilities.md",
+      "mode": "Operate",
+      "direction": "Signal room",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-105",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-20",
+      "kind": "domain",
+      "name": "LegalTech",
+      "path": "domains/legaltech.md",
+      "mode": "Operate",
+      "direction": "Evidence notebook",
+      "components": [
+        "PH-104",
+        "PH-105",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "DOM-21",
+      "kind": "domain",
+      "name": "Pharma & Life Sciences",
+      "path": "domains/pharma-life-sciences.md",
+      "mode": "Operate",
+      "direction": "Controlled workflow",
+      "components": [
+        "PH-104",
+        "PH-105",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "DOM-22",
+      "kind": "domain",
+      "name": "Automotive",
+      "path": "domains/automotive.md",
+      "mode": "Operate",
+      "direction": "Branch desk",
+      "components": [
+        "PH-104",
+        "PH-105",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-23",
+      "kind": "domain",
+      "name": "Media & Entertainment",
+      "path": "domains/media-entertainment.md",
+      "mode": "Operate",
+      "direction": "Editorial spotlight",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-105",
+        "PH-108"
+      ]
+    },
+    {
+      "id": "DOM-24",
+      "kind": "domain",
+      "name": "IT Operations",
+      "path": "domains/it-operations.md",
+      "mode": "Operate",
+      "direction": "Signal room",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-108",
+        "PH-112"
+      ]
+    },
+    {
+      "id": "DOM-25",
+      "kind": "domain",
+      "name": "Environmental & ESG",
+      "path": "domains/environmental-esg.md",
+      "mode": "Operate",
+      "direction": "Portfolio lens",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-26",
+      "kind": "domain",
+      "name": "Nonprofit & NGO",
+      "path": "domains/nonprofit-ngo.md",
+      "mode": "Operate",
+      "direction": "Controlled workflow",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-105",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-27",
+      "kind": "domain",
+      "name": "Professional Services",
+      "path": "domains/professional-services.md",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-105",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "DOM-28",
+      "kind": "domain",
+      "name": "Food & Beverage",
+      "path": "domains/food-beverage.md",
+      "mode": "Operate",
+      "direction": "Local commerce",
+      "components": [
+        "PH-104",
+        "PH-105",
+        "PH-108",
+        "PH-111"
+      ]
     }
   ]
 }

@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports BFSI, private equity, hedge funds, Vision AI and general products with optional research and commercial analysis.
 ---
-# ProductHero — v1.9.0
+# ProductHero — v1.9.1
 
 ## Mission
 

@@ -1,4 +1,4 @@
-# ProductHero v1.9.0 — Requirements-to-HTML (draft)
+# ProductHero v1.9.1 — Requirements-to-HTML (draft)
 
 One skill and six modules. Core build artifact is runnable static HTML with local assets, approved behavior, traceability and test evidence. Conditional research/commercial/learning. Consolidated redundant instructions, retained compatibility links, detailed domain/design/engineering methods, starter code, calculators and tests. No external skill calls or new dependencies. Validation required before release.
 
@@ -18,3 +18,5 @@ Adds original expressive design guidance and six directions. No third-party temp
 Original palette library and custom contrast gate; terminal and scaffold integration. 1,320 computed token pairs pass; browser/behavioral evidence pending.
 
 Native local project intelligence index and snapshot explorer; 112 capability contracts, no external AI skills, CLI/browser/behavioral evidence pending.
+
+Adds 12 standalone domain references, 28 primary domains and 76 selectable packs. 124 capability contracts; no new dependencies; validation pending.

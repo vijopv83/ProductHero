@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.0",
+  "version": "1.9.1",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2310,6 +2310,258 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-112"
+      }
+    },
+    {
+      "id": "CAP-113",
+      "module": "evidence",
+      "name": "Cybersecurity domain pack",
+      "contract": "Select DOM-17 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/cybersecurity.md",
+          "anchors": [
+            "DOM-17",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-113"
+      }
+    },
+    {
+      "id": "CAP-114",
+      "module": "evidence",
+      "name": "Telecommunications domain pack",
+      "contract": "Select DOM-18 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/telecommunications.md",
+          "anchors": [
+            "DOM-18",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-114"
+      }
+    },
+    {
+      "id": "CAP-115",
+      "module": "evidence",
+      "name": "Energy & Utilities domain pack",
+      "contract": "Select DOM-19 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/energy-utilities.md",
+          "anchors": [
+            "DOM-19",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-115"
+      }
+    },
+    {
+      "id": "CAP-116",
+      "module": "evidence",
+      "name": "LegalTech domain pack",
+      "contract": "Select DOM-20 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/legaltech.md",
+          "anchors": [
+            "DOM-20",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-116"
+      }
+    },
+    {
+      "id": "CAP-117",
+      "module": "evidence",
+      "name": "Pharma & Life Sciences domain pack",
+      "contract": "Select DOM-21 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/pharma-life-sciences.md",
+          "anchors": [
+            "DOM-21",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-117"
+      }
+    },
+    {
+      "id": "CAP-118",
+      "module": "evidence",
+      "name": "Automotive domain pack",
+      "contract": "Select DOM-22 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/automotive.md",
+          "anchors": [
+            "DOM-22",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-118"
+      }
+    },
+    {
+      "id": "CAP-119",
+      "module": "evidence",
+      "name": "Media & Entertainment domain pack",
+      "contract": "Select DOM-23 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/media-entertainment.md",
+          "anchors": [
+            "DOM-23",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-119"
+      }
+    },
+    {
+      "id": "CAP-120",
+      "module": "evidence",
+      "name": "IT Operations domain pack",
+      "contract": "Select DOM-24 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/it-operations.md",
+          "anchors": [
+            "DOM-24",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-120"
+      }
+    },
+    {
+      "id": "CAP-121",
+      "module": "evidence",
+      "name": "Environmental & ESG domain pack",
+      "contract": "Select DOM-25 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/environmental-esg.md",
+          "anchors": [
+            "DOM-25",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-121"
+      }
+    },
+    {
+      "id": "CAP-122",
+      "module": "evidence",
+      "name": "Nonprofit & NGO domain pack",
+      "contract": "Select DOM-26 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/nonprofit-ngo.md",
+          "anchors": [
+            "DOM-26",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-122"
+      }
+    },
+    {
+      "id": "CAP-123",
+      "module": "evidence",
+      "name": "Professional Services domain pack",
+      "contract": "Select DOM-27 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/professional-services.md",
+          "anchors": [
+            "DOM-27",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-123"
+      }
+    },
+    {
+      "id": "CAP-124",
+      "module": "evidence",
+      "name": "Food & Beverage domain pack",
+      "contract": "Select DOM-28 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/food-beverage.md",
+          "anchors": [
+            "DOM-28",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-124"
       }
     }
   ]

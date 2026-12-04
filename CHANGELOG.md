@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.1 — Additional industry domains (draft)
+- Add DOM-17 through DOM-28 as native references, catalogue entries, usage examples and selective-loading scenarios. 28 primary domains, 76 total packs.
+- 112 prior capability contracts retained; 12 added, 124 total. No new dependencies or external skills. Runtime and behavioral execution pending.
+
 ## v1.9.0 — Standalone project intelligence (draft)
 - Original bounded lexical source index, local query/impact/trace, freshness and graph diff, searchable HTML relationship explorer. No external AI skill or network dependency; explicit reviewed source scope and no automatic publication.
 - 111 prior contracts preserved; CAP-112 added. Fifteen core assertions passed in JavaScript sandbox; native CLI/browser/behavioral validation pending.

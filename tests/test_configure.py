@@ -26,6 +26,10 @@ class ConfigureTests(unittest.TestCase):
     def test_custom_brand_reference(self):
         c=self.run_answers(["Brand","1","DOM-05","","","","","custom","brand.json",""])
         self.assertIn("Approved brand reference: brand.json",configure.format_prompt(c,self.packs))
+    def test_new_domain_questionnaire(self):
+        c=self.run_answers(["Security desk","1","DOM-17","DOM-24","","BIZ-16","","","Synthetic incidents"])
+        self.assertEqual(["DOM-17","DOM-24","BIZ-16"],c["selection"]["selected_ids"])
+        self.assertIn("Cybersecurity (DOM-17)",configure.format_prompt(c,self.packs))
     def test_invalid_choice_reprompts(self):
         values = iter(["999","DOM-03"])
         self.assertEqual("DOM-03",configure.choose("Domain",[("DOM-03","Hedge Funds")],ask=lambda _:next(values),show=lambda _:None))

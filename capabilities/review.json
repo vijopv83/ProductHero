@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "1.9.0",
-  "baseline_version": "1.8.2",
-  "baseline_ref": "ce9c431048bbdc1f40f242ef6bff9670f9cf4859",
+  "version": "1.9.1",
+  "baseline_version": "1.9.0",
+  "baseline_ref": "b59e16ba2ce9bd3c280a11ec21e49bf49fac14d7",
   "records": [
     {
       "id": "CAP-001",
@@ -894,8 +894,104 @@
     },
     {
       "id": "CAP-112",
+      "disposition": "retained",
+      "rationale": "Prior contract unchanged; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-113",
       "disposition": "added",
-      "rationale": "Adds independent local lexical indexing; full CLI, browser and behavioral verification pending.",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-114",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-115",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-116",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-117",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-118",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-119",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-120",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-121",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-122",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-123",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-124",
+      "disposition": "added",
+      "rationale": "New native domain pack; source guidance and scenario added, behavior evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []

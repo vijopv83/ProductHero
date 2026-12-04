@@ -1,4 +1,4 @@
-# ProductHero v1.9.0 — validation record (draft)
+# ProductHero v1.9.1 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -45,3 +45,7 @@ Actual compiler and test bodies executed in JavaScript isolate with assertion sh
 ## Project intelligence candidate
 
 Fifteen exact core test assertions executed using a JS isolate and minimal path/assertion shims; passed. CLI syntax parsed only, native Node filesystem safety, real explorer rendering and workflow evaluation NOT RUN. 112 behavioral records NOT RUN; historical baseline approval, package/browser/CSS validation remain pending. Lexical candidates are not AST, complete dependencies or test coverage. No external skill or upstream implementation copied. No measured context reduction.
+
+## Additional industry domain candidate
+
+Twelve new industry guidance packs and proposed acceptance scenarios, two expanded Python test methods. Existing catalogue-driven terminal selector unchanged. Source-level inventory and contract verification required before draft update; Python, browser and 124 behavioral evaluations NOT RUN. Prior release blockers and approval remain outstanding. No verified sector policy or completed applications implied.

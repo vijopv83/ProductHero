@@ -101,7 +101,7 @@ Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the sc
 
 ### Codex
 
-The v1.9.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.9.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -263,7 +263,7 @@ ProductHero uses domain knowledge to choose the correct business workflows, cont
 
 ### How to select and combine packs
 
-ProductHero has **16 industry packs, 12 BFSI specialist overlays, 20 Fund Administration overlays and 16 reusable business modules** — 64 selectively loaded local references, not separate skills or completed applications. Use the [full catalogue](domains/README.md) and [composition procedure](references/domain-composition.md). The six lifecycle modules remain unchanged.
+ProductHero has **28 industry packs, 12 BFSI specialist overlays, 20 Fund Administration overlays and 16 reusable business modules** — 76 selectively loaded local references, not separate skills or completed applications. Use the [full catalogue](domains/README.md) and [composition procedure](references/domain-composition.md). The six lifecycle modules remain unchanged.
 
 Choose a primary domain, optional additional domains, applicable BFSI overlays and only the horizontal business modules needed by the approved requirements. Ordinary language is sufficient; IDs make selection repeatable. Overlapping guidance is reconciled in one canonical requirements/rules register; no pack automatically authorizes scope expansion.
 
@@ -286,8 +286,19 @@ Choose a primary domain, optional additional domains, applicable BFSI overlays a
 | DOM-13 | [Agriculture & AgriTech](domains/agriculture-agritech.md) | Operate / Branch desk |
 | DOM-14 | [Government & Public Services](domains/government-public-services.md) | Operate / Guided setup |
 | DOM-15 | [Hospitality & Travel](domains/hospitality-travel.md) | Operate / Guided setup |
-
 | DOM-16 | [Fund Administration](domains/fund-administration.md) | Operate / Ledger clarity |
+| DOM-17 | [Cybersecurity](domains/cybersecurity.md) | Operate / Signal room |
+| DOM-18 | [Telecommunications](domains/telecommunications.md) | Operate / Signal room |
+| DOM-19 | [Energy & Utilities](domains/energy-utilities.md) | Operate / Signal room |
+| DOM-20 | [LegalTech](domains/legaltech.md) | Operate / Evidence notebook |
+| DOM-21 | [Pharma & Life Sciences](domains/pharma-life-sciences.md) | Operate / Controlled workflow |
+| DOM-22 | [Automotive](domains/automotive.md) | Operate / Branch desk |
+| DOM-23 | [Media & Entertainment](domains/media-entertainment.md) | Operate / Editorial spotlight |
+| DOM-24 | [IT Operations](domains/it-operations.md) | Operate / Signal room |
+| DOM-25 | [Environmental & ESG](domains/environmental-esg.md) | Operate / Portfolio lens |
+| DOM-26 | [Nonprofit & NGO](domains/nonprofit-ngo.md) | Operate / Controlled workflow |
+| DOM-27 | [Professional Services](domains/professional-services.md) | Operate / Ledger clarity |
+| DOM-28 | [Food & Beverage](domains/food-beverage.md) | Operate / Local commerce |
 
 #### Fund Administration specialist overlays
 
@@ -325,6 +336,32 @@ python3 scripts/select_packs.py select --primary DOM-16 \
 ```
 
 Keep actual fund-specific capital-call, closing, equalization, NAV and accounting rules separate; confirm them against fund documents and SME examples. Integration overlays do not establish vendor API capabilities.
+
+#### Example combinations for additional industries
+
+| Prototype | Domain(s) | Business modules |
+|---|---|---|
+| Security operations centre | DOM-17 + DOM-24 when IT service operations apply | BIZ-07, BIZ-10, BIZ-12, BIZ-16 |
+| Telecom provisioning and billing | DOM-18 | BIZ-03, BIZ-08 |
+| Utility metering and billing | DOM-19 | BIZ-03, BIZ-11, BIZ-12 |
+| Contract and matter management | DOM-20 | BIZ-09, BIZ-10, BIZ-16 |
+| Laboratory quality workflow | DOM-21 | BIZ-07, BIZ-09 |
+| Vehicle service centre | DOM-22 | BIZ-05, BIZ-12, BIZ-15 |
+| Editorial publishing platform | DOM-23 | BIZ-09, BIZ-14 |
+| IT service desk | DOM-24 | BIZ-08, BIZ-12, BIZ-16 |
+| ESG reporting | DOM-25 | BIZ-07, BIZ-11 |
+| Grant management | DOM-26 | BIZ-03, BIZ-07 |
+| Consulting engagement management | DOM-27 | BIZ-03, BIZ-06 |
+| Restaurant POS and kitchen operations | DOM-28 | BIZ-04, BIZ-05, BIZ-03 |
+
+The terminal questionnaire already reads the catalogue dynamically; select any of the 28 domains by number, name or stable ID. From the skill root:
+
+```bash
+python3 scripts/configure.py
+python3 scripts/select_packs.py select --primary DOM-17 --domain DOM-24 --business BIZ-08 --business BIZ-16
+```
+
+In Codex: `$producthero` followed by "Build a synthetic security incident management prototype using Cybersecurity and IT Operations. Confirm the incident severity policy and approved response workflow. Reuse work queues and role/state guards; no live monitoring or containment."
 
 #### BFSI specialist overlays
 
@@ -645,10 +682,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.9.0 draft comparison against the preceding v1.8.2 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.9.1 draft comparison against the preceding v1.9.0 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref ce9c431048bbdc1f40f242ef6bff9670f9cf4859
+python3 scripts/check_capabilities.py --base-ref b59e16ba2ce9bd3c280a11ec21e49bf49fac14d7
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
