@@ -1,0 +1,2818 @@
+[
+  {
+    "id": "CAP-001",
+    "name": "Intent routing",
+    "module": "requirements",
+    "contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+    "sources": [
+      {
+        "path": "references/agent-workflow-routing.md",
+        "anchors": [
+          "User situation"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-001",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-002",
+    "name": "Guided discovery",
+    "module": "requirements",
+    "contract": "Ask bounded high-value questions, reuse answers and stop when material decisions are clear.",
+    "sources": [
+      {
+        "path": "workflows/01-grill-me.md",
+        "anchors": [
+          "grill-me"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-002",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-003",
+    "name": "Decision mapping",
+    "module": "requirements",
+    "contract": "Keep multi-session destination, decisions, fog and out-of-scope separate from implementation.",
+    "sources": [
+      {
+        "path": "workflows/02-wayfinder.md",
+        "anchors": [
+          "planning-only"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-003",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-004",
+    "name": "Stakeholder questionnaire",
+    "module": "requirements",
+    "contract": "Ask atomic questions of one fact owner, mark unknowns and never invent answers.",
+    "sources": [
+      {
+        "path": "workflows/05-to-questionnaire.md",
+        "anchors": [
+          "one recipient"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-004",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-005",
+    "name": "Business requirements and traceability",
+    "module": "requirements",
+    "contract": "Model actors, workflows, states, exceptions, rules, permissions, fields, stable IDs and observable acceptance.",
+    "sources": [
+      {
+        "path": "modules/01-requirements.md",
+        "anchors": [
+          "Stable IDs"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-005",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-006",
+    "name": "Product and project management",
+    "module": "requirements",
+    "contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+    "sources": [
+      {
+        "path": "references/operating-model.md",
+        "anchors": [
+          "critical path"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-006",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-007",
+    "name": "Specialist responsibility contracts",
+    "module": "requirements",
+    "contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+    "sources": [
+      {
+        "path": "references/specialists.md",
+        "anchors": [
+          "Exit criterion"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-007",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-008",
+    "name": "Bounded research",
+    "module": "evidence",
+    "contract": "Use primary sources, jurisdiction, effective dates, confidence, freshness and stop condition; no fabricated evidence or recursive delegation.",
+    "sources": [
+      {
+        "path": "workflows/03-research.md",
+        "anchors": [
+          "stop condition"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-008",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-009",
+    "name": "Market and product strategy",
+    "module": "evidence",
+    "contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+    "sources": [
+      {
+        "path": "references/operating-model.md",
+        "anchors": [
+          "build/buy/partner/no-change"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-009",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-010",
+    "name": "Customer discovery and viability",
+    "module": "evidence",
+    "contract": "Separate problem, demand, solution, commercial and strategic validity; collect recent actual behavior and disconfirming evidence; critical gates override scores.",
+    "sources": [
+      {
+        "path": "commercial/references/commercial-method.md",
+        "anchors": [
+          "Demand validity"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-010",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-011",
+    "name": "Market sizing and pricing",
+    "module": "evidence",
+    "contract": "Use bottom-up TAM/SAM/SOM, geography and units; distinguish actual/list/hypothetical prices and willingness-to-pay evidence.",
+    "sources": [
+      {
+        "path": "commercial/references/commercial-method.md",
+        "anchors": [
+          "TAM/SAM/SOM"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-011",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-012",
+    "name": "Economics and prioritization",
+    "module": "evidence",
+    "contract": "Use transparent cost, margin, CAC, payback, ROI and scenario logic; do not trade away mandatory controls.",
+    "sources": [
+      {
+        "path": "commercial/README.md",
+        "anchors": [
+          "unit-economics"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-012",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-013",
+    "name": "BFSI domain",
+    "module": "evidence",
+    "contract": "Load relevant BFSI rules and controls, confirm actual institution policy and applicability, test prohibited transitions.",
+    "sources": [
+      {
+        "path": "domains/bfsi.md",
+        "anchors": [
+          "BFSI"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-013",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-014",
+    "name": "Private equity domain",
+    "module": "evidence",
+    "contract": "Model fund-specific commitments, closings, capital calls and controls; confirm governing documents and precision.",
+    "sources": [
+      {
+        "path": "domains/private-equity.md",
+        "anchors": [
+          "Private Equity"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-014",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-015",
+    "name": "Hedge fund domain",
+    "module": "evidence",
+    "contract": "Use fund-specific dealing, NAV, subscription/redemption and control guidance subject to approved policy.",
+    "sources": [
+      {
+        "path": "domains/hedge-funds.md",
+        "anchors": [
+          "Hedge"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-015",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-016",
+    "name": "Vision AI domain",
+    "module": "evidence",
+    "contract": "Use camera/event and human-review guidance; distinguish simulated events from live inference or measured performance.",
+    "sources": [
+      {
+        "path": "domains/vision-ai.md",
+        "anchors": [
+          "Vision AI"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-016",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-017",
+    "name": "General domain",
+    "module": "evidence",
+    "contract": "Apply generic workflow, state, role and error guidance where no specialized domain applies.",
+    "sources": [
+      {
+        "path": "domains/general.md",
+        "anchors": [
+          "General"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-017",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-018",
+    "name": "UX discovery and product-aware selection",
+    "module": "design",
+    "contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+    "sources": [
+      {
+        "path": "references/design-intelligence.md",
+        "anchors": [
+          "frequency/criticality"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-018",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-019",
+    "name": "Design directions and composition",
+    "module": "design",
+    "contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+    "sources": [
+      {
+        "path": "references/design-engineering.md",
+        "anchors": [
+          "Composition spec"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-019",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-020",
+    "name": "Design system and theme governance",
+    "module": "design",
+    "contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+    "sources": [
+      {
+        "path": "references/design-system-governance.md",
+        "anchors": [
+          "Three-layer token model"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-020",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-021",
+    "name": "Website craft",
+    "module": "design",
+    "contract": "Use persuasive, evidence-backed composition, meaningful CTA, approved assets and responsive behavior; no fake proof.",
+    "sources": [
+      {
+        "path": "references/native-design.md",
+        "anchors": [
+          "Persuade"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-021",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-022",
+    "name": "UX refinement and hardening",
+    "module": "design",
+    "contract": "Support native focused critique, technical audit, adaptation, copy, performance, component states and error recovery with scoped edits.",
+    "sources": [
+      {
+        "path": "references/native-design.md",
+        "anchors": [
+          "harden, unhappy"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-022",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-023",
+    "name": "Durable static HTML",
+    "module": "build",
+    "contract": "Deliver actual runnable HTML with local assets and working approved journeys, not just design or docs.",
+    "sources": [
+      {
+        "path": "modules/04-build-html.md",
+        "anchors": [
+          "No dead controls"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-023",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-024",
+    "name": "Disposable experiments",
+    "module": "build",
+    "contract": "Keep experiment separate from durable prototype, answer one uncertainty and never silently merge throwaway scaffolding.",
+    "sources": [
+      {
+        "path": "workflows/04-prototype-experiment.md",
+        "anchors": [
+          "throwaway learning artifact"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-024",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-025",
+    "name": "UI kit and exact reuse",
+    "module": "build",
+    "contract": "Reuse registered HTML, local CSS, themes and approved library; compile actual pinned daisyUI or disclose original fallback; preserve existing stack.",
+    "sources": [
+      {
+        "path": "ui-kit/README.md",
+        "anchors": [
+          "Exact markup reuse"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-025",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-026",
+    "name": "Domain reusable patterns",
+    "module": "build",
+    "contract": "Preserve common, BFSI, fund administration and Vision AI pattern registry and synthetic domain examples; no production-policy inference.",
+    "sources": [
+      {
+        "path": "ui-kit/components.json",
+        "anchors": [
+          "PH-113"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-026",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-027",
+    "name": "Change preservation",
+    "module": "build",
+    "contract": "Inspect baseline, protect user edits and unrelated functionality, use small scoped diffs and retain approved tests.",
+    "sources": [
+      {
+        "path": "references/native-engineering.md",
+        "anchors": [
+          "Protect user edits"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-027",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-028",
+    "name": "TDD and verification discipline",
+    "module": "build",
+    "contract": "Observe valid Red/Green and impacted regression; distinguish harness failures, fresh evidence and minimum implementation.",
+    "sources": [
+      {
+        "path": "references/native-engineering.md",
+        "anchors": [
+          "Red → Green → Refactor"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-028",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-029",
+    "name": "Root-cause debugging",
+    "module": "build",
+    "contract": "Reproduce, classify, test falsifiable hypotheses, distinguish actual cause from suspicion and verify original symptom.",
+    "sources": [
+      {
+        "path": "references/native-engineering.md",
+        "anchors": [
+          "Root-cause investigation"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-029",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-030",
+    "name": "Persona simulation and scenario testing",
+    "module": "verify",
+    "contract": "Use deterministic synthetic role/task fixtures, prohibited transitions and recovery; distinguish from human UAT.",
+    "sources": [
+      {
+        "path": "modules/05-verify.md",
+        "anchors": [
+          "Synthetic persona tasks"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-030",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-031",
+    "name": "QA and business correctness",
+    "module": "verify",
+    "contract": "Trace requirement to actual task assertions, protected regression, permissions, financial boundaries and fresh browser evidence.",
+    "sources": [
+      {
+        "path": "references/quality-gates.md",
+        "anchors": [
+          "Negative self-test"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-031",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-032",
+    "name": "UX and accessibility review",
+    "module": "verify",
+    "contract": "Check rendered states, themes, responsive, focus, contrast and zoom; separate static evidence, heuristic judgment and certification.",
+    "sources": [
+      {
+        "path": "references/quality-gates.md",
+        "anchors": [
+          "WCAG 2.2 AA"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-032",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-033",
+    "name": "Separate review passes",
+    "module": "verify",
+    "contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+    "sources": [
+      {
+        "path": "references/specialists.md",
+        "anchors": [
+          "Accessibility auditor"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-033",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-034",
+    "name": "Local scan and evidence honesty",
+    "module": "verify",
+    "contract": "Preserve HTML contracts via local scan; distinguish static, browser, functional and NOT RUN/BLOCKED evidence.",
+    "sources": [
+      {
+        "path": "scripts/design_scan.py",
+        "anchors": [
+          "removed_contracts"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-034",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-035",
+    "name": "Documentation and walkthrough",
+    "module": "deliver",
+    "contract": "Deliver HTML, audience-relevant BRD/PRD/SRS, rules, RTM, tests, UAT and walkthrough from canonical data as scoped.",
+    "sources": [
+      {
+        "path": "references/output-contract.md",
+        "anchors": [
+          "field dictionary"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-035",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-036",
+    "name": "Release and approval",
+    "module": "deliver",
+    "contract": "Mandatory checks, privacy, explicit approval, public synthetic site only and rollback; no automatic merge or deployment.",
+    "sources": [
+      {
+        "path": "modules/06-deliver.md",
+        "anchors": [
+          "No automatic merge"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-036",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-037",
+    "name": "Handoff and project memory",
+    "module": "deliver",
+    "contract": "Persist canonical decisions, glossary, evidence and exact next action; redact secrets; handoff only when transferring.",
+    "sources": [
+      {
+        "path": "workflows/06-handoff.md",
+        "anchors": [
+          "canonical"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-037",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-038",
+    "name": "Learning and coaching",
+    "module": "deliver",
+    "contract": "Use high-trust sources, learning records and retrieval checks; no claim of mastery from a lesson.",
+    "sources": [
+      {
+        "path": "workflows/07-teach.md",
+        "anchors": [
+          "learning-records"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-038",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-039",
+    "name": "Plain-language explanation",
+    "module": "deliver",
+    "contract": "Invoke wait-what on user cue; explain missing premise using glossary rather than merely shortening.",
+    "sources": [
+      {
+        "path": "workflows/08-wait-what.md",
+        "anchors": [
+          "User-invoked only"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-039",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-040",
+    "name": "Agent-facing instruction quality",
+    "module": "deliver",
+    "contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+    "sources": [
+      {
+        "path": "workflows/09-writing-for-agents.md",
+        "anchors": [
+          "no-op test"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-040",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-041",
+    "name": "Continuous improvement",
+    "module": "deliver",
+    "contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+    "sources": [
+      {
+        "path": "references/operating-model.md",
+        "anchors": [
+          "Continuous improvement"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-041",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-042",
+    "name": "Single native skill and progressive disclosure",
+    "module": "cross-cutting",
+    "contract": "Keep six modules, load relevant references only, no external skill invocation; proportionate process for simple edits.",
+    "sources": [
+      {
+        "path": "SKILL.md",
+        "anchors": [
+          "Load only relevant context"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-042",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-043",
+    "name": "Capability preservation",
+    "module": "cross-cutting",
+    "contract": "Compare every stable ID with an independently selected previous registry, record disposition and evidence, require authorized retirement and block unverified release.",
+    "sources": [
+      {
+        "path": "references/capability-preservation.md",
+        "anchors": [
+          "independently selected"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-043",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-044",
+    "name": "Insurance domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/insurance.md",
+        "anchors": [
+          "DOM-06",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-044",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-045",
+    "name": "Retail & E-commerce domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/retail-ecommerce.md",
+        "anchors": [
+          "DOM-07",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-045",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-046",
+    "name": "Education & EdTech domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/education-edtech.md",
+        "anchors": [
+          "DOM-08",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-046",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-047",
+    "name": "Manufacturing domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/manufacturing.md",
+        "anchors": [
+          "DOM-09",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-047",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-048",
+    "name": "Logistics & Supply Chain domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/logistics-supply-chain.md",
+        "anchors": [
+          "DOM-10",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-048",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-049",
+    "name": "Healthcare domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/healthcare.md",
+        "anchors": [
+          "DOM-11",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-049",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-050",
+    "name": "Real Estate & Construction domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/real-estate-construction.md",
+        "anchors": [
+          "DOM-12",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-050",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-051",
+    "name": "Agriculture & AgriTech domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-13 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/agriculture-agritech.md",
+        "anchors": [
+          "DOM-13",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-051",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-052",
+    "name": "Government & Public Services domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-14 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/government-public-services.md",
+        "anchors": [
+          "DOM-14",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-052",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-053",
+    "name": "Hospitality & Travel domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-15 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/hospitality-travel.md",
+        "anchors": [
+          "DOM-15",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-053",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-054",
+    "name": "CRM & Sales business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-01 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/crm-sales.md",
+        "anchors": [
+          "BIZ-01",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-054",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-055",
+    "name": "HRMS business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-02 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/hrms.md",
+        "anchors": [
+          "BIZ-02",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-055",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-056",
+    "name": "ERP & Accounting business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-03 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/erp-accounting.md",
+        "anchors": [
+          "BIZ-03",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-056",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-057",
+    "name": "Procurement business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-04 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/procurement.md",
+        "anchors": [
+          "BIZ-04",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-057",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-058",
+    "name": "Inventory business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-05 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/inventory.md",
+        "anchors": [
+          "BIZ-05",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-058",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-059",
+    "name": "Project Management business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/project-management.md",
+        "anchors": [
+          "BIZ-06",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-059",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-060",
+    "name": "Audit & Compliance business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/audit-compliance.md",
+        "anchors": [
+          "BIZ-07",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-060",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-061",
+    "name": "Service Management business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/service-management.md",
+        "anchors": [
+          "BIZ-08",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-061",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-062",
+    "name": "Document Management business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/document-management.md",
+        "anchors": [
+          "BIZ-09",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-062",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-063",
+    "name": "Identity & Access business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/identity-access.md",
+        "anchors": [
+          "BIZ-10",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-063",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-064",
+    "name": "Analytics & BI business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/analytics-bi.md",
+        "anchors": [
+          "BIZ-11",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-064",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-065",
+    "name": "Asset Management business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/asset-management.md",
+        "anchors": [
+          "BIZ-12",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-065",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-066",
+    "name": "Learning Management business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-13 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/learning-management.md",
+        "anchors": [
+          "BIZ-13",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-066",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-067",
+    "name": "Customer Engagement business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-14 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/customer-engagement.md",
+        "anchors": [
+          "BIZ-14",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-067",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-068",
+    "name": "Booking & Scheduling business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-15 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/booking-scheduling.md",
+        "anchors": [
+          "BIZ-15",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-068",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-069",
+    "name": "Workflow Automation business capability",
+    "module": "requirements",
+    "contract": "Select BIZ-16 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "business-modules/workflow-automation.md",
+        "anchors": [
+          "BIZ-16",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-069",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-070",
+    "name": "Retail banking BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-01 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/retail-banking.md",
+        "anchors": [
+          "BFSI-01",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-070",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-071",
+    "name": "NBFC lending BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-02 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/nbfc-lending.md",
+        "anchors": [
+          "BFSI-02",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-071",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-072",
+    "name": "Gold loans BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-03 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/gold-loans.md",
+        "anchors": [
+          "BFSI-03",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-072",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-073",
+    "name": "Microfinance BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-04 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/microfinance.md",
+        "anchors": [
+          "BFSI-04",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-073",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-074",
+    "name": "Co-operative institutions BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-05 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/cooperative-institutions.md",
+        "anchors": [
+          "BFSI-05",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-074",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-075",
+    "name": "Digital payments BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/digital-payments.md",
+        "anchors": [
+          "BFSI-06",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-075",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-076",
+    "name": "Wealth management BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/wealth-management.md",
+        "anchors": [
+          "BFSI-07",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-076",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-077",
+    "name": "Trade finance BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/trade-finance.md",
+        "anchors": [
+          "BFSI-08",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-077",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-078",
+    "name": "Regulatory technology BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/regulatory-technology.md",
+        "anchors": [
+          "BFSI-09",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-078",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-079",
+    "name": "Risk management BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/risk-management.md",
+        "anchors": [
+          "BFSI-10",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-079",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-080",
+    "name": "Financial audit BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/financial-audit.md",
+        "anchors": [
+          "BFSI-11",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-080",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-081",
+    "name": "Treasury BFSI overlay",
+    "module": "evidence",
+    "contract": "Select BFSI-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/bfsi/treasury.md",
+        "anchors": [
+          "BFSI-12",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-081",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-082",
+    "name": "Selective domain and business composition",
+    "module": "cross-cutting",
+    "contract": "Resolve stable domain, BFSI overlay and business module IDs to only applicable local references; require parent BFSI for overlays, preserve approved existing scope, resolve conflicts with policy owners, deduplicate rules and UI patterns, and deliver runnable HTML with traceability. No automatic load-all or external skill execution.",
+    "sources": [
+      {
+        "path": "references/domain-composition.md",
+        "anchors": [
+          "Selection manifest",
+          "Resolve conflicts",
+          "Only selected packs"
+        ]
+      },
+      {
+        "path": "scripts/select_packs.py",
+        "anchors": [
+          "resolve_selection",
+          "DOM-01"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-082",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-083",
+    "name": "Interactive terminal configuration",
+    "module": "requirements",
+    "contract": "For new or materially uncertain prototype scope, ask only missing configuration questions in the terminal conversation or optional interactive local questionnaire. Support numeric/ID selection, optional choices, validated pack dependencies, read-only task boundaries and cancellation without writes; emit a copy-ready prompt without launching an agent or requiring a graphical interface.",
+    "sources": [
+      {
+        "path": "scripts/configure.py",
+        "anchors": [
+          "def configure",
+          "def format_prompt",
+          "Read-only:",
+          "Cancelled; no files changed"
+        ]
+      },
+      {
+        "path": "SKILL.md",
+        "anchors": [
+          "terminal conversation"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-083",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-084",
+    "name": "Fund Administration domain",
+    "module": "evidence",
+    "contract": "Load DOM-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration.md",
+        "anchors": [
+          "DOM-16",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-084",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-085",
+    "name": "Fund setup fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-01 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/fund-setup.md",
+        "anchors": [
+          "FA-01",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-085",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-086",
+    "name": "Investor relations fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-02 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/investor-relations.md",
+        "anchors": [
+          "FA-02",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-086",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-087",
+    "name": "Investor onboarding fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-03 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/investor-onboarding.md",
+        "anchors": [
+          "FA-03",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-087",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-088",
+    "name": "Transfer agency fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-04 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/transfer-agency.md",
+        "anchors": [
+          "FA-04",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-088",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-089",
+    "name": "Commitments & closings fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-05 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/commitments-closings.md",
+        "anchors": [
+          "FA-05",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-089",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-090",
+    "name": "Capital calls fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-06 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/capital-calls.md",
+        "anchors": [
+          "FA-06",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-090",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-091",
+    "name": "Equalization & rebalancing fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-07 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/equalization-rebalancing.md",
+        "anchors": [
+          "FA-07",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-091",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-092",
+    "name": "Distributions fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-08 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/distributions.md",
+        "anchors": [
+          "FA-08",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-092",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-093",
+    "name": "Subscriptions & redemptions fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-09 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/subscriptions-redemptions.md",
+        "anchors": [
+          "FA-09",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-093",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-094",
+    "name": "Fund accounting fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-10 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/fund-accounting.md",
+        "anchors": [
+          "FA-10",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-094",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-095",
+    "name": "NAV & valuation fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-11 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/nav-valuation.md",
+        "anchors": [
+          "FA-11",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-095",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-096",
+    "name": "Fees & expenses fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-12 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/fees-expenses.md",
+        "anchors": [
+          "FA-12",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-096",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-097",
+    "name": "Treasury & cash fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-13 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/treasury-cash.md",
+        "anchors": [
+          "FA-13",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-097",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-098",
+    "name": "Portfolio administration fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-14 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/portfolio-administration.md",
+        "anchors": [
+          "FA-14",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-098",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-099",
+    "name": "Reconciliation fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-15 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/reconciliation.md",
+        "anchors": [
+          "FA-15",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-099",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-100",
+    "name": "Regulatory compliance fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/regulatory-compliance.md",
+        "anchors": [
+          "FA-16",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-100",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-101",
+    "name": "Reporting fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-17 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/reporting.md",
+        "anchors": [
+          "FA-17",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-101",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-102",
+    "name": "Document management fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-18 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/document-management.md",
+        "anchors": [
+          "FA-18",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-102",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-103",
+    "name": "Integration fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-19 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/integration.md",
+        "anchors": [
+          "FA-19",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-103",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-104",
+    "name": "Fund operations oversight fund overlay",
+    "module": "evidence",
+    "contract": "Load FA-20 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+    "sources": [
+      {
+        "path": "domains/fund-administration/operations-oversight.md",
+        "anchors": [
+          "FA-20",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-104",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-105",
+    "name": "Reusable runtime core",
+    "module": "build",
+    "contract": "Reuse validated cloned state, optional local persistence, role/state transition guards, synthetic history, validation, sorting/filtering/pagination and safe CSV/validated JSON utilities; keep policies product-specific and never imply production security.",
+    "sources": [
+      {
+        "path": "prototype-runtime/lib/core.js",
+        "anchors": [
+          "function store",
+          "function transition",
+          "function csv",
+          "function tablePage"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-105",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-106",
+    "name": "Instance-scoped UI behavior",
+    "module": "build",
+    "contract": "Reuse independently mounted table, keyboard tabs, disclosure, feedback, download, theme and native confirmation patterns without duplicating component infrastructure; verify actual browser behavior and theme parity.",
+    "sources": [
+      {
+        "path": "prototype-runtime/lib/components.js",
+        "anchors": [
+          "mountTable",
+          "bindTabs",
+          "bindDisclosure",
+          "notify"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-106",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-107",
+    "name": "Safe project scaffold",
+    "module": "build",
+    "contract": "Create a new local static HTML starter only in a separate unused workspace; refuse overwrites and stale CSS; use verified local build or explicitly labelled original fallback; no automatic publication; implement approved product scope after scaffolding.",
+    "sources": [
+      {
+        "path": "scripts/scaffold.py",
+        "anchors": [
+          "def scaffold",
+          "refusing overwrite",
+          "source_sha256",
+          "--allow-fallback"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-107",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-108",
+    "name": "Original art direction and storyboard",
+    "module": "design",
+    "contract": "Select an original task-appropriate visual thesis, art direction, responsive storyboard and primary action; compare materially distinct directions only when open; protect approved brand and business truth; no vendor template copying.",
+    "sources": [
+      {
+        "path": "references/expressive-design.md",
+        "anchors": [
+          "## Art direction contract",
+          "## Reference analysis without copying"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-108",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-109",
+    "name": "Purposeful motion and interactive experience",
+    "module": "design",
+    "contract": "Choose simplest appropriate M0–M3 implementation, explicit user input/state/interrupt/fallback, keyboard/touch equivalence, semantic text, local assets, no new libraries without approval; no scroll hijack or misleading AI simulation.",
+    "sources": [
+      {
+        "path": "references/expressive-design.md",
+        "anchors": [
+          "## Interaction and motion contract",
+          "M0 static",
+          "No implicit React/Next.js"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-109",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-110",
+    "name": "Expressive design verification",
+    "module": "design",
+    "contract": "Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims.",
+    "sources": [
+      {
+        "path": "references/expressive-design.md",
+        "anchors": [
+          "## Performance and accessibility acceptance",
+          "Measure network/media bytes"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-110",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-111",
+    "name": "Native palettes and approved custom brand",
+    "module": "design",
+    "contract": "Select original palette independently of appearance, preserve approved existing identity, exact custom overrides validated without silent changes, grayscale mono, all declared semantic contrast pairs checked, no workflow reset or external theme assets.",
+    "sources": [
+      {
+        "path": "references/palette-system.md",
+        "anchors": [
+          "## Contrast contract",
+          "## Custom approved brand"
+        ]
+      },
+      {
+        "path": "ui-kit/palettes/compiler.cjs",
+        "anchors": [
+          "function resolve",
+          "function check"
+        ]
+      },
+      {
+        "path": "scripts/configure.py",
+        "anchors": [
+          "palette_options",
+          "Colour palette"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-111",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-112",
+    "name": "Standalone project intelligence",
+    "module": "cross-cutting",
+    "contract": "Index explicitly reviewed local source paths with bounded lexical nodes and inferred links, verify freshness, query/compare local snapshots and use source evidence and canonical tests for impact and traceability. Reject unsafe inputs, do not overwrite or publish, no external skill, network, automatic indexing, AST/coverage equivalence claim or reliance on missing edges.",
+    "sources": [
+      {
+        "path": "scripts/project-intelligence-core.cjs",
+        "anchors": [
+          "function build",
+          "function query",
+          "function diff",
+          "INFERRED"
+        ]
+      },
+      {
+        "path": "scripts/project-intelligence.cjs",
+        "anchors": [
+          "function fresh",
+          "Symlink source rejected",
+          "Snapshot exists"
+        ]
+      },
+      {
+        "path": "references/project-intelligence.md",
+        "anchors": [
+          "## Safe scope and local snapshots",
+          "## Preserve and verify"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-112",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-113",
+    "name": "Cybersecurity domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-17 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/cybersecurity.md",
+        "anchors": [
+          "DOM-17",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-113",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-114",
+    "name": "Telecommunications domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-18 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/telecommunications.md",
+        "anchors": [
+          "DOM-18",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-114",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-115",
+    "name": "Energy & Utilities domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-19 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/energy-utilities.md",
+        "anchors": [
+          "DOM-19",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-115",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-116",
+    "name": "LegalTech domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-20 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/legaltech.md",
+        "anchors": [
+          "DOM-20",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-116",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-117",
+    "name": "Pharma & Life Sciences domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-21 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/pharma-life-sciences.md",
+        "anchors": [
+          "DOM-21",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-117",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-118",
+    "name": "Automotive domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-22 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/automotive.md",
+        "anchors": [
+          "DOM-22",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-118",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-119",
+    "name": "Media & Entertainment domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-23 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/media-entertainment.md",
+        "anchors": [
+          "DOM-23",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-119",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-120",
+    "name": "IT Operations domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-24 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/it-operations.md",
+        "anchors": [
+          "DOM-24",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-120",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-121",
+    "name": "Environmental & ESG domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-25 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/environmental-esg.md",
+        "anchors": [
+          "DOM-25",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-121",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-122",
+    "name": "Nonprofit & NGO domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-26 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/nonprofit-ngo.md",
+        "anchors": [
+          "DOM-26",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-122",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-123",
+    "name": "Professional Services domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-27 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/professional-services.md",
+        "anchors": [
+          "DOM-27",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-123",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-124",
+    "name": "Food & Beverage domain pack",
+    "module": "evidence",
+    "contract": "Select DOM-28 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+    "sources": [
+      {
+        "path": "domains/food-beverage.md",
+        "anchors": [
+          "DOM-28",
+          "## Workflow and rule model",
+          "## Synthetic fixtures and acceptance"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-124",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-125",
+    "name": "Unified package verification and CSS provenance",
+    "module": "verify",
+    "contract": "Execute scoped native package checks with actual command results and explicit failures, blockers and unrun scopes; verify compiled CSS against shared source/lockfile manifest for build, scaffold and reuse; test local synthetic runtime, workbench, palette and graph CLI behavior; no external AI skills, automatic release, weakened baseline or behavioral equivalence claim.",
+    "sources": [
+      {
+        "path": "scripts/verify_package.py",
+        "anchors": [
+          "class Runner",
+          "compiled CSS provenance",
+          "NOT RUN by this runner"
+        ]
+      },
+      {
+        "path": "ui-kit/build-inputs.json",
+        "anchors": [
+          "ui-kit/package-lock.json",
+          "ui-kit/site/palettes.html"
+        ]
+      },
+      {
+        "path": "references/package-verification.md",
+        "anchors": [
+          "One [CSS build manifest]",
+          "not an independently approved release baseline"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-125",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-126",
+    "name": "Reusable enterprise component foundation",
+    "module": "build",
+    "contract": "Reuse independently mountable advanced grid, conditional form, searchable native selection, shell navigation and exact decimal input utilities with explicit selection and hidden-field semantics, validated precision, cleanup and product-specific callbacks; verify actual browser behavior and preserve prior components, approved design and financial rules. No external AI skills or production security/accounting claim.",
+    "sources": [
+      {
+        "path": "references/enterprise-components.md",
+        "anchors": [
+          "EL-101",
+          "EL-105",
+          "## Verify"
+        ]
+      },
+      {
+        "path": "ui-kit/site/assets/enterprise.js",
+        "anchors": [
+          "function mountGrid",
+          "function mountForm",
+          "function mountChoice",
+          "function minorUnits",
+          "function bindShell"
+        ]
+      },
+      {
+        "path": "ui-kit/enterprise-components.json",
+        "anchors": [
+          "EL-102",
+          "EL-105"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-126",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-127",
+    "name": "Native UI/UX lifecycle and design prevention",
+    "module": "design",
+    "contract": "Use proportionate design contract, approved navigation/role/workflow/state/interaction inventory, product-aware design and guided saved preferences; preserve existing palettes/stack, accessibility and mock transparency, no external skill.",
+    "sources": [
+      {
+        "path": "references/ui-ux/lifecycle.md",
+        "anchors": [
+          "## Choose scope, profile and mode",
+          "## Design-time contract and reuse"
+        ]
+      },
+      {
+        "path": "scripts/configure.py",
+        "anchors": [
+          "DESIGN_PREFERENCES",
+          "--reuse-preferences"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-127",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-128",
+    "name": "Deterministic UI/UX audit and delivery gates",
+    "module": "verify",
+    "contract": "Stable 20-category 100-check catalogue and atomic evidence, explicit NA approval, score and separate coverage, 13 mandatory gates override score, HTML and JSON evidence, no untested or heuristic automatic pass.",
+    "sources": [
+      {
+        "path": "references/ui-ux/audit-catalog.json",
+        "anchors": [
+          "UI-01-01",
+          "QA-05-05",
+          "mandatoryGates"
+        ]
+      },
+      {
+        "path": "scripts/ui-audit-core.cjs",
+        "anchors": [
+          "function assess",
+          "atomicCoverage",
+          "ELIGIBLE FOR DELIVERY REVIEW"
+        ]
+      },
+      {
+        "path": "scripts/ui-audit.cjs",
+        "anchors": [
+          "function report",
+          "NOT READY"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-128",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-129",
+    "name": "Prototype preservation and browser evidence",
+    "module": "verify",
+    "contract": "Separate prototype capability baseline, explicitly approved dispositions, protected regression, local browser evidence and screenshot manifest comparison; confirmed authorized remediation and retest, no automatic approval or unsupported conformance claims.",
+    "sources": [
+      {
+        "path": "scripts/ui-audit-core.cjs",
+        "anchors": [
+          "function compareCapabilities",
+          "function compareVisual",
+          "UNEXPECTEDLY MISSING"
+        ]
+      },
+      {
+        "path": "scripts/ui_audit_browser.py",
+        "anchors": [
+          "def capture",
+          "visual-manifest.json",
+          "CONTRAST_CANDIDATE"
+        ]
+      },
+      {
+        "path": "references/ui-ux/lifecycle.md",
+        "anchors": [
+          "## Preserve, remediate, retest"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-129",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-130",
+    "name": "Advanced UI/UX evidence and regression",
+    "module": "verify",
+    "contract": "Execute scoped cross-screen computed style and AX-tree observations, keyboard/role/state and exact integer reconciliation assertions, hash-verified pixel difference reports, repeated lab measurements, synthetic remediation retest and comparable audit heatmap/history; preserve prior check IDs and gates, distinguish candidates and lab evidence from product/WCAG/production acceptance, no external AI skills.",
+    "sources": [
+      {
+        "path": "references/ui-ux/advanced-verification.md",
+        "anchors": [
+          "## Explicit browser cases",
+          "## Evidence and historical report"
+        ]
+      },
+      {
+        "path": "scripts/ui_audit_advanced.py",
+        "anchors": [
+          "def compare_styles",
+          "def run_steps",
+          "Runtime.getHeapUsage"
+        ]
+      },
+      {
+        "path": "scripts/ui_visual_diff.py",
+        "anchors": [
+          "ImageChops.difference",
+          "requires_review"
+        ]
+      },
+      {
+        "path": "scripts/ui-audit-core.cjs",
+        "anchors": [
+          "function screenMatrix",
+          "function compareHistory"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-130",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-131",
+    "name": "Standalone HTML delivery and offline parity",
+    "module": "build",
+    "contract": "Compile pinned daisyUI and Tailwind against reviewed target source; preserve modular source; embed approved local CSS, classic JavaScript, synthetic data and licensed media; fail closed on unsupported dependencies, package metadata and size report, verify approved interactions across modular HTTP and offline file, preserve reset rules, and prepare a Pages ZIP only with explicit public-synthetic approval. No automatic publication, unverified PASS, universal offline or security claim.",
+    "sources": [
+      {
+        "path": "references/standalone-delivery.md",
+        "anchors": [
+          "## Build and verify",
+          "## Supported scope and limits"
+        ]
+      },
+      {
+        "path": "scripts/standalone_delivery.py",
+        "anchors": [
+          "def compile_ui",
+          "class Bundler",
+          "def build"
+        ]
+      },
+      {
+        "path": "scripts/verify_standalone.py",
+        "anchors": [
+          "def verify",
+          "standalone-file-offline"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-131",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-132",
+    "name": "Canonical artifact management and actual-application handoff",
+    "module": "deliver",
+    "contract": "Generate versioned private product artifacts from reviewed canonical JSON with selectable delivery modes, stable typed requirement/workflow/screen/feature/test links, approval status and explicit gaps. Detect deterministic content drift, compare stable records and candidate impact, retain retirement approvals, generate release notes and a searchable portal, optional native Office/PDF exports with actual readback, reviewed hash-bound private delivery ZIP and actual-application engineering prompt. Preserve legacy generator and static default; no fabricated approval, executed tests, production readiness or automatic publication.",
+    "sources": [
+      {
+        "path": "references/artifact-management.md",
+        "anchors": [
+          "## Generate and verify",
+          "## Actual application implementation prompt",
+          "## Private delivery package"
+        ]
+      },
+      {
+        "path": "scripts/artifact_engine.py",
+        "anchors": [
+          "def compare",
+          "def trace",
+          "def generate",
+          "def verify",
+          "def implementation_prompt",
+          "def package"
+        ]
+      },
+      {
+        "path": "scripts/export_artifacts.py",
+        "anchors": [
+          "def export",
+          "CREATED_READBACK_PASSED"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-132",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-133",
+    "name": "Project management and resource-constrained planning",
+    "module": "deliver",
+    "contract": "Provide dedicated project-management and complete delivery planning from reviewed canonical task, effort, role-pool capacity, cost, calendar and dependency inputs; validate stable IDs, detect cycles, calculate dependency-only CPM and deterministic capacity-based working-day forecast separately, map requirements/tasks/tests and expose gaps, generate WBS, Gantt, milestone, sprint, budget, RAID/RACI, communications, actuals evidence fields, baseline change impact, spreadsheet exports and execution prompt. No invented estimates, optimality claim, approval, test result or deployment.",
+    "sources": [
+      {
+        "path": "scripts/project_planning.py",
+        "anchors": [
+          "def plan",
+          "def compare_plans",
+          "def gantt",
+          "def artifacts",
+          "Circular task dependency"
+        ]
+      },
+      {
+        "path": "references/project-planning.md",
+        "anchors": [
+          "## Planning inputs",
+          "## Forecast semantics",
+          "## Outputs and limitations"
+        ]
+      },
+      {
+        "path": "scripts/artifact_engine.py",
+        "anchors": [
+          "project-management",
+          "from project_planning import artifacts"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-133",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-134",
+    "name": "Canonical design artifact delivery and typography profiles",
+    "module": "design",
+    "contract": "Generate private versioned design master, semantic theme tokens, CSS, screen and component contracts, theme preview, traceability and static contrast/state coverage from explicit canonical design input; surface missing design input and gaps, preserve approved namespaces, support system font defaults and optional local font profiles subject to asset-license approval and rendered verification. No invented approvals, embedded-font claim or WCAG certification.",
+    "sources": [
+      {
+        "path": "scripts/design_artifacts.py",
+        "anchors": [
+          "def validate",
+          "def generate",
+          "rendered_review"
+        ]
+      },
+      {
+        "path": "references/design-artifacts.md",
+        "anchors": [
+          "Design artifact delivery",
+          "Typography"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-134",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-135",
+    "name": "Opt-in actual application engineering lifecycle",
+    "module": "deliver",
+    "contract": "Provide staged actual-application engineering workflow and runnable limited synthetic reference from prototype to real HTTP/API/SQLite persistence, independent server role enforcement and transactional history with real integration and browser checks. Keep default prototype static, separate production security, operational acceptance and scope gaps; do not deploy or infer approval.",
+    "sources": [
+      {
+        "path": "references/actual-application-engineering.md",
+        "anchors": [
+          "Actual application engineering workflow",
+          "E0",
+          "E5"
+        ]
+      },
+      {
+        "path": "examples/review-journey/app.py",
+        "anchors": [
+          "def server",
+          "BEGIN IMMEDIATE",
+          "Self review denied"
+        ]
+      },
+      {
+        "path": "examples/review-journey/README.md",
+        "anchors": [
+          "Reference journey",
+          "Actual application"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-135",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
+  }
+]

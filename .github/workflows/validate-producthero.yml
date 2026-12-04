@@ -90,6 +90,7 @@ jobs:
         run: |
           python -m unittest discover -s tests -p test_artifact_engine.py -v
           python -m unittest discover -s tests -p test_project_planning.py -v
+          python -m unittest discover -s tests -p test_design_artifacts.py -v
           mkdir artifact-results
           python scripts/artifact_engine.py generate templates/artifacts/product.example.json artifact-results/docs --mode complete
           python scripts/artifact_engine.py verify templates/artifacts/product.example.json artifact-results/docs
@@ -127,6 +128,19 @@ jobs:
           npm run build
       - name: Build actual standalone artifact and test offline parity
         run: python ui-kit/tests/test_standalone_delivery.py standalone-results
+      - name: Execute synthetic reference journey
+        run: |
+          python scripts/standalone_delivery.py examples/review-journey/mock reference-mock --version synthetic-1
+          python scripts/verify_standalone.py reference-mock examples/review-journey/mock-parity.json reference-mock/verification-report.json
+          cd examples/review-journey
+          python -m unittest -v test_app.py
+          python browser_test.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: reference-mock
+          path: reference-mock/
+          if-no-files-found: warn
       - uses: actions/upload-artifact@v4
         if: always()
         with:
