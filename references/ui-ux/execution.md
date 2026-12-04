@@ -29,3 +29,5 @@ node scripts/ui-audit.test.cjs
 python3 scripts/verify_package.py --mode all --build-ui
 ```
 The seeded Chromium fixture tests simple contrast, missing name, missing anchor and horizontal overflow versus a clean fixture. Existing package regression remains mandatory. Full 40-criterion acceptance is tracked separately; manual visual consistency, complete accessibility, critical business workflow, role and mock reconciliation, performance and visual pixel localization are not automatically solved by this first version.
+
+For advanced local assertions, AX-tree observations, cross-screen styles, exact pixel comparison, repeated interactions and comparable historical reports see [advanced verification](advanced-verification.md). The original interfaces remain supported.

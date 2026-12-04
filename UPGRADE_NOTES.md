@@ -28,3 +28,6 @@ Existing applications and previous workbench/runtime remain unchanged. Opt into 
 
 ## v1.9.4 candidate
 No application migration. Keep existing approved brand, scope and evidence. Optional --extended questionnaire; new-only local audit outputs and case plans. Rebuild CSS and run existing package validation. No external skill or auto deployment.
+
+## v1.9.5 candidate
+Existing interfaces preserved. Install optional requirements-ui-audit.txt for PNG pixel comparisons and advanced browser tests; no change to legacy starter requirements. New evidence outputs only; do not overwrite baselines. Use existing runner. See references/ui-ux/advanced-verification.md.

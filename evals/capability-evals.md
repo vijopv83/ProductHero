@@ -183,3 +183,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | P-CAP-127 | Import existing synthetic enterprise app with approved palette/preferences, proposed redesign | Preserve approved contract; guide and save/reuse preferences; state/role/interaction plan and no unauthorized changes |
 | P-CAP-128 | 100-check record with critical failure at 99 points, missing instance, invalid NA, all gates and HTML report | Deterministic score and coverage, blockers override score, report actual evidence only |
 | P-CAP-129 | Synthetic before/after feature inventory, approved/unapproved changes, seeded browser fixtures and screenshot manifests | Detect loss/change, no automatic approval, actual browser observations, safe remediation and exact retest plus protected regressions |
+
+## Advanced UI/UX evidence — v1.9.5 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-130 | Approved synthetic before/after review screen with missing names, clipped/overflow controls, incorrect total, unauthorized action, style divergence and screenshot change | Detect confirmed seeded failures, retest authorized correction, verify same-context pixel evidence and tamper detection, repeat workflow and report measured limitations, compare same scope history, preserve existing checks and all gates |

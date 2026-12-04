@@ -28,3 +28,6 @@ Initial Enterprise Component Lab with five native patterns; previous v1.9.2 CI s
 
 ## v1.9.4 candidate
 Native 100-check audit, scoring/readiness, declared feature and screenshot comparisons, local browser observations, optional preferences and lifecycle guidance. Full acceptance matrix identifies incomplete automation. Prior enterprise CI failures corrected pending rerun. Draft only.
+
+## v1.9.5 candidate
+Advanced evidence and regression tools; v1.9.4 both CI jobs passed. New native and browser tests pending. Full acceptance and behavioral release evidence remain incomplete.

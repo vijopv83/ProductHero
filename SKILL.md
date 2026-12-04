@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports 28 primary domains, specialist BFSI and fund administration overlays and cross-domain modules; optional research and commercial analysis.
 ---
-# ProductHero — v1.9.4
+# ProductHero — v1.9.5
 
 ## Mission
 
@@ -29,7 +29,7 @@ Turn approved requirements into a usable static HTML prototype. The default buil
 
 For substantial existing-project imports or dependency-sensitive changes, use `references/project-intelligence.md` and the native bounded local index when useful. Never trust inferred edges or a stale graph over actual source; skip for trivial changes. For a clear approved build proceed through relevant stages without repeated confirmation. For an existing app start with scope/impact and preservation. Small non-behavioral edits need proportionate checks. Research, commercial analysis and coaching are optional. Read only what the current task requires. If a reference/tool is unavailable, disclose the gap; do not invent it.
 
-Every created/imported/modified prototype requires proportionate native UI/UX audit, protected regression and readiness review before delivery. Load `references/ui-ux/lifecycle.md` and `references/ui-ux/execution.md` on demand. Comprehensive scope uses the 100-check catalogue, atomic evidence and 13 mandatory gates; targeted edits verify affected and protected scope. Audit-only is read-only; authorized low-risk remediation only, material changes require approval. Score never overrides blockers. Keep prototype preservation distinct from skill preservation. No external skill calls.
+Every created/imported/modified prototype requires proportionate native UI/UX audit, protected regression and readiness review before delivery. Load `references/ui-ux/lifecycle.md` and `references/ui-ux/execution.md` on demand. Comprehensive scope uses the 100-check catalogue, atomic evidence and 13 mandatory gates; targeted edits verify affected and protected scope. Audit-only is read-only; authorized low-risk remediation only, material changes require approval. Score never overrides blockers. For applicable advanced browser assertions, style/AX-tree, pixel comparison and lab performance load `references/ui-ux/advanced-verification.md`. Keep prototype preservation distinct from skill preservation. No external skill calls.
 
 ## Commands (conversational aliases)
 

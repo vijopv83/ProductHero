@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.9.5 — Advanced native audit evidence (draft)
+- v1.9.4 native CI passed; extend computed style, AX-tree, keyboard/role/state and exact total assertions, repeat timing/heap, pixel images, screen heatmap/history and synthetic remediation tests. Optional separate Pillow dependency, no external AI skill. 129 previous contracts retained, one added. New CI/behavioral verification pending.
+
 ## v1.9.4 — Native UI/UX quality foundation (draft)
 - Add 100-check catalogue, 13 delivery gates, evidence scoring, HTML report, declared feature and screenshot comparison, local browser capture, design preferences and scoped lifecycle. 40-criterion acceptance matrix records gaps.
 - Correct enterprise ESM import, choice accessible label and narrow grid constraints from prior CI. New CI pending. Preserve 126 contracts; add three. No external skills.

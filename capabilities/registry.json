@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.4",
+  "version": "1.9.5",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2733,6 +2733,48 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-129"
+      }
+    },
+    {
+      "id": "CAP-130",
+      "module": "verify",
+      "name": "Advanced UI/UX evidence and regression",
+      "contract": "Execute scoped cross-screen computed style and AX-tree observations, keyboard/role/state and exact integer reconciliation assertions, hash-verified pixel difference reports, repeated lab measurements, synthetic remediation retest and comparable audit heatmap/history; preserve prior check IDs and gates, distinguish candidates and lab evidence from product/WCAG/production acceptance, no external AI skills.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/ui-ux/advanced-verification.md",
+          "anchors": [
+            "## Explicit browser cases",
+            "## Evidence and historical report"
+          ]
+        },
+        {
+          "path": "scripts/ui_audit_advanced.py",
+          "anchors": [
+            "def compare_styles",
+            "def run_steps",
+            "Runtime.getHeapUsage"
+          ]
+        },
+        {
+          "path": "scripts/ui_visual_diff.py",
+          "anchors": [
+            "ImageChops.difference",
+            "requires_review"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function screenMatrix",
+            "function compareHistory"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-130"
       }
     }
   ]
