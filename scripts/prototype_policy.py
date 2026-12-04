@@ -16,6 +16,7 @@ def validate(plan):
     require(all(isinstance(identity.get(k),str) and identity[k].strip() for k in ("product","audience","direction","rationale","design_reference","approval_status")),"Explicit product-specific design identity required")
     require(identity["approval_status"] in ("proposed","approved"),"Design status must be explicit")
     if identity["approval_status"]=="approved":require(bool(identity.get("approval_ref")),"Approval reference required")
+    require(set(identity.get("computed",{}))==set(THEMES) and all(isinstance(row,dict) and all(isinstance(row.get(k),str) and row[k] for k in ("canvas","ink","font")) for row in identity["computed"].values()),"Expected rendered identity for all three themes required")
     require(isinstance(identity.get("tokens"),dict) and all(isinstance(identity["tokens"].get(k),str) and identity["tokens"][k].strip() for k in ("canvas","ink","accent","font")),"Declare identity token values")
     require(isinstance(policy.get("theme_control"),str) and policy["theme_control"],"Real theme control required")
     hooks=policy.get("nonstyling_hooks",{})
@@ -98,7 +99,7 @@ def finish(page,policy,case):
     return {"identity":actual,"components":samples}
 
 def aggregate(result,policy):
-    groups={};semantics={};problems=[]
+    groups={};semantics={};downloads={};problems=[]
     for row in result["cases"]:
         base,theme=row["id"].rsplit("--",1)
         for lane in row["lanes"]:
@@ -106,10 +107,16 @@ def aggregate(result,policy):
             key=(base,lane["lane"]);sem=semantic(lane["observations"])
             if key in semantics and semantics[key]!=sem:problems.append("Theme functional state differs: "+str(key))
             semantics[key]=sem
+            if key in downloads and downloads[key]!=lane.get("downloads",[]):problems.append("Theme download differs: "+str(key))
+            downloads[key]=lane.get("downloads",[])
             for sample in lane.get("policy_observation",{}).get("components",[]):
                 k=(sample["id"],theme,lane["lane"])
                 if k in groups and groups[k]!=sample["values"]:problems.append("Cross-case component mismatch: "+str(k))
                 groups[k]=sample["values"]
+    for group in policy["consistency_groups"]:
+        for theme in THEMES:
+            for lane in ("modular-http","standalone-file-offline"):
+                if (group["id"],theme,lane) not in groups:problems.append("Missing component comparison evidence: "+group["id"]+"/"+theme+"/"+lane)
     return {"status":"FAILED" if problems else "PASSED","problems":problems,"component_group_observations":len(groups),"limitations":"Declared variants and tested states only; human design identity and rendered accessibility review separate."}
 
 def main():

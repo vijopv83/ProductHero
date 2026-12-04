@@ -8,6 +8,7 @@ from artifact_engine import generate,verify,load,encoded,package
 from export_artifacts import export
 from standalone_delivery import build
 from verify_standalone import verify as parity_verify
+from prototype_policy import expand
 def commercial():
     a=load(HERE/"commercial-input.json");net=a["order_revenue_minor"];variable=sum(a["variable_costs_minor"].values());contribution=net-variable;after=contribution-a["acquisition_cost_minor"];fixed=a["monthly_fixed_cost_minor"]
     return {"inputs":a,"contribution_minor":contribution,"contribution_percent":round(100*contribution/net,2),"after_acquisition_minor":after,"break_even_orders":math.ceil(fixed/after) if after>0 else None,"scenarios":[{"orders":n,"revenue_minor":n*net,"contribution_after_acquisition_minus_fixed_minor":n*after-fixed} for n in a["order_volume_scenarios"]],"status":"ILLUSTRATIVE_NOT_APPROVED"}
@@ -51,7 +52,7 @@ def main(out,skip_browser=False,skip_office=False):
         built=check("BUILD","Standalone compilation","Actual pinned daisyUI, local source, single file",lambda:build(HERE/"mock",out/"mock","aurelia-synthetic-1",{}))
         if built:
             try:
-                result=parity_verify(out/"mock",load(HERE/"mock-parity.json"),out/"mock/verification-report.json")
+                result=parity_verify(out/"mock",expand(load(HERE/"prototype-policy.json")),out/"mock/verification-report.json")
                 for case in result["cases"]:record(case["id"],"Prototype parity","HTTP versus offline file",case["status"],case)
                 if result["status"]!="PASSED" and all(x["status"]=="PASSED" for x in result["cases"]):record("PARITY","Prototype parity runner","Browser execution",result["status"],result)
             except Exception as e:record("PARITY","Prototype parity runner","Browser execution","FAILED",repr(e))
@@ -88,7 +89,7 @@ def main(out,skip_browser=False,skip_office=False):
                 build_meta=load(out/"mock/build-report.json")
                 for name in ["index.html",*[a["path"] for a in build_meta["assets"]]]:
                     approved["mock/modular/"+name]=out/"mock/modular"/name
-            for name in ["README.md","discovery.md","product.json","commercial-input.json","backend.py","backend-adapter.js","test_backend.py","browser_test.py","build_showcase.py","mock-parity.json","implementation-prompt.md","mock/index.html","mock/assets/catalogue.js","mock/assets/adapter.js","mock/assets/app.js","mock/assets/store.css"]:
+            for name in ["README.md","discovery.md","product.json","commercial-input.json","backend.py","backend-adapter.js","test_backend.py","browser_test.py","build_showcase.py","mock-parity.json","prototype-policy.json","implementation-prompt.md","mock/index.html","mock/assets/catalogue.js","mock/assets/adapter.js","mock/assets/app.js","mock/assets/store.css"]:
                 approved["source/"+name]=HERE/name
             with zipfile.ZipFile(out/"delivery.zip","x",compression=zipfile.ZIP_DEFLATED) as z:
                 inventory={}

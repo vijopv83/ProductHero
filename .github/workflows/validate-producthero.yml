@@ -172,6 +172,7 @@ jobs:
           if [ -f package-lock.json ]; then npm ci; else npm install; fi
       - name: Verify strict policy on Aurelia
         run: |
+          PH_POLICY_BROWSER=1 python -m unittest discover -s tests -p test_prototype_policy.py -v
           python scripts/prototype_policy.py examples/aurelia-studio/mock policy-results examples/aurelia-studio/prototype-policy.json --version aurelia-policy-1
       - uses: actions/upload-artifact@v4
         if: always()

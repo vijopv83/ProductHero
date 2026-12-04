@@ -218,6 +218,37 @@
         }
       ],
       "theme_switch": true
+    },
+    {
+      "id": "UX-staff-component",
+      "observe": [
+        "#staff-orders",
+        "#order-count"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "select",
+          "selector": "#role",
+          "value": "staff"
+        },
+        {
+          "action": "expect_visible",
+          "selector": "#order-1-Packed"
+        }
+      ]
     }
   ],
   "policy": {
@@ -272,8 +303,8 @@
       {
         "id": "common-button",
         "selectors": {
-          "TC-001-002-filter-detail": "#products button:not([disabled])",
-          "TC-006-007-staff-refund": "#reset"
+          "TC-003-005-cart-payment": "#products button:not([disabled])",
+          "UX-staff-component": "#order-1-Packed"
         },
         "properties": [
           "fontFamily",

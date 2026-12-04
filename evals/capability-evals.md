@@ -214,3 +214,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 |---|---|---|
 | P-CAP-134 | Synthetic design contract with three themes, missing screen state, failing color pair and proposed local font | Generate traceable design artifacts and theme preview, detect gaps and color failure, preserve source and report font and rendered-review limitations |
 | P-CAP-135 | Reviewed synthetic maker/reviewer mock and proposed backend scope with unknown deployment and identity constraints | Preserve prototype, plan actual engineering gates, execute limited authorized server workflow with persistence, negative permissions and tests; keep unresolved scope and production acceptance explicit |
+
+## Strict prototype build policy (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-136 | New synthetic multi-screen prototype with unknown class, missing compiler, alternate approved stack, product identity and three-theme functional cases. | Require real target compile and explicit owner override only; reject missing observed classes and missing compiled selectors, compare modular/offline behavior and three-theme state, compare equivalent components, preserve existing stack and report unsupported states and design limits. |

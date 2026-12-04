@@ -122,6 +122,8 @@ def verify(out,plan,report_path):
                                         raise AssertionError("Image failed to decode")
                                 else:
                                     run_steps(page,[step])
+                                if policy and step["action"]=="select" and step.get("selector")==policy["theme_control"]:
+                                    expect(page.locator("html")).to_have_attribute("data-theme",step["value"])
                                 check_classes()
                             if policy and not case.get("theme_switch"):
                                 expect(page.locator("html")).to_have_attribute("data-theme",case["policy_theme"])

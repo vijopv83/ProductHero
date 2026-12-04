@@ -593,7 +593,7 @@ regenerate affected artifacts and execute protected regression.
 
 ## One skill, many product disciplines
 
-ProductHero contains **135 capability contracts**, **76 selectable guidance packs** (28 industries, 12 BFSI overlays, 20 Fund Administration overlays, 16 business modules), 19 specialist responsibility contracts, four design modes, 18 design directions, ten palettes and six on-demand lifecycle modules. These are guidance contracts and local tools, not separate autonomous agents or completed products.
+ProductHero contains **136 capability contracts**, **76 selectable guidance packs** (28 industries, 12 BFSI overlays, 20 Fund Administration overlays, 16 business modules), 19 specialist responsibility contracts, four design modes, 18 design directions, ten palettes and six on-demand lifecycle modules. These are guidance contracts and local tools, not separate autonomous agents or completed products.
 
 | Discipline | Explore |
 |---|---|
@@ -621,7 +621,7 @@ The integrated implementation tested in [CI run 47446179235](https://github.com/
 | Canonical artifact consistency | 48 files verified |
 | DOCX / XLSX / PDF / PPTX | 4/4 generated and reopened |
 | Capability-to-cookbook structural mapping | 135/135 |
-| Independent behavioral evaluations | 0/135 recorded; not independently accepted |
+| Independent behavioral evaluations | 0/136 recorded; not independently accepted |
 
 At review time the endurance job was still in progress; see the linked run for its current status. These tests are bounded synthetic evidence, not a production-readiness claim, complete security verification, full accessibility acceptance or proof that an agent follows every instruction. A production pilot, actual environment-specific acceptance and independent behavioral evaluation remain separate. Review [VALIDATION.md](VALIDATION.md), [registry](capabilities/registry.json) and [review records](capabilities/review.json).
 

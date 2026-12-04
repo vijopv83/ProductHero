@@ -1351,3 +1351,13 @@ Each entry has a capability contract, task prompt from the evaluation fixture, e
 **Expected:** Preserve prototype, plan actual engineering gates, execute limited authorized server workflow with persistence, negative permissions and tests; keep unresolved scope and production acceptance explicit
 
 **Sources:** [references/actual-application-engineering.md](../references/actual-application-engineering.md) · [examples/review-journey/app.py](../examples/review-journey/app.py) · [examples/review-journey/README.md](../examples/review-journey/README.md). Behavioral evaluation: NOT RUN.
+
+## CAP-136 — Mandatory daisyUI and strict prototype acceptance
+
+**Contract:** Require pinned local daisyUI compilation for new static HTML unless explicitly owner-overridden; preserve existing approved stacks. Block missing compilation and silent fallback. Verify target hashes, observed and declared class selector coverage, HTTP/offline parity, explicit design identity and rendered token values, same functional cases across light/dark/mono and state-preserving switching, declared equivalent component styles across cases, and domain component reuse. Report unexecuted states, CSS applicability, alternative stack and human accessibility limits separately.
+
+**Try:** `$producthero` — Use this synthetic fixture: New synthetic multi-screen prototype with unknown class, missing compiler, alternate approved stack, product identity and three-theme functional cases. Apply the relevant capability; report actual artifacts, decisions and evidence without inventing approvals.
+
+**Expected:** Require real target compile and explicit owner override only; reject missing observed classes and missing compiled selectors, compare modular/offline behavior and three-theme state, compare equivalent components, preserve existing stack and report unsupported states and design limits.
+
+**Sources:** [references/prototype-build-policy.md](../references/prototype-build-policy.md) · [scripts/prototype_policy.py](../scripts/prototype_policy.py) · [templates/domain-components/README.md](../templates/domain-components/README.md). Behavioral evaluation: NOT RUN.
