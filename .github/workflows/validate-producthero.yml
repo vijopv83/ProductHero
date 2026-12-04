@@ -1,0 +1,66 @@
+name: ProductHero package validation
+on:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Native package checks
+        run: |
+          BASE=$(python -c 'import json; print(json.load(open("capabilities/review.json"))["baseline_ref"])')
+          python scripts/verify_package.py --mode core --base-ref "$BASE" --report core-results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: core-results
+          path: core-results.json
+          if-no-files-found: warn
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install browser test prerequisites
+        run: |
+          python -m pip install -r starter/requirements-dev.txt
+          python -m playwright install --with-deps chromium
+      - name: Install local build dependencies
+        working-directory: ui-kit
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+      - name: Compile and test actual local CSS and browser behavior
+        run: python scripts/verify_package.py --mode browser --build-ui --report browser-results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-results-and-build
+          path: |
+            browser-results.json
+            ui-kit/package-lock.json
+            ui-kit/site/assets/daisyui.css
+            ui-kit/site/assets/build-info.js
+          if-no-files-found: warn
