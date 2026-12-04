@@ -308,6 +308,25 @@ if I authorize public synthetic content.
 
 [Standalone delivery guide](references/standalone-delivery.md) explains the supported subset, licensing, commands and verification limits.
 
+## From prototype to the actual application
+
+A demo is only the beginning. Ask ProductHero for an artifact delivery mode: experiment, client-demo, MVP, developer, QA or complete. The native artifact engine generates a canonical product snapshot, selected requirements and workflow documents, requirement–screen–feature–test mapping, private searchable documentation portal, version changes and release notes. It detects missing references and drift; it does not claim executed coverage or semantic approval from a mapping.
+
+Developer, QA and complete modes include a **build-the-actual-application prompt** for your coding agent. It guides real frontend/backend work, persistence, server-side authorization, API contracts, migrations, integrations and tests against approved requirements. ProductHero's default build remains static HTML; a mock is not production security.
+
+```text
+$producthero
+
+Use complete product package delivery mode.
+Create and validate the canonical product definition, generate the
+applicable specifications, workflow and test artifacts, and a private
+delivery package. Include the actual application implementation prompt
+for Codex, with open decisions and the approved prototype as references.
+Keep all evidence truthful. Do not deploy or publish.
+```
+
+[Artifact management guide](references/artifact-management.md) · [Actual application prompt](templates/artifacts/build-actual-application.md). Optional native DOCX, XLSX, PDF and PPTX exports require approved local libraries and visual review.
+
 ## Quick commands
 
 Use any of these conversational aliases after invoking ProductHero, or describe the task in plain English.
@@ -332,9 +351,9 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ## What is verified?
 
-ProductHero has 131 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
+ProductHero has 132 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
 
-The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 131 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
+The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 132 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
 Use ProductHero for supervised prototyping and improvement. Mock permissions are not production security, simulated calculations are not validated accounting, and static HTML is not a production backend. No real customer data, credentials or confidential assets should be published. [Validation records](VALIDATION.md) · [Capability registry](capabilities/registry.json) · [Evidence register](capabilities/review.json)
 

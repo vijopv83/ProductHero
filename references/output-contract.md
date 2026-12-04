@@ -34,3 +34,5 @@ Commercial deliverables for new products or major investment decisions:
 - `commercial/business-case.md`, unit-economics and ROI calculation outputs.
 - Viability scorecard, MVP prioritization and a decision/experiment log.
 - Include formulas, source dates, geography, unit definitions, evidence confidence, exclusions and sensitivity ranges. Mark example values as illustrative.
+
+For the optional versioned artifact engine and native exports, see [artifact management](artifact-management.md). Include the [actual-application implementation prompt](../templates/artifacts/build-actual-application.md) for developer/QA/complete handoff when selected. ProductHero remains a prototype skill by default; the actual engineering implementation occurs in an authorized repository and stack with appropriate approvals.

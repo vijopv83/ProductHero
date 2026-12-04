@@ -1051,6 +1051,14 @@
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
+    },
+    {
+      "id": "CAP-132",
+      "disposition": "added",
+      "rationale": "New canonical artifact generation and implementation handoff; behavioral verification remains pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
     }
   ]
 }

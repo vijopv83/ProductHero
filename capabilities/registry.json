@@ -2811,6 +2811,45 @@
         "path": "evals/capability-evals.md",
         "id": "P-CAP-131"
       }
+    },
+    {
+      "id": "CAP-132",
+      "module": "deliver",
+      "name": "Canonical artifact management and actual-application handoff",
+      "contract": "Generate versioned private product artifacts from reviewed canonical JSON with selectable delivery modes, stable typed requirement/workflow/screen/feature/test links, approval status and explicit gaps. Detect deterministic content drift, compare stable records and candidate impact, retain retirement approvals, generate release notes and a searchable portal, optional native Office/PDF exports with actual readback, reviewed hash-bound private delivery ZIP and actual-application engineering prompt. Preserve legacy generator and static default; no fabricated approval, executed tests, production readiness or automatic publication.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/artifact-management.md",
+          "anchors": [
+            "## Generate and verify",
+            "## Actual application implementation prompt",
+            "## Private delivery package"
+          ]
+        },
+        {
+          "path": "scripts/artifact_engine.py",
+          "anchors": [
+            "def compare",
+            "def trace",
+            "def generate",
+            "def verify",
+            "def implementation_prompt",
+            "def package"
+          ]
+        },
+        {
+          "path": "scripts/export_artifacts.py",
+          "anchors": [
+            "def export",
+            "CREATED_READBACK_PASSED"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-132"
+      }
     }
   ]
 }

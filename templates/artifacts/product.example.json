@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "name": "Synthetic review workflow",
+  "version": "1.0.0",
+  "objective": "Demonstrate a proposed request review process.",
+  "scope": "Synthetic prototype only; actual implementation requires owner approval.",
+  "classification": "synthetic",
+  "status": "proposed",
+  "open_questions": [
+    "Confirm real identity provider, retention policy and deployment environment."
+  ],
+  "requirements": [
+    {
+      "id": "REQ-001",
+      "text": "A maker can submit a valid request for independent review.",
+      "status": "proposed",
+      "priority": "Must"
+    },
+    {
+      "id": "REQ-002",
+      "text": "A reviewer can approve or reject a submitted request.",
+      "status": "proposed",
+      "priority": "Must"
+    }
+  ],
+  "rules": [
+    {
+      "id": "BR-001",
+      "text": "A maker cannot approve their own request; a rejection needs a reason.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-001",
+        "REQ-002"
+      ]
+    }
+  ],
+  "roles": [
+    {
+      "id": "ROLE-001",
+      "text": "Maker creates and submits a request.",
+      "status": "proposed"
+    },
+    {
+      "id": "ROLE-002",
+      "text": "Reviewer approves or rejects a submitted request.",
+      "status": "proposed"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "WF-001",
+      "text": "Draft -> Submitted -> Approved or Rejected; rejected requests can be corrected.",
+      "status": "proposed",
+      "requirements": [
+        "REQ-001",
+        "REQ-002"
+      ],
+      "rules": [
+        "BR-001"
+      ],
+      "roles": [
+        "ROLE-001",
+        "ROLE-002"
+      ]
+    }
+  ],
+  "screens": [
+    {
+      "id": "UI-001",
+      "text": "Request review workspace",
+      "status": "proposed",
+      "route": "/requests",
+      "workflows": [
+        "WF-001"
+      ]
+    }
+  ],
+  "fields": [
+    {
+      "id": "FLD-001",
+      "text": "Rejection reason: required on rejection",
+      "status": "proposed",
+      "screens": [
+        "UI-001"
+      ]
+    }
+  ],
+  "integrations": [],
+  "features": [
+    {
+      "id": "F-001",
+      "text": "Submit request",
+      "status": "proposed",
+      "acceptance": "Valid draft becomes Submitted; invalid input remains Draft.",
+      "requirements": [
+        "REQ-001"
+      ],
+      "screens": [
+        "UI-001"
+      ],
+      "rules": [
+        "BR-001"
+      ]
+    },
+    {
+      "id": "F-002",
+      "text": "Independent approval",
+      "status": "proposed",
+      "acceptance": "Reviewer can approve; maker cannot; rejected request records reason.",
+      "requirements": [
+        "REQ-002"
+      ],
+      "screens": [
+        "UI-001"
+      ],
+      "rules": [
+        "BR-001"
+      ],
+      "fields": [
+        "FLD-001"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "TC-001",
+      "text": "Submit valid request",
+      "status": "proposed",
+      "features": [
+        "F-001"
+      ],
+      "precondition": "Maker; Draft",
+      "steps": "Enter valid input; Submit",
+      "expected": "Submitted",
+      "test_type": "positive"
+    },
+    {
+      "id": "TC-002",
+      "text": "Deny self-approval",
+      "status": "proposed",
+      "features": [
+        "F-002"
+      ],
+      "precondition": "Maker; Submitted",
+      "steps": "Attempt to approve own request",
+      "expected": "Denied; Submitted unchanged",
+      "test_type": "negative"
+    }
+  ],
+  "decisions": [
+    {
+      "id": "DEC-001",
+      "text": "Real authorization design unresolved.",
+      "status": "proposed",
+      "affects": [
+        "F-002"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "id": "RISK-001",
+      "text": "Mock authorization may be mistaken for real authorization.",
+      "status": "proposed",
+      "affects": [
+        "BR-001",
+        "F-002"
+      ]
+    }
+  ]
+}

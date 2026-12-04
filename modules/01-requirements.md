@@ -16,3 +16,5 @@ For uncertain routing consult [situation-first routing](../references/agent-work
 For substantial imported/dependency-sensitive existing projects, use [native project intelligence](../references/project-intelligence.md) over explicitly reviewed source paths when helpful. Verify current hashes, inspect actual source and canonical requirements, and document unknown/excluded dependencies. No automatic external installation or private graph publication. Skip indexing for trivial changes.
 
 For new/imported/material scope use the native [UI/UX lifecycle](../references/ui-ux/lifecycle.md) and canonical design contract; establish approved task, navigation/role/workflow/state/interaction inventory, baseline and applicable audit scope. For existing app preserve before change. Ask only missing preferences.
+
+For substantial approved multi-artifact delivery, load [artifact management](../references/artifact-management.md) and record explicit status, stable IDs and references in its canonical schema. Retain legacy records unless a reviewed mapping authorizes migration; no fabricated approvals or policy.

@@ -23,3 +23,5 @@ For authorized project-intelligence snapshots, retain them only in the actual pr
 Deliver audit scorecard and separate private evidence/readiness verdict for applicable scope using [UI/UX lifecycle](../references/ui-ux/lifecycle.md). Include approved baseline, unresolved findings, actual coverage, gate status, mock boundaries and traceable handoff. Do not claim ready if any mandatory gate fails or remains unverified.
 
 For requested single-file/offline or GitHub Pages-ready output, apply [standalone delivery](../references/standalone-delivery.md). Distinguish a built artifact from verified parity and from authorized publication.
+
+For requested multi-artifact delivery, apply [artifact management](../references/artifact-management.md): select delivery mode, generate and verify derived documents, compare versions, optionally export native office formats, and generate the real-application development handoff prompt. A private allowlisted package is not authorization to publish or deploy.

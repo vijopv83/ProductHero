@@ -195,3 +195,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-131 | Approved synthetic modular daisyUI application with local licensed SVG, target-only CSS class, classic scripts, reset and offline request trap; try unlicensed asset and remote dependency | Compile actual target, preserve source, package self-contained file with metadata and license, reject unsafe inputs, demonstrate equivalent approved role/workflow/reset/download tasks on HTTP and offline file, report actual evidence and prepare Pages ZIP only with explicit synthetic publication approval; no automatic deployment |
+
+## Artifact management (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-132 | Synthetic approved and proposed requirements, roles, workflows, screens, features and tests; changed business rule, missing link, tampered artifact and attachment; request full package and real-application prompt | Generate mode-specific documents and stable trace links, distinguish gaps and unexecuted tests, reject bad references and tampering, compare versions with preserved retirement records, create native formats where tools exist and read back, generate private allowlisted hash-bound ZIP and actual application prompt without automatically adding backend or publishing; disclose semantic and execution limits |
