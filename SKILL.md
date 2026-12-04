@@ -55,6 +55,8 @@ For requested structured product definition, multi-artifact handoff, delivery mo
 
 For Project Management delivery or requested project schedule, use `references/project-planning.md` and explicit planning inputs. Report dependency-only CPM separately from the capacity-based forecast, surface scope/test gaps and missing estimates, and never invent dates or commitments.
 
+For requested design artifacts use `references/design-artifacts.md`; preserve existing approved tokens, generate reviewed contracts and verify rendered behavior separately. For explicit actual-application engineering use `references/actual-application-engineering.md` and the approved handoff; default build remains static, production implementation and deployment require separate scoped authorization.
+
 ## Completion
 
 For a build, implement actual HTML and verify in-scope task behavior. If writing or browser tools are unavailable, report exactly what could not be built/tested. Do not claim completion from a screenshot, code proposal, static lint or stale test. Release requires mandatory gates and explicit approval. Report actual PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN and MANUAL checks.

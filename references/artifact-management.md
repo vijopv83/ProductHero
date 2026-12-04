@@ -38,3 +38,5 @@ The optional attachment JSON is an array of records with relative path, sha256, 
 ## Acceptance boundaries
 
 Run native tests and CI synthetic fixture; report all actual execution separately. Canonical test definitions default to NOT RUN and cannot assert PASS. Product approval, actual application readiness, runtime behavior, semantic artifact accuracy and independent agent evaluations remain separate. Retain previous artifact versions in separate private directories; never overwrite.
+
+Client-demo, MVP, developer and complete modes include [design artifacts](design-artifacts.md) when explicit canonical design is supplied; otherwise a blocked design record. Existing legacy design system remains supported.

@@ -20,3 +20,5 @@ For new or materially redesigned expressive Persuade/Experience surfaces, load [
 For new/approved palette decisions load [native palette system](../references/palette-system.md). Use automatic/preserve by default; ask only material brand uncertainty. Keep mono grayscale and validate effective semantic pairs.
 
 Use [native UI/UX lifecycle](../references/ui-ux/lifecycle.md) for design prevention, archetypes, full component states, role and mock data coherence, accessibility and responsive acceptance. Preserve existing approved tokens and palette. Design review precedes implementation; proposed design choices need material approval.
+
+For requested canonical design deliverables load [design artifact delivery](../references/design-artifacts.md); use reviewed input, stable screen/component contracts and traceable tokens. Do not substitute a preview for rendered acceptance.

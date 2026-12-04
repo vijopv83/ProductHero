@@ -2888,6 +2888,70 @@
         "path": "evals/capability-evals.md",
         "id": "P-CAP-133"
       }
+    },
+    {
+      "id": "CAP-134",
+      "module": "design",
+      "name": "Canonical design artifact delivery and typography profiles",
+      "contract": "Generate private versioned design master, semantic theme tokens, CSS, screen and component contracts, theme preview, traceability and static contrast/state coverage from explicit canonical design input; surface missing design input and gaps, preserve approved namespaces, support system font defaults and optional local font profiles subject to asset-license approval and rendered verification. No invented approvals, embedded-font claim or WCAG certification.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/design_artifacts.py",
+          "anchors": [
+            "def validate",
+            "def generate",
+            "rendered_review"
+          ]
+        },
+        {
+          "path": "references/design-artifacts.md",
+          "anchors": [
+            "Design artifact delivery",
+            "Typography"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-134"
+      }
+    },
+    {
+      "id": "CAP-135",
+      "module": "deliver",
+      "name": "Opt-in actual application engineering lifecycle",
+      "contract": "Provide staged actual-application engineering workflow and runnable limited synthetic reference from prototype to real HTTP/API/SQLite persistence, independent server role enforcement and transactional history with real integration and browser checks. Keep default prototype static, separate production security, operational acceptance and scope gaps; do not deploy or infer approval.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/actual-application-engineering.md",
+          "anchors": [
+            "Actual application engineering workflow",
+            "E0",
+            "E5"
+          ]
+        },
+        {
+          "path": "examples/review-journey/app.py",
+          "anchors": [
+            "def server",
+            "BEGIN IMMEDIATE",
+            "Self review denied"
+          ]
+        },
+        {
+          "path": "examples/review-journey/README.md",
+          "anchors": [
+            "Reference journey",
+            "Actual application"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-135"
+      }
     }
   ]
 }

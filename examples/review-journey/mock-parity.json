@@ -1,0 +1,43 @@
+{
+  "cases": [
+    {
+      "id": "reference-submit-review",
+      "observe": [
+        "#identity",
+        "#rows",
+        "#message",
+        "#create"
+      ],
+      "steps": [
+        {
+          "action": "fill",
+          "selector": "#amount",
+          "value": "100"
+        },
+        {
+          "action": "click",
+          "selector": "#request button"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#rows",
+          "value": "#1 · 100 · Submitted"
+        },
+        {
+          "action": "select",
+          "selector": "#role",
+          "value": "reviewer"
+        },
+        {
+          "action": "click",
+          "selector": "button:text-is('Approve')"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#rows",
+          "value": "#1 · 100 · Approved"
+        }
+      ]
+    }
+  ]
+}

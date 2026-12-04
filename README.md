@@ -30,6 +30,10 @@ ProductHero meets you wherever you are.
 | A broken or inconsistent interface | Evidence-backed findings, approved fixes and retests |
 | A working prototype ready for handoff | Specifications, test cases, traceability and a walkthrough |
 
+## Follow one product from idea to real application
+
+[Reference journey](examples/review-journey/README.md) is a small synthetic independent-review example: discovery → explicit product JSON → daisyUI mock → design, requirements, QA and schedule → implementation prompt → local real HTTP/SQLite application. The actual application supports a limited scope; it is not production-ready. See the [example gallery](examples/README.md) and [capability cookbook](examples/capability-cookbook.md) for copyable prompts, outputs and limitations.
+
 ## Get started
 
 ### 1. Install in Codex
@@ -292,6 +296,21 @@ python3 -m http.server 8000 --directory site
 
 Open http://localhost:8000 in your browser. Exact paths and outputs depend on your project. Markdown, CSV, Mermaid and HTML are standard outputs; DOCX, PDF, XLSX and PPTX can be generated when requested and supported by the host's tools.
 
+## Design artifacts — hand over more than a screenshot
+
+Design delivery includes editable design tokens, generated CSS, screen and component contracts, state and requirement mappings, a theme preview and a static contrast/gap report. The existing design master, brand guidelines, native palette system, wireframes, responsive behavior and rendered acceptance remain relevant. The preview is not an application or accessibility certification. Font profiles use system defaults or licensed local assets after review.
+
+```text
+$producthero
+
+Generate design artifacts for the approved product scope.
+Include screen map, component contracts, all relevant interaction states,
+theme tokens and CSS, typography, responsive rules, keyboard behavior,
+traceability and design review. Preserve approved design and report gaps.
+```
+
+[Design artifact guide](references/design-artifacts.md) · [Font profiles](examples/font-profiles.md) · [Existing design starter](starter/design-system/)
+
 ## Deliver one HTML file — or keep modular source
 
 Ask ProductHero for a portable standalone demo. The native delivery engine compiles daisyUI for the actual product, embeds approved local CSS, classic JavaScript and licensed media, preserves the source, and produces a build report. A separate Chromium parity gate checks selected tasks on the modular HTTP version and the offline file version. A reviewed synthetic demo can also be packaged for GitHub Pages; no automatic deployment.
@@ -312,7 +331,7 @@ if I authorize public synthetic content.
 
 A demo is only the beginning. Ask ProductHero for an artifact delivery mode: experiment, client-demo, MVP, developer, QA, project management or complete. The native artifact engine generates a canonical product snapshot, selected requirements and workflow documents, requirement–screen–feature–test mapping, private searchable documentation portal, version changes and release notes. It detects missing references and drift; it does not claim executed coverage or semantic approval from a mapping.
 
-Developer, QA and complete modes include a **build-the-actual-application prompt** for your coding agent. It guides real frontend/backend work, persistence, server-side authorization, API contracts, migrations, integrations and tests against approved requirements. ProductHero's default build remains static HTML; a mock is not production security.
+Developer, QA, project-management and complete modes include a **build-the-actual-application prompt** for your coding agent. It guides real frontend/backend work, persistence, server-side authorization, API contracts, migrations, integrations and tests against approved requirements. ProductHero's default build remains static HTML; a mock is not production security.
 
 ```text
 $producthero
@@ -327,11 +346,65 @@ Keep all evidence truthful. Do not deploy or publish.
 
 [Artifact management guide](references/artifact-management.md) · [Actual application prompt](templates/artifacts/build-actual-application.md). Optional native DOCX, XLSX, PDF and PPTX exports require approved local libraries and visual review.
 
+### Choose your delivery mode
+
+| Mode | Purpose |
+|---|---|
+| experiment | Disposable exploration and basic evidence |
+| client-demo | Demonstration, workflow and design artifacts |
+| mvp | Prioritized requirements, scope and design |
+| developer | Specifications, design and actual-application handoff |
+| qa | Test cases, traceability and engineering handoff |
+| project-management | WBS, capacity, schedule, costs and execution plan |
+| complete | All applicable artifacts; missing inputs are blocked |
+
+Optional terminal setup: `python3 scripts/configure.py --extended`. Generate a searchable offline cookbook with `python scripts/capability_cookbook.py --out /tmp/producthero-cookbook.html`. Select the artifact mode in delivery preferences, or ask in conversation.
+
 ## Plan the actual delivery
 
 Choose **Project Management** mode to turn reviewed features into a task-linked delivery plan. Provide explicit task estimates, resource pools and working calendars. ProductHero calculates dependency-only critical path, a capacity-constrained forecast, sprint allocations, milestone dates and costs, and produces WBS, Gantt, RAID/RACI, traceability, change impact and an execution prompt. Complete mode includes the same plan when inputs are supplied. The plan remains a forecast until reviewed; missing inputs are blocked.
 
 [Project planning guide](references/project-planning.md).
+
+```text
+$producthero
+
+Use Project Management mode. Derive task candidates from approved features,
+collect reviewed estimates, dependencies, capacity, rates and working calendar.
+Calculate CPM separately from the resource-constrained forecast. Generate WBS,
+Gantt, budget, milestones, RAID/RACI and traceability. Do not invent dates.
+```
+
+### Build the actual application
+
+```text
+$producthero
+
+Use the approved product definition, design, prototype and implementation
+prompt to plan and build real vertical slices in the authorized product repo.
+Confirm material architecture and security decisions. Implement real data,
+APIs, server authorization, transactional rules and tests. Record evidence,
+open scope and rollback plan. Do not deploy without separate approval.
+```
+
+[Engineering workflow](references/actual-application-engineering.md) · [Local reference application](examples/review-journey/README.md)
+
+### Complete package layout
+
+```text
+product/
+  product.json
+  site/                 # maintainable prototype
+  design-system/        # approved design sources
+  dist/                 # standalone HTML and build evidence
+  artifacts/            # generated specs, design, RTM, plan, portal, prompts
+  office/               # optional native documents
+  tests/                # executable tests
+  evidence/             # actual results
+  delivery.zip          # verified, explicitly approved private attachments
+```
+
+Paths are illustrative. Native artifact output is a flat manifest-verified directory; do not move generated files before verification.
 
 ## Quick commands
 
@@ -357,9 +430,9 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ## What is verified?
 
-ProductHero has 133 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
+ProductHero has 135 registered capability contracts. The prior integrated planning candidate's [native core, browser, standalone and artifact CI](https://github.com/vijopv83/ProductHero/actions/runs/47444561915) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
 
-The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 133 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
+The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 135 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the contrast correction passed the [subsequent integration benchmark](https://github.com/vijopv83/ProductHero/actions/runs/47437996728). See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
 Use ProductHero for supervised prototyping and improvement. Mock permissions are not production security, simulated calculations are not validated accounting, and static HTML is not a production backend. No real customer data, credentials or confidential assets should be published. [Validation records](VALIDATION.md) · [Capability registry](capabilities/registry.json) · [Evidence register](capabilities/review.json)
 

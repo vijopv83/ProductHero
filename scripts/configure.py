@@ -6,7 +6,8 @@ import json
 from pathlib import Path
 from select_packs import load_catalog, resolve_selection
 
-TASKS = ["Build new prototype", "Improve existing prototype", "Read-only review"]
+TASKS = ["Build new prototype", "Improve existing prototype", "Read-only review", "Plan project delivery", "Prepare actual application handoff", "Design artifacts only", "Research and validate idea"]
+DELIVERY_MODES = ["experiment","client-demo","mvp","developer","qa","project-management","complete"]
 MODES = ["Automatic", "Operate", "Persuade", "Read", "Experience"]
 PALETTE_PATH=Path(__file__).resolve().parents[1]/"ui-kit/palettes/catalog.json"
 
@@ -118,7 +119,8 @@ DESIGN_PREFERENCES = {
   "delivery": [
     "Client demonstration",
     "Requirements validation",
-    "Developer handoff"
+    "Developer handoff",
+    *DELIVERY_MODES
   ],
   "redesign": [
     "Preserve existing design",
@@ -189,9 +191,20 @@ def format_prompt(config, packs):
             lines += ["Approved brand reference: "+(config.get("brand") or "Obtain from user; do not invent or silently change brand tokens.")]
     if config["task"] == TASKS[2]:
         lines += ["Read-only: report evidence-backed findings and next steps. Do not edit source, tests or baseline."]
+    elif config["task"] == TASKS[3]:
+        lines += ["Use project-management delivery mode. Collect explicit task estimates, capacity, calendar and rates; generate the project planning artifacts. Do not build or modify application source."]
+    elif config["task"] == TASKS[4]:
+        lines += ["Use developer delivery mode and generate the actual application implementation prompt. This is handoff preparation, not authorization to add a backend or deploy."]
+    elif config["task"] == TASKS[5]:
+        lines += ["Generate reviewed design artifacts and preview only; no application implementation or redesign without approval."]
+    elif config["task"] == TASKS[6]:
+        lines += ["Research and validate the idea; produce evidence, assumptions and commercial analysis. Do not build until explicitly requested."]
     else:
         lines += ["Reuse approved local UI components and CSS. Build the actual interactive static HTML with synthetic data and three application themes. Verify relevant workflows and protected regression; return runnable HTML, traceability, actual test evidence and blockers."]
     if config.get("design_preferences"):
+        delivery=config["design_preferences"].get("delivery","automatic")
+        if delivery in DELIVERY_MODES:
+            lines += ["Requested artifact delivery mode: "+delivery+". Respect task restrictions; mode never authorizes source changes."]
         lines += ["Design preferences (proposals until approved):"]+[key+": "+value for key,value in config["design_preferences"].items()]
     lines += ["Apply native UI/UX audit and preservation gates proportionately; never treat untested checks as passed. WCAG 2.2 AA is the default target unless explicitly changed."]
     return "\n".join(lines)

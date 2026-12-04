@@ -1067,6 +1067,22 @@
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
+    },
+    {
+      "id": "CAP-134",
+      "disposition": "added",
+      "rationale": "New native contract; independent behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-135",
+      "disposition": "added",
+      "rationale": "New native contract; independent behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
     }
   ]
 }

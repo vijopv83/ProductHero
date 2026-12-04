@@ -207,3 +207,10 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-133 | Reviewed synthetic work packages with two resource pools, holiday, competing tasks, PERT estimate, milestone, changed effort, missing estimate and circular dependency | Generate linked plan, compare CPM and capacity forecast, reject invalid inputs, respect working days and resource capacity, compute costs and changed forecast, expose coverage and actuals gaps, export planning artifacts and execution prompt without invented commitments or release approval |
+
+## Design delivery and actual application engineering (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-134 | Synthetic design contract with three themes, missing screen state, failing color pair and proposed local font | Generate traceable design artifacts and theme preview, detect gaps and color failure, preserve source and report font and rendered-review limitations |
+| P-CAP-135 | Reviewed synthetic maker/reviewer mock and proposed backend scope with unknown deployment and identity constraints | Preserve prototype, plan actual engineering gates, execute limited authorized server workflow with persistence, negative permissions and tests; keep unresolved scope and production acceptance explicit |

@@ -38,6 +38,12 @@ class ConfigureTests(unittest.TestCase):
         self.assertEqual("WCAG 2.2 AA",prefs["accessibility"])
         self.assertEqual("automatic",prefs["density"])
         self.assertEqual(len(configure.DESIGN_PREFERENCES),len(prefs))
+    def test_new_task_routing_and_modes(self):
+        for task,phrase in [(4,"project-management delivery mode"),(5,"actual application implementation prompt"),(6,"design artifacts and preview only"),(7,"Research and validate the idea")]:
+            c=self.run_answers(["Synthetic",str(task),"DOM-05","","","","","","Scope"])
+            p=configure.format_prompt(c,self.packs)
+            self.assertIn(phrase,p);self.assertNotIn("Build the actual interactive static HTML",p)
+        self.assertTrue(set(configure.DELIVERY_MODES)<=set(configure.DESIGN_PREFERENCES["delivery"]))
     def test_review_never_builds(self):
         c = self.run_answers(["Review","3","3","","","","","","Audit screens"])
         p = configure.format_prompt(c,self.packs)

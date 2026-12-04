@@ -191,6 +191,9 @@ def build_content(doc,mode,before=None):
         content["release-notes.md"]=("# Release notes — "+doc["version"]+"\n\nGenerated record changes, not a release approval.\n\n"+"\n".join("## "+k.replace("_"," ").title()+"\n"+"\n".join("- "+v for v in delta[k]) for k in ("added","changed","retired","impacted_candidates","metadata_changes"))+"\n").encode()
     else:
         content["release-notes.md"]=("# Initial artifact snapshot — "+doc["version"]+"\n\nNo prior snapshot provided. No release approval or test execution claimed.\n").encode()
+    if mode in ("client-demo","mvp","developer","complete"):
+        from design_artifacts import generate as design_generate
+        content.update(design_generate(doc))
     if mode in ("project-management","complete"):
         from project_planning import artifacts
         content.update(artifacts(doc,before))

@@ -1,4 +1,12 @@
-# ProductHero v1.9.2 — validation record (draft)
+# ProductHero validation — current evidence index
+
+As of 2026-12-05, the prior integrated planning candidate [run 47444561915](https://github.com/vijopv83/ProductHero/actions/runs/47444561915) passed core, browser, standalone delivery, artifact management and advanced acceptance benchmark. It recorded 525 package/workflow checks, 76 Python package tests and 15 commercial tests, 9 planning tests, 40 generated files verified and four native formats read back. Endurance and independent behavioral acceptance are separate gates. These results do not validate later revisions. Review the exact PR head and current CI artifact before using any claim.
+
+The current candidate adds design generation, updated configuration, examples and a local real-application reference; check the latest CI. Behavioral evaluation records remain NOT RUN unless actual separately reviewed evidence exists. No production readiness certification.
+
+## Historical records (not current acceptance)
+
+### ProductHero v1.9.2 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
