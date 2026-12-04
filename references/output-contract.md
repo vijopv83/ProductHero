@@ -1,4 +1,7 @@
-# Output contract
+# Output contract — audience artifacts
+
+The core build deliverable is runnable static HTML per [module 04](../modules/04-build-html.md). [Module 06](../modules/06-deliver.md) owns delivery. Select the following supporting artifacts by scope; do not make every document a prerequisite to HTML work. For a small change update only impacted records.
+
 Canonical records: IDs REQ-, BR-, WF-, UI-, F-, TC-, DEC-, CR-, RISK-; keep IDs stable and cross-reference. The starter `spec/project.json` is the example source for generated Markdown and CSV. For real projects extend it with approved details, source references, assumptions, actors, field dictionary, NFRs, roles, workflows, risks, milestones and scenarios. Project artifacts remain private; publish only reviewed synthetic `site/`.
 
 | Audience | Deliverables |

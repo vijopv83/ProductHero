@@ -14,7 +14,7 @@ Use when a decision depends on facts outside the project workspace: regulation, 
 8. Re-read a research report before reuse. Check whether its date/version/market has changed; mark stale or superseded rather than silently relying on it.
 
 ## Delegation safety
-If the runtime supports independent research agents, delegate only bounded, non-overlapping questions. Maximum one delegation level; a worker must not spawn more workers. Use one consolidated report and deduplicate sources. Do not parallelize a small question. If subagents are unavailable, work sequentially and state that no agents were spawned. Never imply background work continues after the session unless the runtime confirms it.
+Research runs sequentially with authorized sources. No external skill/agent calls. Retain the one delegation level guard for any separately authorized local reviewer; a worker must not spawn more workers. No background work claims. Consolidate results and deduplicate sources.
 
 ## Done when
 The report answers the decision question, all material claims have traceable evidence, contradictions/unknowns are visible, the stop condition is met, and the report has a freshness/review trigger.

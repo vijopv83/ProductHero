@@ -2,15 +2,15 @@
 
 ProductHero owns this workflow. Read before behavioral changes, refactors, debugging and code review. No external skill calls, installation, hooks, hosted review or external agent delegation. Execute sequentially with authorized local tools and existing test infrastructure. Approved specifications, financial and regulatory controls, permissions, accessibility, protected tests and human release authority take precedence.
 
-## 1. Think before implementation; right-size the process
+## 1. Right-size implementation (scope owned by module 01)
 
 Classify requests as read-only, trivial non-behavioral, behavioral, investigative or material. A clear typo needs inspection, a minimal edit and diff verification, not a full design meeting. A change to contractual, consent or financial meaning is not trivial. Never skip applicable mandatory checks.
 
-Inspect source, behavior, project instructions, decisions, baseline and tests before asking questions. State the intended outcome, material assumptions, inconsistencies, alternatives and consequences. Reuse known decisions. Ask only unresolved questions affecting correctness, cost, controls or irreversible actions. For reversible low-risk choices, record the assumption and risk; do not silently resolve ambiguous financial rules, permissions or regulatory requirements. Offer the simpler sufficient approach. Do not infer approval from silence.
+Follow [requirements](../modules/01-requirements.md) for inspection, assumptions, material decisions and scope. Record reversible implementation choices and risk; prefer a smaller sufficient solution.
 
 ## 2. Plan, protect and execute
 
-Use /plan before material changes. Split approved scope into independently verifiable slices with task and requirement/change IDs, dependencies, allowed files, expected behavior, fixtures, test commands, expected failure/pass, affected/unaffected controls and rollback. Use the [plan template](../templates/engineering/implementation-plan.md) and [execution ledger](../templates/engineering/execution-ledger.md) for multi-step work; keep small plans inline. Store filled records in the product repository. Obtain applicable scope and design approval before implementation.
+Use approved scope from module 01 before material changes. Split approved scope into independently verifiable slices with task and requirement/change IDs, dependencies, allowed files, expected behavior, fixtures, test commands, expected failure/pass, affected/unaffected controls and rollback. Use the [plan template](../templates/engineering/implementation-plan.md) and [execution ledger](../templates/engineering/execution-ledger.md) for multi-step work; keep small plans inline. Store filled records in the product repository. Obtain applicable scope and design approval before implementation.
 
 Inspect Git status, current branch, baseline revision, existing worktree and untracked files. Protect user edits. Use already authorized isolation or obtain consent for a new branch/worktree when needed. No automatic nested worktrees, stash, reset, deletion or cleanup. If Git is unavailable, use an authorized local snapshot and disclose limitations. Run applicable baseline tests before editing and record pre-existing failures separately.
 

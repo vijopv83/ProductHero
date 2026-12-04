@@ -1,0 +1,21 @@
+# 04 — Build the static HTML application
+
+**Trigger:** Build or approved implementation. This is ProductHero's core module. Follow [native engineering](../references/native-engineering.md) for workspace protection, minimal scoped edits, test-first behavior and debugging. No external skill calls.
+
+## Delivery track
+
+- Durable /prototype, /build, /craft: maintained runnable static HTML. /improve: use existing approved entry point/structure; never replace an existing app with starter.
+- Disposable /experiment: minimal runnable HTML/logic model answering one question, separate from durable site and not merged. Follow [experiment contract](../workflows/04-prototype-experiment.md).
+
+## Implementation
+
+1. Establish allowed files and entry point. New projects: `site/index.html` with local CSS/JS/assets. Existing approved entry point remains. Single-file HTML when requested or suitable; otherwise modular local files. Copy starter selectively only into product workspace.
+2. Semantic HTML5, locally compiled Tailwind CSS, vanilla JavaScript, local/relative paths. No runtime CDN, backend, external API, credentials, real data or new framework without approval. Must run on a normal static server; direct-file/offline support only if required and checked. State actual launch instructions.
+3. Implement approved screen/action map: navigation, links, dialogs, tables, filters, inputs, validations, state transitions, role switches, approvals, calculations, errors, recovery, exports and resets as scoped. No dead controls, fake success or placeholder pages presented as complete. Excluded features visibly unavailable or omitted by approved scope; simulated/proposed behavior labelled.
+4. Deterministic synthetic fixtures and role/scenario switches for walkthroughs. Explicit state logic and pure rule functions where practical. Browser persistence only when appropriate, with safe failure/reset; no private data. Simulated roles are not authentication; mock calculations/integrations/AI are not production validation.
+5. Reuse approved tokens/components. New application prototypes support Light/mono/Dark parity, responsive layout, semantic accessibility, keyboard operation, meaningful feedback and safe rendering. Preserve form/filter/workflow state on theme switch.
+6. Test-first behavioral changes: valid observed failure, minimum implementation, passing assertion and impacted regression. If environment blocked, disclose exact gap. Preserve baseline, tests, unrelated behavior; compare diff. Update impacted requirements/design/docs. Read-only requests do not authorize edits.
+
+## Build acceptance
+
+Return actual runnable entry point, local asset inventory and launch instructions. Map requirement → screen/action/state → test for approved in-scope behavior. Unfinished requirements have ID, reason, status and next step. Proceed to module 05. Do not stop at PRD, visual mockup, screenshot or code snippet if asked to build. Do not claim incomplete site complete.

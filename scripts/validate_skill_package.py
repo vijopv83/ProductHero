@@ -17,7 +17,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.4.1" in skill, "SKILL.md version marker missing")
+require("v1.5.0" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -67,6 +67,14 @@ required_artifacts = [
     "templates/engineering/implementation-plan.md",
     "templates/engineering/execution-ledger.md",
     "evals/engineering-evals.md",
+    "evals/modular-html-evals.md",
+    "modules/README.md",
+    "modules/01-requirements.md",
+    "modules/02-evidence.md",
+    "modules/03-design.md",
+    "modules/04-build-html.md",
+    "modules/05-verify.md",
+    "modules/06-deliver.md",
 ]
 for rel in required_artifacts:
     require((ROOT / rel).is_file(), f"Missing required artifact: {rel}")
@@ -121,11 +129,23 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.4.1", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.5.0", "Version mismatch")
+
+# Modular HTML delivery contract
+for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:
+    require(f"modules/{filename}" in skill, f"Module not routed: {filename}")
+build = (ROOT / "modules/04-build-html.md").read_text(encoding="utf-8")
+for term in ["site/index.html", "local", "vanilla JavaScript", "No dead controls", "requirement", "test", "existing approved", "Do not stop"]:
+    require(term.lower() in build.lower(), f"HTML build contract missing: {term}")
+require(len(list(ROOT.rglob("SKILL.md"))) == 1, "Expected one master skill")
+require("conditional" in skill.lower(), "Evidence must be conditional")
+require("read-only" in skill.lower(), "Read-only scope missing")
+for number in range(1, 13):
+    require(f"HTML-{number:02}" in (ROOT / "evals/modular-html-evals.md").read_text(encoding="utf-8"), f"HTML evaluation missing: {number}")
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")
-for folder in ["workflows", "references", "templates", "starter"]:
+for folder in ["modules", "workflows", "references", "templates", "starter"]:
     for md in (ROOT / folder).rglob("*.md"):
         text = md.read_text(encoding="utf-8", errors="replace")
         for target in link_pattern.findall(text):

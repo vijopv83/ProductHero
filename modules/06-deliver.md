@@ -1,0 +1,15 @@
+# 06 — Deliver and continue
+
+**Trigger:** Build slice, handoff, walkthrough or release. Deliver requested artifact, not generic process narration.
+
+For HTML builds provide:
+- Actual entry point or verified artifact link, launch instructions, revision and scope.
+- Roles, synthetic scenarios/reset, main and exception journeys, expected results and mock boundaries.
+- Requirement/feature/test mapping, executed evidence, unfinished/blocked IDs. Update impacted specs, decisions, design and changelog. [Output contract](../references/output-contract.md) for substantial new products and requested audience artifacts. Avoid unrelated paperwork.
+- Limitations, unresolved decisions, actual release state, exact next action and rollback reference.
+
+G4 stakeholder acceptance/release: [quality gates](../references/quality-gates.md), explicit approval, privacy/security review and static host compatibility. Only reviewed synthetic site/ may be public; never publish private docs, source or client data. No automatic merge, push, deployment or destructive cleanup. Runnable prototype is not a production backend, regulatory solution or validated commercial result.
+
+Persist glossary, approved decisions, research index, requirements, design master, protected baseline, evidence and change records. [Handoff](../workflows/06-handoff.md) only when transferring to another person/session/repo; otherwise status/current context. Redact secrets.
+
+Optional requested support: [teach](../workflows/07-teach.md) for sustained learning; [wait-what](../workflows/08-wait-what.md) only on user cue; [writing-for-agents](../workflows/09-writing-for-agents.md) when editing agent instructions. These are not mandatory build stages. Use four-part run report in SKILL.md.

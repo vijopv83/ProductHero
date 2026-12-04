@@ -38,14 +38,9 @@ Classify per surface, not per product. A banking product's landing page is Persu
 
 Plain language maps to the same workflows. No command executes a third-party skill. Old external-skill aliases are retired: ask ProductHero for the outcome instead. Variant work uses a disposable branch or separate files; no live injection, automatic hot-swap or production source writeback.
 
-## Workflow: inspect → shape → build → verify
+## Execution routing
 
-1. Inspect the project, Git baseline, roles, workflows, design master, tokens, brand assets, source, test IDs and constraints. Identify protected screens, links, forms, fields, handlers, selectors, legal wording, numeric units, permissions, state transitions and audit history. For existing products, record before screenshots and task assertions. Use a locally generated preservation inventory where practical.
-2. Identify user outcome, audience, content and verified materials: actual product UI/screenshots, approved copy, claims and assets; list missing evidence. Never fabricate metrics, screenshots, customers, testimonials, logos, certifications or functional capabilities. Use synthetic data clearly marked as such. Use supplied or explicitly authorized licensed assets; no automatic image/font downloads.
-3. Define information hierarchy, primary action, navigation, components and states. For new visual systems consult [native design directions](design-directions-catalog.md). Choose a suitable direction, justify tradeoffs, record tokens in the existing canonical design master. If the design system is locked, retain it; skip variants for routine changes.
-4. Build only approved scope. Default to semantic HTML5, compiled Tailwind and vanilla JS; retain an existing approved stack. Build critical task and recovery path first. For websites, establish the hero/main action with verified proof before extending sections. For applications, prioritize the working task, not a hero. For components, review each applicable state. Maintain Light, Black & White and Dark functional parity for application prototypes. No backend, production data, dependency, framework or deployment without approval.
-5. Validate changed and protected behavior. Run local static UI hygiene and preservation checks, real-browser task assertions, negative/boundary tests, and manual accessibility/visual review where available. Capture before/after screenshots at 360, 768 and 1440 CSS px (add narrower/wider or domain device widths as applicable), all required themes, and 200% zoom; record actual viewport/browser. Inspect keyboard focus, contrast, reflow, labels, dialogs, error recovery and reduced motion. Never hide content to satisfy an aesthetic check.
-6. Report findings with ID, evidence, scope, task impact, severity, acceptance condition, owner, status and next action. Separate deterministic static findings, browser observations, heuristic judgment and functional tests. Independent reviewer only if supported; otherwise label self-review. Use the existing four-part after-run report.
+[Design](../modules/03-design.md) owns inspection, screen/state mapping and direction; [build](../modules/04-build-html.md) owns implementation; [verify](../modules/05-verify.md) owns checks/findings. This reference owns command contract and surface craft.
 
 ## Surface-specific design standards
 
@@ -57,13 +52,9 @@ Plain language maps to the same workflows. No command executes a third-party ski
 
 **Read and Experience:** prioritize comprehension or the artifact; design prose/diagram structure and accessible alternatives. Performance and reduced-motion controls remain mandatory; no gratuitous effects on operational surfaces.
 
-## Three levels of quality
+## Quality classification
 
-- Mandatory: approved business rules, protected behavior, security, privacy, accessibility requirements, integrity, permission/approval controls, factual claims, valid state and required themes. No aesthetic waiver.
-- Contextual: visual hierarchy, typography, repetition, generic treatments, density, rhythm, color restraint, navigation and motion. Record a reason and evidence for deliberate exceptions; never let a preference hide a defect.
-- Finish: small alignment, icon, copy and micro-interaction refinements. Non-blocking unless they affect a mandatory requirement.
-
-The existing ProductHero release gates remain authoritative. No aggregate visual score overrides them. A heuristic critique is not measured usability or certification. Run bounded fix batches, recapture and recheck; stop at approved scope or an unresolved mandatory blocker.
+Use module 05 and quality-gates.md for Mandatory, contextual and finish findings. Visual preferences cannot override business or accessibility controls.
 
 ## Local tooling
 

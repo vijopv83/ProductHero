@@ -1,5 +1,11 @@
 # Changelog
 
+## v1.5.0 — Requirements-to-HTML (draft)
+- Six task-loaded modules; actual interactive static HTML is the core build output.
+- Consolidated repeated routing, design, planning and specialist instructions; preserved compatibility paths and focused methods.
+- Evidence/commercial and coaching conditional; approval, domain, regression and local-only skill safeguards retained.
+- Shorter README, modular structural checks and 12 proposed HTML behavior scenarios. No external skill dependencies.
+
 ## v1.4.1 — Native engineering discipline (draft)
 - Native scoped planning, valid Red/Green evidence, root-cause debugging, minimal diffs, two-pass review and fresh verification.
 - Added `/debug`, `/tdd`, `/code-review`, `/verify`, plan/ledger templates, 14 proposed behavioral evaluations and structural checks.
