@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import re
 import shutil
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = ROOT / "site"
@@ -55,18 +56,10 @@ def markup(component_id):
     return parser.result
 
 def verify_build():
-    marker = (SITE / "assets/build-info.js").read_text(encoding="utf-8")
-    match = re.search(r"window\.PH_BUILD\s*=\s*(\{.*?\});", marker, re.S)
-    if not match:
-        raise ValueError("Missing build marker")
-    raw = re.sub(r"(?<![\w\"])(ready|version):", r'"\1":', match.group(1))
-    record = json.loads(raw)
-    if not record.get("ready"):
-        return False
-    output = SITE / "assets/daisyui.css"
-    if not output.is_file() or hashlib.sha256(output.read_bytes()).hexdigest() != record.get("sha256"):
-        raise ValueError("Compiled CSS does not match recorded hash")
-    return True
+    # Use the exact same provenance check as the project scaffold.
+    sys.path.insert(0, str(ROOT.parent/"scripts"))
+    from scaffold import compiled_asset
+    return compiled_asset(ROOT.parent) is not None
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__)

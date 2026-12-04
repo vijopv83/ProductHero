@@ -1,5 +1,7 @@
 """Safe scaffold tests with a temporary fixture kit and destination."""
 from pathlib import Path
+import hashlib
+import json
 import importlib.util
 import tempfile
 import unittest
@@ -31,6 +33,24 @@ class ScaffoldTests(unittest.TestCase):
         self.assertTrue(path.is_file())
         self.assertTrue((self.dest/"site/assets/core.js").is_file())
         self.assertIn("not daisyUI",(self.dest/"README.md").read_text())
+    def test_compiled_source_provenance_and_stale_rejection(self):
+        paths=["ui-kit/build-inputs.json","prototype-runtime/template/site/index.html"]
+        manifest=self.root/"ui-kit/build-inputs.json"
+        manifest.write_text(json.dumps({"schema":1,"files":paths}))
+        css=self.root/"ui-kit/site/assets/daisyui.css"
+        css.write_text("/* synthetic compiled asset */")
+        h=hashlib.sha256()
+        for name in paths:
+            h.update(name.encode()+b"\0")
+            h.update((self.root/name).read_bytes())
+            h.update(b"\0")
+        marker={"ready":True,"version":"5.8.3","sha256":hashlib.sha256(css.read_bytes()).hexdigest(),"source_sha256":h.hexdigest()}
+        (css.parent/"build-info.js").write_text("window.PH_BUILD = "+json.dumps(marker)+";")
+        self.assertEqual(css,mod.compiled_asset(self.root))
+        (self.root/paths[1]).write_text("<html>changed</html>")
+        with self.assertRaisesRegex(ValueError,"stale"):
+            mod.scaffold(self.dest,True,self.root)
+        self.assertFalse(self.dest.exists())
     def test_existing_not_overwritten(self):
         self.dest.mkdir()
         marker=self.dest/"keep.txt";marker.write_text("keep")

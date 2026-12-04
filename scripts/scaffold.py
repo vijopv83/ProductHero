@@ -26,13 +26,19 @@ def compiled_asset(root):
     if hashlib.sha256(css.read_bytes()).hexdigest() != record.get("sha256"):
         raise ValueError("Compiled CSS hash mismatch; rebuild UI kit")
     # Bind stylesheet to the exact scanner inputs used by the local build.
-    paths = ["ui-kit/src/ui.css","ui-kit/site/index.html",
-             "ui-kit/site/assets/workbench.js","prototype-runtime/template/site/index.html",
-             "prototype-runtime/template/site/assets/app.js","prototype-runtime/lib/components.js"]
+    manifest = json.loads((root/"ui-kit/build-inputs.json").read_text(encoding="utf-8"))
+    if manifest.get("schema") != 1 or not isinstance(manifest.get("files"), list):
+        raise ValueError("Invalid CSS build inputs manifest")
+    paths = manifest["files"]
+    if not paths or len(paths) != len(set(paths)):
+        raise ValueError("Invalid CSS input inventory")
     h = hashlib.sha256()
     for name in paths:
+        rel = Path(name)
+        if rel.is_absolute() or ".." in rel.parts or not (root/rel).resolve().is_relative_to(root.resolve()):
+            raise ValueError("Unsafe CSS input")
         h.update(name.encode("utf-8")+b"\0")
-        h.update((root/name).read_bytes())
+        h.update((root/rel).read_bytes())
         h.update(b"\0")
     if h.hexdigest() != record.get("source_sha256"):
         raise ValueError("CSS source fingerprint missing/stale; rebuild UI kit")

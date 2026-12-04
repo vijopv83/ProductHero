@@ -13,6 +13,9 @@ class PrototypeBrowserTests(unittest.TestCase):
         self.errors=[]
         self.page.on("pageerror",lambda e:self.errors.append(str(e)))
         self.page.goto(os.environ.get("PH_TEST_URL","http://127.0.0.1:8000"))
+        mode=os.environ.get("PH_EXPECT_LIBRARY")
+        if mode:
+            self.assertEqual(mode,self.page.locator("html").get_attribute("data-library"))
     def test_workflow_theme_reset(self):
         p=self.page
         p.get_by_role("button",name="Open REQ-001").click()
@@ -25,10 +28,14 @@ class PrototypeBrowserTests(unittest.TestCase):
         p.fill("#reason","Synthetic correction")
         p.click("#return")
         self.assertEqual("Returned",p.locator("#detail-state").inner_text())
+        p.select_option("#palette","financial-confidence")
+        self.assertEqual("financial-confidence",p.locator("html").get_attribute("data-palette"))
         p.select_option("#theme","mono")
         self.assertEqual("Returned",p.locator("#detail-state").inner_text())
         p.select_option("#theme","dark")
         p.reload()
+        self.assertEqual("financial-confidence",p.locator("html").get_attribute("data-palette"))
+        self.assertEqual("dark",p.locator("html").get_attribute("data-theme"))
         p.get_by_role("button",name="Open REQ-001").click()
         self.assertEqual("Returned",p.locator("#detail-state").inner_text())
         p.click("#reset")

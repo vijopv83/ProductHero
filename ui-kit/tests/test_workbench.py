@@ -1,7 +1,8 @@
 """Browser smoke checks; execute with approved Python Playwright + Chromium."""
 from pathlib import Path
 import unittest
-from playwright.sync_api import sync_playwright
+import os
+from playwright.sync_api import sync_playwright, expect
 
 URL = (Path(__file__).resolve().parents[1] / "site/index.html").as_uri()
 
@@ -10,10 +11,16 @@ class WorkbenchTests(unittest.TestCase):
         self.p = sync_playwright().start()
         self.browser = self.p.chromium.launch()
         self.page = self.browser.new_page(viewport={"width": 1280, "height": 900})
-        self.page.goto(URL)
+        self.errors=[]
+        self.page.on('pageerror',lambda e:self.errors.append(str(e)))
+        self.page.goto(os.environ.get('PH_WORKBENCH_URL',URL))
+        mode=os.environ.get('PH_EXPECT_LIBRARY')
+        if mode:
+            expect(self.page.locator('html')).to_have_attribute('data-library',mode)
     def tearDown(self):
         self.browser.close()
         self.p.stop()
+        self.assertEqual([],self.errors)
     def test_theme_preserves_state_and_filter(self):
         self.page.fill("#search", "REQ-001")
         self.page.select_option("#theme", "mono")

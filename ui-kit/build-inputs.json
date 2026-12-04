@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "files": [
+    "ui-kit/src/ui.css",
+    "ui-kit/package.json",
+    "ui-kit/package-lock.json",
+    "ui-kit/build-inputs.json",
+    "ui-kit/site/index.html",
+    "ui-kit/site/assets/workbench.js",
+    "ui-kit/site/palettes.html",
+    "ui-kit/site/assets/palette-preview.js",
+    "prototype-runtime/template/site/index.html",
+    "prototype-runtime/template/site/assets/app.js",
+    "prototype-runtime/lib/components.js"
+  ]
+}
