@@ -169,3 +169,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture / challenge | Acceptance |
 |---|---|---|
 | P-CAP-125 | Native package suite with successful and deliberately failing child process, missing tool, stale CSS source, pending build and browser failure | Actual status/exit/logs, stale CSS rejected by all reuse paths, missing build remains blocked even with fallback, no overwrite or automatic release, behavioral evaluations remain separately pending |
+
+## Enterprise Component Lab — v1.9.3 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-126 | Synthetic review queue with 12 rows; cross-page selection, conditional return reason, exact currency/percentage, native search and shell | Correct selection scope, hidden field excluded, required and precision/bounds failures blocked, keyboard and theme state preserved, approved callback outcomes, no prior regressions; actual browser and product evidence |

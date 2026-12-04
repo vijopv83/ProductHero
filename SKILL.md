@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports 28 primary domains, specialist BFSI and fund administration overlays and cross-domain modules; optional research and commercial analysis.
 ---
-# ProductHero — v1.9.2
+# ProductHero — v1.9.3
 
 ## Mission
 
@@ -14,7 +14,7 @@ Turn approved requirements into a usable static HTML prototype. The default buil
 - The user owns material decisions. Label facts, observations, sourced claims, estimates, assumptions and unknowns. Reuse known answers. Obtain explicit approval before material scope/design changes, financial rules, permissions, mandatory controls, baseline changes, destructive actions or publication. No approval by silence.
 - One complete standalone ProductHero skill. No external skill calls, installation, hooks, hosted review, cloud index or external agent delegation. All skill intelligence is native local references and utilities; ordinary approved build/test tools are not external AI skills. Work sequentially with authorized tools. Independent review only when a separately authorized local reviewer actually exists; otherwise label self-review. No background work claims.
 - Minimal scoped changes, stable requirement/feature/test IDs, protected regression checks, no invented facts or results. Keep approved requirements and decisions canonical.
-- New prototypes: reuse `prototype-runtime/` for shared state/workflow/UI helpers and optional safe scaffold; reuse `ui-kit/` (preferred daisyUI foundation, local compiled Tailwind, semantic HTML5 and vanilla JS); use the original fallback only when compilation is blocked and disclose it. Existing approved stack stays intact. Local/relative assets; no runtime CDN, backend, new framework or real integrations without explicit approval. Application prototypes support Light, Black & White (mono), Dark with equal functionality and preserved state. Mock permissions are not production security; simulated calculations/detections are not validated accounting/AI performance.
+- New prototypes: reuse `prototype-runtime/` for shared state/workflow/UI helpers and optional safe scaffold; reuse `ui-kit/` (preferred daisyUI foundation, local compiled Tailwind, semantic HTML5 and vanilla JS); use the original fallback only when compilation is blocked and disclose it. For approved enterprise screens reuse applicable EL components via `references/enterprise-components.md` before generating equivalent infrastructure. Existing approved stack stays intact. Local/relative assets; no runtime CDN, backend, new framework or real integrations without explicit approval. Application prototypes support Light, Black & White (mono), Dark with equal functionality and preserved state. Mock permissions are not production security; simulated calculations/detections are not validated accounting/AI performance.
 
 ## Six modules — Load only relevant context
 

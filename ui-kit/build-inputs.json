@@ -11,6 +11,9 @@
     "ui-kit/site/assets/palette-preview.js",
     "prototype-runtime/template/site/index.html",
     "prototype-runtime/template/site/assets/app.js",
-    "prototype-runtime/lib/components.js"
+    "prototype-runtime/lib/components.js",
+    "ui-kit/site/enterprise.html",
+    "ui-kit/site/assets/enterprise.js",
+    "ui-kit/site/assets/enterprise-demo.js"
   ]
 }

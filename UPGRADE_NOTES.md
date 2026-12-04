@@ -22,3 +22,6 @@ Optional native project intelligence uses Node standard libraries. No Graphify i
 Existing domain IDs and selector unchanged. DOM-17–DOM-28 appear automatically in the catalogue-driven questionnaire. Only selected pack content loads. No application migration or new dependency required.
 
 Rebuild any prior compiled daisyUI asset using npm install (or reviewed npm ci) and npm run build; old source fingerprints are stale. Use scripts/verify_package.py for native package verification. No application migration or external AI skill. CI does not deploy.
+
+## v1.9.3 candidate
+Existing applications and previous workbench/runtime remain unchanged. Opt into enterprise components by API, not replacement. Rebuild CSS to cover new scan inputs. See references/enterprise-components.md. New candidate CI pending.

@@ -14,7 +14,7 @@ npm install
 npm run build
 npm run check
 ```
-Direct dependencies pinned. Review and commit the generated package-lock.json for repeat builds using npm ci. The build writes site/assets/daisyui.css and build-info.js, with recorded byte count/hash. Commit actual generated files after successful build and browser checks; never hand-author output or set ready=true to fake it. At this candidate commit CSS compilation and lockfile generation are pending because registry access is blocked. Do not call that a completed daisyUI build.
+Direct dependencies pinned. Review and commit the generated package-lock.json for repeat builds using npm ci. The build writes site/assets/daisyui.css and build-info.js, with recorded byte count/hash. Commit actual generated files after successful build and browser checks; never hand-author output or set ready=true to fake it. v1.9.2 CI compiled CSS and produced a lockfile successfully; those build artifacts are not committed. The current candidate has new source inputs, so rebuild and validate before reuse. No committed ready build is claimed.
 
 ## Reuse
 
@@ -50,3 +50,6 @@ Open [palette gallery](site/palettes.html), or see [palette system](../reference
 
 ## Stabilization checks
 Use [package verification](../references/package-verification.md) to compile and test. Build metadata now includes [exact input manifest](build-inputs.json), package lock and output hash. Both scaffold and workbench copy reject stale builds. Rebuild previous assets; no silent fallback on a mismatched ready marker.
+
+## Enterprise Component Lab
+Open [enterprise.html](site/enterprise.html). Five independent native patterns, [API and usage](../references/enterprise-components.md), [registry](enterprise-components.json). Use only relevant components; preserve old examples and approved product stack. The build now scans enterprise HTML and JS and records the updated source fingerprint. Run the unified package checks for real browser evidence.

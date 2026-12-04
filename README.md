@@ -6,7 +6,7 @@ One standalone AI skill for product owners, business analysts, designers, develo
 
 ## ProductHero at a glance
 
-**One native skill.** 28 primary domains, 12 BFSI overlays, 20 Fund Administration overlays and 16 cross-domain business modules (76 intelligence packs); 125 registered capability contracts; 19 specialist responsibility contracts; six development modules; four design modes, 18 design directions, ten original colour palettes and three application appearances. 13 reusable UI kit examples and seven runtime patterns. No external AI skill calls or Git submodules.
+**One native skill.** 28 primary domains, 12 BFSI overlays, 20 Fund Administration overlays and 16 cross-domain business modules (76 intelligence packs); 126 registered capability contracts; 19 specialist responsibility contracts; six development modules; four design modes, 18 design directions, ten original colour palettes and three application appearances. 13 reusable UI kit examples, seven runtime patterns and five initial Enterprise Component Lab patterns. No external AI skill calls or Git submodules.
 
 | Feature area | What ProductHero provides | How to use |
 |---|---|---|
@@ -20,7 +20,7 @@ One standalone AI skill for product owners, business analysts, designers, develo
 | Documentation & transfer | Relevant BRD/PRD/SRS, workflow/role/state maps, test cases, RTM, walkthrough, canonical handoff and release approval | /walkthrough, /handoff, /release; [output contract](references/output-contract.md) |
 | Learning & maintainability | Teaching, plain-language explanation, agent-readable instruction quality, selective context and capability-preservation gate | /teach, /wait-what, /writing-for-agents; [preservation](references/capability-preservation.md) |
 
-**What is actually included:** instructions, domain guidance, templates, runnable example code, local scripts and authored tests. Domain packs and design directions are not prebuilt applications or validated universal policies. First CI compilation and native core tests passed; one browser assertion was corrected and awaits rerun, behavioral validation remains outstanding; see [current verification status](#current-verification-status).
+**What is actually included:** instructions, domain guidance, templates, runnable example code, local scripts and authored tests. Domain packs and design directions are not prebuilt applications or validated universal policies. v1.9.2 CI core and browser jobs passed after correcting a dialog assertion; v1.9.3 lab verification and behavioral validation remain outstanding; see [current verification status](#current-verification-status).
 
 ## Contents
 
@@ -68,6 +68,22 @@ In Codex, ask ProductHero: "Map the relevant local HTML, JS, CSS and approved re
 ## What it builds
 
 Semantic HTML5, local compiled Tailwind CSS, vanilla JavaScript by default. Working navigation, forms, tables, validations, roles, approvals and transitions according to approved requirements. Light/Black & White/Dark application themes, responsive layouts, accessible interactions, synthetic scenarios/reset, traceability and test evidence. No backend, real credentials, runtime CDN or production integration by default. No external skills.
+
+## Enterprise Component Lab
+
+[Live local HTML gallery](ui-kit/site/enterprise.html) · [API and reuse guide](references/enterprise-components.md) · [component registry](ui-kit/enterprise-components.json).
+
+Five original, reusable implementation patterns supplement the existing UI kit and runtime:
+
+| ID | Component | API |
+|---|---|---|
+| EL-101 | Collapsible shell and breadcrumb | `bindShell` |
+| EL-102 | Advanced selectable data grid | `mountGrid` |
+| EL-103 | Schema-driven conditional form | `mountForm` |
+| EL-104 | Searchable native selection | `mountChoice` |
+| EL-105 | Exact decimal currency and percentage inputs | `minorUnits / formatMinor / mountForm` |
+
+The grid supports text search, a status filter, sorting, pagination, column visibility and explicit cross-page bulk selection. Conditional forms omit hidden fields from submission; exact decimal utilities reject excess precision instead of silently rounding. Searchable single selection uses a native select. Shell uses anchor navigation, not a full router. Copy the relevant library/CSS and wire approved product rules and callbacks; no backend or external AI skills. Open on macOS: `open ui-kit/site/enterprise.html`. Rebuild local CSS after the changed scan inventory. Native core and browser tests are in the unified runner; 16 pure-function assertions passed in a JS isolate, fresh CI pending. This is the initial set, not the completed component library.
 
 ## Reusable UI foundation
 
@@ -130,7 +146,7 @@ Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the sc
 
 ### Codex
 
-The v1.9.2 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.9.3 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -149,7 +165,7 @@ git pull --ff-only origin feature/taste-skill-integration
 cat VERSION
 ```
 
-Expected candidate version: `1.9.2`. Stop if Git reports conflicts or local modifications that require review; do not reset or overwrite them. Restart the Codex session if skill discovery is stale.
+Expected candidate version: `1.9.3`. Stop if Git reports conflicts or local modifications that require review; do not reset or overwrite them. Restart the Codex session if skill discovery is stale.
 
 Project scope: use .agents/skills/producthero under the product root. For an existing clone inspect status and branch first; preserve local changes. Verify VERSION and SKILL.md name. After merge use approved main revision. Open the **actual product repository** in Codex, not the skill repository. Send:
 
@@ -712,10 +728,10 @@ For example, an internal audit prototype can use Controlled workflow + Operate w
 
 ## Complete feature inventory
 
-The [capability registry](capabilities/registry.json) is the canonical inventory: 76 pack-associated contracts plus the following 49 shared contracts. A registered contract is not evidence that all behavior has passed. Every domain and module is described in the catalogue above; all shared contracts are linked below. Read only the applicable references during development.
+The [capability registry](capabilities/registry.json) is the canonical inventory: 76 pack-associated contracts plus the following 50 shared contracts. A registered contract is not evidence that all behavior has passed. Every domain and module is described in the catalogue above; all shared contracts are linked below. Read only the applicable references during development.
 
 <details>
-<summary>All 49 shared capabilities — ID, feature and contract</summary>
+<summary>All 50 shared capabilities — ID, feature and contract</summary>
 
 | ID | Feature / source | Scope and obligation |
 |---|---|---|
@@ -767,6 +783,7 @@ The [capability registry](capabilities/registry.json) is the canonical inventory
 | CAP-110 | [Expressive design verification](references/expressive-design.md) | Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims. |
 | CAP-111 | [Native palettes and approved custom brand](references/palette-system.md) | Select original palette independently of appearance, preserve approved existing identity, exact custom overrides validated without silent changes, grayscale mono, all declared semantic contrast pairs checked, no workflow reset or external theme assets. |
 | CAP-112 | [Standalone project intelligence](scripts/project-intelligence-core.cjs) | Index explicitly reviewed local source paths with bounded lexical nodes and inferred links, verify freshness, query/compare local snapshots and use source evidence and canonical tests for impact and traceability. Reject unsafe inputs, do not overwrite or publish, no external skill, network, automatic indexing, AST/coverage equivalence claim or reliance on missing edges. |
+| CAP-126 | [Reusable enterprise component foundation](references/enterprise-components.md) | Reuse independently mountable advanced grid, conditional form, searchable native selection, shell navigation and exact decimal input utilities with explicit selection and hidden-field semantics, validated precision, cleanup and product-specific callbacks; verify actual browser behavior and preserve prior components, approved design and financial rules. No external AI skills or production security/accounting claim. |
 | CAP-125 | [Unified package verification and CSS provenance](references/package-verification.md) | Execute scoped native package checks with actual command results and explicit failures, blockers and unrun scopes; verify compiled CSS against shared source/lockfile manifest for build, scaffold and reuse; test local synthetic runtime, workbench, palette and graph CLI behavior; no external AI skills, automatic release, weakened baseline or behavioral equivalence claim. |
 
 </details>
@@ -860,7 +877,7 @@ Run from the skill root unless noted. All local scripts are native ProductHero u
 | Evidence area | Current documented status |
 |---|---|
 | Domain catalogue | 76 registered packs, all previous catalogue entries preserved in the domain expansion |
-| Capability inventory | 125 registered contracts, all active evaluation records NOT RUN |
+| Capability inventory | 126 registered contracts, all active evaluation records NOT RUN |
 | Palette contrast | 1,320/1,320 declared opaque token checks passed in native Node and computed browser CSS across 30 variants; rendered component conformance not established |
 | Core prototype runtime | 10 native core tests and 2 scaffold browser tests passed in first CI run |
 | Project intelligence | 15 native core assertions and CLI filesystem suite passed in first CI run; explorer browser verification pending |
@@ -873,7 +890,7 @@ See [validation record](VALIDATION.md), [evaluation scenarios](evals/capability-
 
 ### First executed CI baseline (v1.9.2)
 
-[Run 47345577676](https://github.com/vijopv83/ProductHero/actions/runs/47345577676), exact candidate `3e226472ab098d80aeadde868a5361e80392d925`, 2026-12-04. Core: all ten check groups passed, including 453 structural checks, 51 package tests, 15 commercial tests, ten runtime tests, 15 graph assertions, native graph CLI and 1,320 computed token checks. Browser: compiled CSS/provenance, scaffold (2/2) and palette suite (all 30 variants) passed; workbench 3/4 with one failed immediate form-result assertion after native dialog confirmation. Source review indicates asynchronous close-event timing; the candidate now waits for the exact outcome using a web-first assertion and adds cancel/Escape coverage. The fix requires a fresh CI result; no confirmed application defect or full release approval. Legacy starter and 125 behavioral evaluations remain NOT RUN. Actual build artifacts can be downloaded from the linked run.
+[Run 47345577676](https://github.com/vijopv83/ProductHero/actions/runs/47345577676), exact candidate `3e226472ab098d80aeadde868a5361e80392d925`, 2026-12-04. Core: all ten check groups passed, including 453 structural checks, 51 package tests, 15 commercial tests, ten runtime tests, 15 graph assertions, native graph CLI and 1,320 computed token checks. Browser: compiled CSS/provenance, scaffold (2/2) and palette suite (all 30 variants) passed; workbench 3/4 with one failed immediate form-result assertion after native dialog confirmation. Source review indicates asynchronous close-event timing; the candidate now waits for the exact outcome using a web-first assertion and adds cancel/Escape coverage. The corrected [run 47346562387](https://github.com/vijopv83/ProductHero/actions/runs/47346562387) completed successfully (454 structural checks, 51 package tests, 15 commercial tests, scaffold 2/2, workbench 6/6, palette suite across all 30 variants, compilation/provenance). No confirmed application defect or full release approval. Legacy starter and 125 behavioral evaluations remain NOT RUN. Actual build artifacts can be downloaded from the linked run.
 
 ### Unified package verification (v1.9.2)
 
@@ -885,7 +902,7 @@ python3 scripts/verify_package.py --mode core
 python3 scripts/verify_package.py --mode all --build-ui --report /path/to/new-results.json
 ```
 
-Supply `--base-ref` for an independently reviewed comparison SHA. `--allow-fallback` tests original CSS if compilation is pending but leaves compiled CSS BLOCKED and exits nonzero. Report files are new-only. CI uploads synthetic package evidence and compiled CSS/lockfile if created; review before committing build assets. Shared [CSS inputs](ui-kit/build-inputs.json) include the lockfile and exact scanned sources. Rebuild old assets before reuse. CI status is not a product acceptance result; all 125 behavioral evaluations remain NOT RUN until actual scoped evidence exists.
+Supply `--base-ref` for an independently reviewed comparison SHA. `--allow-fallback` tests original CSS if compilation is pending but leaves compiled CSS BLOCKED and exits nonzero. Report files are new-only. CI uploads synthetic package evidence and compiled CSS/lockfile if created; review before committing build assets. Shared [CSS inputs](ui-kit/build-inputs.json) include the lockfile and exact scanned sources. Rebuild old assets before reuse. CI status is not a product acceptance result; all 126 behavioral evaluations remain NOT RUN until actual scoped evidence exists.
 
 ### Reproduce checks locally
 
@@ -927,10 +944,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.9.2 draft comparison against the preceding v1.9.1 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.9.3 draft comparison against the preceding v1.9.2 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref 85f2b7dc5959003845717e195790d6095d81b7eb
+python3 scripts/check_capabilities.py --base-ref 3ababe64fe91f5100518cb66c50d0b984aa7f83e
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.

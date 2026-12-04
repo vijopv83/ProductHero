@@ -22,3 +22,5 @@ For expressive Persuade/Experience scope execute the applicable [motion/performa
 For palette consumers run `node ui-kit/palettes/build.cjs --check` and `node ui-kit/palettes/test.cjs`; verify custom overrides and actual rendered component states, focus/adjacent backgrounds, theme parity and persistence. Token results are not rendered accessibility certification.
 
 For indexed projects, compare relevant before/after snapshots and actual source; treat lexical/inferred links as candidates and never as proof of coverage or no impact. Verify mandatory protected regressions independently. Use [native project intelligence](../references/project-intelligence.md) for local query/freshness rules.
+
+For Enterprise Component Lab consumers verify actual grid selection scope, hidden-field exclusion, invalid decimal precision and bounds, keyboard/focus and appearance state, callback business effects, and destruction/remount as applicable. Run package core/browser lab tests via [verification runner](../scripts/verify_package.py) when maintaining the skill; product-specific regressions remain separate.

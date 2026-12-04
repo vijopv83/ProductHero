@@ -22,3 +22,6 @@ Native local project intelligence index and snapshot explorer; 112 capability co
 Adds 12 standalone domain references, 28 primary domains and 76 selectable packs. 124 capability contracts; no new dependencies; validation pending.
 
 Stabilization: unified package verification, root CI and stricter CSS provenance. 125 contracts, 76 packs. Actual CI/browser/behavioral evidence pending; no release.
+
+## v1.9.3 candidate
+Initial Enterprise Component Lab with five native patterns; previous v1.9.2 CI successful, new CI pending. No release approval or external skill dependency.

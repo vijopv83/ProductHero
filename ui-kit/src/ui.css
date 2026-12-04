@@ -6,6 +6,9 @@
 @source "../../prototype-runtime/template/site/index.html";
 @source "../../prototype-runtime/template/site/assets/app.js";
 @source "../../prototype-runtime/lib/components.js";
+@source "../site/enterprise.html";
+@source "../site/assets/enterprise.js";
+@source "../site/assets/enterprise-demo.js";
 @plugin "daisyui" {
   themes: false;
 }

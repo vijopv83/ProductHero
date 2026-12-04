@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.2",
+  "version": "1.9.3",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2597,6 +2597,44 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-125"
+      }
+    },
+    {
+      "id": "CAP-126",
+      "module": "build",
+      "name": "Reusable enterprise component foundation",
+      "contract": "Reuse independently mountable advanced grid, conditional form, searchable native selection, shell navigation and exact decimal input utilities with explicit selection and hidden-field semantics, validated precision, cleanup and product-specific callbacks; verify actual browser behavior and preserve prior components, approved design and financial rules. No external AI skills or production security/accounting claim.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/enterprise-components.md",
+          "anchors": [
+            "EL-101",
+            "EL-105",
+            "## Verify"
+          ]
+        },
+        {
+          "path": "ui-kit/site/assets/enterprise.js",
+          "anchors": [
+            "function mountGrid",
+            "function mountForm",
+            "function mountChoice",
+            "function minorUnits",
+            "function bindShell"
+          ]
+        },
+        {
+          "path": "ui-kit/enterprise-components.json",
+          "anchors": [
+            "EL-102",
+            "EL-105"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-126"
       }
     }
   ]
