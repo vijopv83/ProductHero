@@ -64,3 +64,65 @@ jobs:
             ui-kit/site/assets/daisyui.css
             ui-kit/site/assets/build-info.js
           if-no-files-found: warn
+
+  acceptance-benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install prerequisites
+        run: |
+          python -m pip install -r starter/requirements-dev.txt
+          python -m playwright install --with-deps chromium
+          npm install --prefix "$RUNNER_TEMP/ph-axe" --ignore-scripts --no-audit --no-fund axe-core@4.14.1
+      - name: Build UI assets
+        working-directory: ui-kit
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          npm run build
+      - name: Measure seeded detection and scan actual UI lab
+        run: python scripts/release_acceptance.py benchmark --axe "$RUNNER_TEMP/ph-axe/node_modules/axe-core/axe.min.js" --out acceptance-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acceptance-benchmark
+          path: acceptance-results/
+  acceptance-endurance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install prerequisites
+        run: |
+          python -m pip install -r starter/requirements-dev.txt
+          python -m playwright install --with-deps chromium
+      - name: Build UI assets
+        working-directory: ui-kit
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+          npm run build
+      - name: Thirty minute actual UI lab endurance
+        run: python scripts/release_acceptance.py endurance --duration 1800 --out endurance-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: acceptance-endurance
+          path: endurance-results/
