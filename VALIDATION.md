@@ -1,4 +1,4 @@
-# ProductHero v1.9.1 — validation record (draft)
+# ProductHero v1.9.2 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -49,3 +49,7 @@ Fifteen exact core test assertions executed using a JS isolate and minimal path/
 ## Additional industry domain candidate
 
 Twelve new industry guidance packs and proposed acceptance scenarios, two expanded Python test methods. Existing catalogue-driven terminal selector unchanged. Source-level inventory and contract verification required before draft update; Python, browser and 124 behavioral evaluations NOT RUN. Prior release blockers and approval remain outstanding. No verified sector policy or completed applications implied.
+
+## Stabilization candidate
+
+Local Git checkout and npm lookup attempted on 2026-12-04; DNS failures for github.com and registry.npmjs.org. Native Node/Python available but full exact checkout unavailable locally. Unified runner, root CI, CSS provenance manifest, expanded browser tests and native graph CLI tests authored; full execution pending. Candidate comparison is against v1.9.1 draft, not approved release. 124 prior contracts retained, CAP-125 added; all 125 behavioral evaluations NOT RUN. No CSS/lockfile committed or release approval claimed. Review CI artifacts if actual jobs complete.

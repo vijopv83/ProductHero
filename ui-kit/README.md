@@ -47,3 +47,6 @@ The original 13 examples remain intact. See [runtime and scaffold](../prototype-
 
 ## Original palette library
 Open [palette gallery](site/palettes.html), or see [palette system](../references/palette-system.md) for ten original presets, 30 appearances, custom overrides and reproducible contrast checks. Existing workbench defaults remain unchanged. New scaffold includes the palette CSS and chooser. No external assets.
+
+## Stabilization checks
+Use [package verification](../references/package-verification.md) to compile and test. Build metadata now includes [exact input manifest](build-inputs.json), package lock and output hash. Both scaffold and workbench copy reject stale builds. Rebuild previous assets; no silent fallback on a mismatched ready marker.

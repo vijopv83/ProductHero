@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.9.2 — Stabilization (draft)
+- Add unified native package runner, non-deploying root CI, explicit evidence statuses and optional JSON report.
+- Share CSS build-input manifest and require lockfile/source provenance for reuse/scaffold; expand browser and graph CLI regression cases.
+- 124 prior capability contracts unchanged, one added. Full CI/browser/behavioral execution and approved baseline pending.
+
 ## v1.9.1 — Additional industry domains (draft)
 - Add DOM-17 through DOM-28 as native references, catalogue entries, usage examples and selective-loading scenarios. 28 primary domains, 76 total packs.
 - 112 prior capability contracts retained; 12 added, 124 total. No new dependencies or external skills. Runtime and behavioral execution pending.

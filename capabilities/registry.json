@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.1",
+  "version": "1.9.2",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2562,6 +2562,41 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-124"
+      }
+    },
+    {
+      "id": "CAP-125",
+      "module": "verify",
+      "name": "Unified package verification and CSS provenance",
+      "contract": "Execute scoped native package checks with actual command results and explicit failures, blockers and unrun scopes; verify compiled CSS against shared source/lockfile manifest for build, scaffold and reuse; test local synthetic runtime, workbench, palette and graph CLI behavior; no external AI skills, automatic release, weakened baseline or behavioral equivalence claim.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/verify_package.py",
+          "anchors": [
+            "class Runner",
+            "compiled CSS provenance",
+            "NOT RUN by this runner"
+          ]
+        },
+        {
+          "path": "ui-kit/build-inputs.json",
+          "anchors": [
+            "ui-kit/package-lock.json",
+            "ui-kit/site/palettes.html"
+          ]
+        },
+        {
+          "path": "references/package-verification.md",
+          "anchors": [
+            "One [CSS build manifest]",
+            "not an independently approved release baseline"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-125"
       }
     }
   ]

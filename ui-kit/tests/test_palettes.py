@@ -11,7 +11,6 @@ class PaletteBrowserTests(unittest.TestCase):
         catalogue=json.loads((ROOT/"palettes/catalog.json").read_text())["palettes"]
         with sync_playwright() as p:
             browser=p.chromium.launch()
-            self.addCleanup(browser.close)
             page=browser.new_page()
             errors=[]
             page.on("pageerror",lambda e:errors.append(str(e)))
@@ -46,4 +45,5 @@ class PaletteBrowserTests(unittest.TestCase):
             page.click("#action")
             self.assertIn("completed",page.locator("#feedback").inner_text())
             self.assertEqual([],errors)
+            browser.close()
 if __name__=="__main__": unittest.main()

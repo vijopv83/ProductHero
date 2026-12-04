@@ -25,12 +25,12 @@ class Runner:
         print(f"{status}: {name}",flush=True)
         if detail: print(detail,flush=True)
         return status=="PASSED"
-    def run(self,name,command,cwd=ROOT,env=None,timeout=240):
+    def run(self,name,command,cwd=ROOT,env=None,timeout=240,failure_status="FAILED"):
         command=[str(x) for x in command]
         try:
             result=subprocess.run(command,cwd=cwd,env=env,capture_output=True,text=True,errors="replace",timeout=timeout)
             output=result.stdout+result.stderr
-            return self.record(name,"PASSED" if result.returncode==0 else "FAILED",output[-120000:],command,result.returncode)
+            return self.record(name,"PASSED" if result.returncode==0 else failure_status,output[-120000:],command,result.returncode)
         except FileNotFoundError as exc:
             return self.record(name,"BLOCKED",str(exc),command)
         except subprocess.TimeoutExpired:
@@ -90,7 +90,7 @@ def browser(r,allow_fallback,build_ui):
     if css is None and not allow_fallback:
         r.record("browser suites","NOT RUN","Compile CSS or explicitly request --allow-fallback.")
         return
-    if not r.run("browser prerequisite",[sys.executable,"-c","from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); b.close(); p.stop()"],timeout=60):
+    if not r.run("browser prerequisite",[sys.executable,"-c","from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); b.close(); p.stop()"],timeout=60,failure_status="BLOCKED"):
         r.record("browser suites","NOT RUN","Install Playwright and Chromium or resolve launch failure.")
         return
     mode="daisyui" if css is not None else "native"

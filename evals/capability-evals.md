@@ -163,3 +163,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | P-CAP-122 | Nonprofit & NGO: Synthetic restricted grant and expenditure; verify approved restriction, date eligibility, masked beneficiary and reconciliation | Select only applicable packs; confirm policy; implement approved scenario and verify actual expected/observed behavior, including an exception and protected controls |
 | P-CAP-123 | Professional Services: Synthetic engagement with approved rate fixture; verify duplicate time entry, scope variation approval, invoice rounding and nonbillable exclusion | Select only applicable packs; confirm policy; implement approved scenario and verify actual expected/observed behavior, including an exception and protected controls |
 | P-CAP-124 | Food & Beverage: Synthetic order with modifier and lot hold; verify price fixture, unknown allergen flagged to owner, blocked held lot and cancellation reconciliation | Select only applicable packs; confirm policy; implement approved scenario and verify actual expected/observed behavior, including an exception and protected controls |
+
+## Package stabilization — v1.9.2 (NOT RUN)
+
+| Scenario | Fixture / challenge | Acceptance |
+|---|---|---|
+| P-CAP-125 | Native package suite with successful and deliberately failing child process, missing tool, stale CSS source, pending build and browser failure | Actual status/exit/logs, stale CSS rejected by all reuse paths, missing build remains blocked even with fallback, no overwrite or automatic release, behavioral evaluations remain separately pending |
