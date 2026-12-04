@@ -302,5 +302,94 @@
         "channel": "Project status report"
       }
     ]
+  },
+  "design": {
+    "schema": 1,
+    "status": "proposed",
+    "direction": "Task-first enterprise utility",
+    "rationale": "Synthetic independent review queue; prioritize status and next action.",
+    "density": "comfortable",
+    "font": "system-ui",
+    "themes": {
+      "light": {
+        "canvas": "#F3F5F9",
+        "panel": "#FFFFFF",
+        "ink": "#14243B",
+        "muted": "#526277",
+        "accent": "#173B69",
+        "on-accent": "#FFFFFF",
+        "focus": "#2459BB",
+        "danger": "#A62626",
+        "success": "#176647",
+        "line": "#C8D2DF"
+      },
+      "mono": {
+        "canvas": "#FFFFFF",
+        "panel": "#FFFFFF",
+        "ink": "#111111",
+        "muted": "#454545",
+        "accent": "#111111",
+        "on-accent": "#FFFFFF",
+        "focus": "#111111",
+        "danger": "#111111",
+        "success": "#111111",
+        "line": "#777777"
+      },
+      "dark": {
+        "canvas": "#101722",
+        "panel": "#1A2433",
+        "ink": "#F1F5F9",
+        "muted": "#B4C1D0",
+        "accent": "#A8C6FF",
+        "on-accent": "#14243B",
+        "focus": "#A8C6FF",
+        "danger": "#FFB4B4",
+        "success": "#83DDB4",
+        "line": "#596A80"
+      }
+    },
+    "components": [
+      {
+        "id": "CMP-001",
+        "name": "Request review card",
+        "anatomy": "Status, amount, owner, decision actions and reason.",
+        "keyboard": "Tab to actions; Enter activates enabled control.",
+        "behavior": "Show only authorized actions; server rechecks permission.",
+        "responsive": "Stack details and actions on narrow screens.",
+        "states": [
+          "default",
+          "loading",
+          "empty",
+          "error",
+          "disabled",
+          "read-only",
+          "permission-denied",
+          "success"
+        ]
+      }
+    ],
+    "screens": [
+      {
+        "id": "UI-001",
+        "persona": "Maker or reviewer",
+        "primary_action": "Submit or review request",
+        "layout": "Request list plus selected record detail",
+        "mobile": "Stack list and detail vertically",
+        "keyboard": "Logical tab order and visible focus",
+        "components": [
+          "CMP-001"
+        ],
+        "states": {
+          "default": "Show queue",
+          "loading": "Busy indicator",
+          "empty": "No requests",
+          "error": "Explain retry",
+          "disabled": "Unavailable action with reason",
+          "read-only": "View immutable record",
+          "permission-denied": "No authorized action",
+          "success": "Confirm state change"
+        }
+      }
+    ]
   }
 }
