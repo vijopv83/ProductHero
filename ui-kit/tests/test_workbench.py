@@ -63,21 +63,24 @@ class WorkbenchTests(unittest.TestCase):
         self.page.fill("#event-note","Illustrative review")
         self.page.click("#dismiss")
         self.assertEqual("False positive",self.page.locator("#event-state").inner_text())
-    def test_dialog_cancel_and_escape(self):
+    def check_cancel(self, method):
         p=self.page
-        for method in ("button","escape"):
-            with self.subTest(method=method):
-                p.fill("[name=reference]","REQ-010")
-                p.fill("[name=description]","Not confirmed")
-                p.click("#example-form button")
-                expect(p.locator("#confirm")).to_be_visible()
-                if method=="button":
-                    p.locator("#confirm button[value=cancel]").click()
-                else:
-                    p.keyboard.press("Escape")
-                expect(p.locator("#confirm")).not_to_be_visible()
-                expect(p.locator("#form-result")).to_have_text("Draft not confirmed.")
-                expect(p.locator("[name=reference]")).to_have_value("REQ-010")
+        expect(p.locator("#form-result")).to_have_text("")
+        p.fill("[name=reference]","REQ-010")
+        p.fill("[name=description]","Not confirmed")
+        p.click("#example-form button")
+        expect(p.locator("#confirm")).to_be_visible()
+        if method=="button":
+            p.locator("#confirm button[value=cancel]").click()
+        else:
+            p.keyboard.press("Escape")
+        expect(p.locator("#confirm")).not_to_be_visible()
+        expect(p.locator("#form-result")).to_have_text("Draft not confirmed.")
+        expect(p.locator("[name=reference]")).to_have_value("REQ-010")
+    def test_dialog_cancel_button(self):
+        self.check_cancel("button")
+    def test_dialog_escape(self):
+        self.check_cancel("escape")
     def test_narrow_viewport(self):
         self.page.set_viewport_size({"width":360,"height":800})
         self.assertLessEqual(self.page.evaluate("document.documentElement.scrollWidth"),360)

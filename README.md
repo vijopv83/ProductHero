@@ -20,7 +20,7 @@ One standalone AI skill for product owners, business analysts, designers, develo
 | Documentation & transfer | Relevant BRD/PRD/SRS, workflow/role/state maps, test cases, RTM, walkthrough, canonical handoff and release approval | /walkthrough, /handoff, /release; [output contract](references/output-contract.md) |
 | Learning & maintainability | Teaching, plain-language explanation, agent-readable instruction quality, selective context and capability-preservation gate | /teach, /wait-what, /writing-for-agents; [preservation](references/capability-preservation.md) |
 
-**What is actually included:** instructions, domain guidance, templates, runnable example code, local scripts and authored tests. Domain packs and design directions are not prebuilt applications or validated universal policies. Full browser/behavioral validation and local daisyUI compilation are outstanding; see [current verification status](#current-verification-status).
+**What is actually included:** instructions, domain guidance, templates, runnable example code, local scripts and authored tests. Domain packs and design directions are not prebuilt applications or validated universal policies. First CI compilation and native core tests passed; one browser assertion was corrected and awaits rerun, behavioral validation remains outstanding; see [current verification status](#current-verification-status).
 
 ## Contents
 
@@ -861,9 +861,9 @@ Run from the skill root unless noted. All local scripts are native ProductHero u
 |---|---|
 | Domain catalogue | 76 registered packs, all previous catalogue entries preserved in the domain expansion |
 | Capability inventory | 125 registered contracts, all active evaluation records NOT RUN |
-| Palette contrast | 1,320/1,320 declared opaque semantic token checks passed in JavaScript isolate; browser conformance not established |
-| Core prototype runtime | 10 checks passed in JavaScript isolate with assertion shim; native/browser execution pending |
-| Project intelligence | 15 core assertions passed in JavaScript isolate with path/assertion shims; CLI filesystem/browser behavior pending |
+| Palette contrast | 1,320/1,320 declared opaque token checks passed in native Node and computed browser CSS across 30 variants; rendered component conformance not established |
+| Core prototype runtime | 10 native core tests and 2 scaffold browser tests passed in first CI run |
+| Project intelligence | 15 native core assertions and CLI filesystem suite passed in first CI run; explorer browser verification pending |
 | Native Python and Node suites | First v1.9.2 CI run: 51 package tests, 15 commercial tests, 10 runtime tests, 15 graph assertions and native CLI checks passed |
 | Local daisyUI build and lockfile | First CI build passed; 38,801-byte compiled CSS and lockfile available in run artifacts, not yet committed; local fallback remains |
 | Actual product workflows, browser accessibility, performance and time/context savings | Not established by package/source checks |
