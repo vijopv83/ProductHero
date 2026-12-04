@@ -40,6 +40,12 @@ for command, filename in workflow_files.items():
     require(f"/{command}" in skill, f"Master router does not reference /{command}")
 
 required_artifacts = [
+    "scripts/prototype_policy.py",
+    "tests/test_prototype_policy.py",
+    "references/prototype-build-policy.md",
+    "examples/aurelia-studio/prototype-policy.json",
+    "templates/domain-components/README.md",
+    "templates/domain-components/commerce.html",
     "scripts/design_artifacts.py",
     "references/design-artifacts.md",
     "references/actual-application-engineering.md",

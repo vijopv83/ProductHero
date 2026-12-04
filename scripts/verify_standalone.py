@@ -59,6 +59,9 @@ def verify(out,plan,report_path):
         steps=c.get("steps",[])
         if not c.get("observe") or not any(s["action"].startswith("expect_") for s in steps) or not any(s["action"] in ("click","fill","select","press","download") for s in steps):
             raise ValueError("Each case needs interaction, expected assertion and observation")
+    policy=plan.get("policy")
+    if policy:
+        from prototype_policy import inspect_classes,finish,aggregate
     result={"status":"BLOCKED","build_sha256":build["standalone_sha256"],"cases":[],"limitations":"Chromium; selected interactions and observations only, not universal functional or security proof."}
     try:
         with sync_playwright() as p, serve(out/"modular") as url:
@@ -91,6 +94,15 @@ def verify(out,plan,report_path):
                             page.add_init_script("window.phCspViolations=[];document.addEventListener('securitypolicyviolation',e=>window.phCspViolations.push(e.violatedDirective+': '+e.blockedURI));")
                             page.goto(target,wait_until="load")
                             expect(page.locator("html")).to_have_attribute("data-library","daisyui")
+                            if policy:
+                                info["class_checks"]=[]
+                            def check_classes():
+                                if policy:
+                                    evidence=inspect_classes(page,policy,lane,build.get("compiled_path","assets/daisyui.css"))
+                                    info["class_checks"].append(evidence)
+                                    if evidence["missing"] or evidence["missing_compiled_daisy"] or evidence["unreadable_stylesheets"]:
+                                        raise AssertionError("Missing or unreadable CSS selectors: "+str(evidence))
+                            check_classes()
                             for step in case["steps"]:
                                 if step["action"]=="download":
                                     with page.expect_download() as pending:
@@ -110,8 +122,14 @@ def verify(out,plan,report_path):
                                         raise AssertionError("Image failed to decode")
                                 else:
                                     run_steps(page,[step])
+                                if policy and step["action"]=="select" and step.get("selector")==policy["theme_control"]:
+                                    expect(page.locator("html")).to_have_attribute("data-theme",step["value"])
+                                check_classes()
+                            if policy and not case.get("theme_switch"):
+                                expect(page.locator("html")).to_have_attribute("data-theme",case["policy_theme"])
                             info["settled_finite_animations"]=settle_visual_state(page)
                             info["observations"]=snapshot(page,case["observe"])
+                            if policy: info["policy_observation"]=finish(page,policy,case)
                             info["csp_violations"]=page.evaluate("window.phCspViolations")
                             if page.evaluate("document.documentElement.scrollWidth")>case.get("viewport",{"width":1280})["width"]:
                                 raise AssertionError("Horizontal overflow")
@@ -129,6 +147,9 @@ def verify(out,plan,report_path):
                     if row["status"]!="PASSED": print(json.dumps(row,indent=2),flush=True)
                 result["browser"]=browser.version
                 result["status"]="PASSED" if all(c["status"]=="PASSED" for c in result["cases"]) else "FAILED"
+                if policy:
+                    result["policy"]=aggregate(result,policy)
+                    if result["policy"]["status"]!="PASSED":result["status"]="FAILED"
             finally: browser.close()
     except Exception as exc:
         result["status"]="BLOCKED";result["exception"]=repr(exc)

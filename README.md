@@ -272,7 +272,7 @@ Use licensed assets; don't claim a font is embedded unless it is.
 >
 > **ProductHero:** Yes. Should the demo include only customer shopping, or also stock, order fulfilment and refund handling by staff?
 
-Build the approved interactive static HTML scope, normally using compiled daisyUI, Tailwind CSS and vanilla JavaScript for new prototypes. Preserve the existing approved stack when extending an application.
+Build the approved interactive static HTML scope, using mandatory locally compiled daisyUI, Tailwind CSS and vanilla JavaScript for new prototypes unless the owner explicitly approves another stack. Preserve the existing approved stack when extending an application.
 
 Example walkthrough, using fictional products and in-memory or approved synthetic local data:
 
@@ -540,6 +540,10 @@ python app.py --db /tmp/ph-story.sqlite --port 8765
 
 Open http://127.0.0.1:8765. Use the random credentials printed locally and separate browser profiles for maker/reviewer. Do not expose this example outside localhost. See the [reference walkthrough](examples/review-journey/README.md) for exact scope and limitations.
 
+## New prototype build policy
+
+New HTML prototypes use locally compiled daisyUI by default and as an acceptance requirement unless explicitly overridden by the owner. The strict gate checks actual pinned target compilation, missing observed CSS classes, local/offline parity, state and function across three themes, rendered identity and comparable components. It does not prove unexecuted dynamic states or replace human design/accessibility review. Preserve existing approved stacks. See [build policy and example](references/prototype-build-policy.md) and [domain component templates](templates/domain-components/README.md).
+
 ## Choose your delivery mode
 
 Modes select the derived artifact scope; they do not independently authorize implementation, deployment or edits.
@@ -589,7 +593,7 @@ regenerate affected artifacts and execute protected regression.
 
 ## One skill, many product disciplines
 
-ProductHero contains **135 capability contracts**, **76 selectable guidance packs** (28 industries, 12 BFSI overlays, 20 Fund Administration overlays, 16 business modules), 19 specialist responsibility contracts, four design modes, 18 design directions, ten palettes and six on-demand lifecycle modules. These are guidance contracts and local tools, not separate autonomous agents or completed products.
+ProductHero contains **136 capability contracts**, **76 selectable guidance packs** (28 industries, 12 BFSI overlays, 20 Fund Administration overlays, 16 business modules), 19 specialist responsibility contracts, four design modes, 18 design directions, ten palettes and six on-demand lifecycle modules. These are guidance contracts and local tools, not separate autonomous agents or completed products.
 
 | Discipline | Explore |
 |---|---|
@@ -617,7 +621,7 @@ The integrated implementation tested in [CI run 47446179235](https://github.com/
 | Canonical artifact consistency | 48 files verified |
 | DOCX / XLSX / PDF / PPTX | 4/4 generated and reopened |
 | Capability-to-cookbook structural mapping | 135/135 |
-| Independent behavioral evaluations | 0/135 recorded; not independently accepted |
+| Independent behavioral evaluations | 0/136 recorded; not independently accepted |
 
 At review time the endurance job was still in progress; see the linked run for its current status. These tests are bounded synthetic evidence, not a production-readiness claim, complete security verification, full accessibility acceptance or proof that an agent follows every instruction. A production pilot, actual environment-specific acceptance and independent behavioral evaluation remain separate. Review [VALIDATION.md](VALIDATION.md), [registry](capabilities/registry.json) and [review records](capabilities/review.json).
 

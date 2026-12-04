@@ -31,3 +31,5 @@ Single index.html; local stylesheets in declared order (no @import); classic scr
 ## Pages-ready package
 
 Append --pages --confirm-public-synthetic only after explicit owner approval of synthetic public content. Creates pages.zip with standalone index.html, .nojekyll and notices. Inspect contents, verify parity, then separately authorize actual deployment. No automatic publication, Git writes or secrets. Users can extract into an approved Pages source or upload via their own reviewed workflow. Never deploy a private prototype by default.
+
+For new product acceptance use the [strict build policy](prototype-build-policy.md). The standalone builder and original parity verifier remain low-level tools for legacy and diagnostic fixtures; a build report alone does not satisfy new-prototype acceptance.

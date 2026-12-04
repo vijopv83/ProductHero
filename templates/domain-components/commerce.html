@@ -1,0 +1,22 @@
+<!-- Reusable structural commerce patterns. Insert into reviewed local HTML, then wire real mock state and tests. -->
+<template id="ph-commerce-product">
+  <article class="card" data-component="commerce-product">
+    <h3 data-field="name"></h3>
+    <p data-field="availability"></p>
+    <p data-field="price"></p>
+    <button type="button" class="btn" data-action="add" disabled>Add to bag</button>
+  </article>
+</template>
+<template id="ph-commerce-cart-line">
+  <div data-component="commerce-cart-line">
+    <span data-field="name"></span><span data-field="quantity"></span><span data-field="total"></span>
+    <button type="button" class="btn" data-action="decrease" disabled>Decrease quantity</button>
+    <button type="button" class="btn" data-action="increase" disabled>Increase quantity</button>
+  </div>
+</template>
+<template id="ph-commerce-order">
+  <article class="card" data-component="commerce-order">
+    <h3 data-field="order"></h3><p data-field="status"></p><p data-field="amount"></p>
+    <button type="button" class="btn" data-action="transition" disabled>Advance order</button>
+  </article>
+</template>

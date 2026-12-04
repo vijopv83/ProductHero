@@ -1,0 +1,318 @@
+{
+  "cases": [
+    {
+      "id": "TC-001-002-filter-detail",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "observe": [
+        "#products",
+        "#detail-name",
+        "#detail-stock",
+        "#stock-count"
+      ],
+      "steps": [
+        {
+          "action": "select",
+          "selector": "#category",
+          "value": "Pendants"
+        },
+        {
+          "action": "expect_count",
+          "selector": "#products article",
+          "value": 2
+        },
+        {
+          "action": "click",
+          "selector": "#view-AU-P02"
+        },
+        {
+          "action": "expect_disabled",
+          "selector": "#detail-add"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#detail-stock",
+          "value": "Sold out"
+        }
+      ]
+    },
+    {
+      "id": "TC-003-005-cart-payment",
+      "observe": [
+        "#total",
+        "#my-orders",
+        "#message",
+        "#products"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "click",
+          "selector": "#plus-AU-E01"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹4,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#payment",
+          "value": "failure"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Simulated payment failed"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹4,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#payment",
+          "value": "success"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹0.00"
+        }
+      ]
+    },
+    {
+      "id": "TC-006-007-staff-refund",
+      "observe": [
+        "#staff-orders",
+        "#order-count",
+        "#sales",
+        "#units"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-P01"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "select",
+          "selector": "#role",
+          "value": "staff"
+        },
+        {
+          "action": "expect_visible",
+          "selector": "#staff"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Packed"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Shipped"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Delivered"
+        },
+        {
+          "action": "click",
+          "selector": "#order-1-Refunded"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#sales",
+          "value": "₹0.00"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#order-count",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "id": "UX-theme-reset",
+      "observe": [
+        "html",
+        "#total",
+        "#stock-count",
+        "#message"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "select",
+          "selector": "#theme",
+          "value": "light"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹2,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#theme",
+          "value": "dark"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹2,000.00"
+        },
+        {
+          "action": "select",
+          "selector": "#theme",
+          "value": "mono"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹2,000.00"
+        },
+        {
+          "action": "click",
+          "selector": "#reset"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Demo reset"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#total",
+          "value": "₹0.00"
+        }
+      ],
+      "theme_switch": true
+    },
+    {
+      "id": "UX-staff-component",
+      "observe": [
+        "#staff-orders",
+        "#order-count"
+      ],
+      "steps": [
+        {
+          "action": "click",
+          "selector": "#add-AU-E01"
+        },
+        {
+          "action": "click",
+          "selector": "#checkout"
+        },
+        {
+          "action": "expect_text",
+          "selector": "#message",
+          "value": "Order #1 confirmed"
+        },
+        {
+          "action": "select",
+          "selector": "#role",
+          "value": "staff"
+        },
+        {
+          "action": "expect_visible",
+          "selector": "#order-1-Packed"
+        }
+      ]
+    }
+  ],
+  "policy": {
+    "schema": 1,
+    "identity": {
+      "product": "Aurelia Studio",
+      "audience": "Jewellery customers and staff",
+      "direction": "Warm editorial storefront and operational workbench",
+      "rationale": "Restrained palette and readable task controls",
+      "design_reference": "examples/aurelia-studio/product.json design object",
+      "approval_status": "proposed",
+      "tokens": {
+        "canvas": "#F8F5EF",
+        "ink": "#292522",
+        "accent": "#6E4D24",
+        "font": "system-ui"
+      },
+      "computed": {
+        "light": {
+          "canvas": "rgb(248, 245, 239)",
+          "ink": "rgb(41, 37, 34)",
+          "font": "system-ui, sans-serif"
+        },
+        "dark": {
+          "canvas": "rgb(23, 21, 19)",
+          "ink": "rgb(247, 239, 228)",
+          "font": "system-ui, sans-serif"
+        },
+        "mono": {
+          "canvas": "rgb(255, 255, 255)",
+          "ink": "rgb(17, 17, 17)",
+          "font": "system-ui, sans-serif"
+        }
+      }
+    },
+    "theme_control": "#theme",
+    "daisy_classes": [
+      "btn",
+      "input",
+      "select",
+      "card"
+    ],
+    "dynamic_classes": [
+      "rowline",
+      "product",
+      "art",
+      "btn",
+      "card"
+    ],
+    "nonstyling_hooks": {},
+    "consistency_groups": [
+      {
+        "id": "common-button",
+        "selectors": {
+          "TC-003-005-cart-payment": "#products button:not([disabled])",
+          "UX-staff-component": "#order-1-Packed"
+        },
+        "properties": [
+          "fontFamily",
+          "fontSize",
+          "borderRadius",
+          "borderTopWidth"
+        ]
+      }
+    ]
+  }
+}

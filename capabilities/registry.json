@@ -2952,6 +2952,42 @@
         "path": "evals/capability-evals.md",
         "id": "P-CAP-135"
       }
+    },
+    {
+      "id": "CAP-136",
+      "module": "build",
+      "name": "Mandatory daisyUI and strict prototype acceptance",
+      "contract": "Require pinned local daisyUI compilation for new static HTML unless explicitly owner-overridden; preserve existing approved stacks. Block missing compilation and silent fallback. Verify target hashes, observed and declared class selector coverage, HTTP/offline parity, explicit design identity and rendered token values, same functional cases across light/dark/mono and state-preserving switching, declared equivalent component styles across cases, and domain component reuse. Report unexecuted states, CSS applicability, alternative stack and human accessibility limits separately.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/prototype-build-policy.md",
+          "anchors": [
+            "Mandatory prototype build policy",
+            "## Native acceptance gate",
+            "## Class coverage and visual identity",
+            "## Reuse domain components"
+          ]
+        },
+        {
+          "path": "scripts/prototype_policy.py",
+          "anchors": [
+            "def validate",
+            "def inspect_classes",
+            "def aggregate"
+          ]
+        },
+        {
+          "path": "templates/domain-components/README.md",
+          "anchors": [
+            "Domain component templates"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-136"
+      }
     }
   ]
 }

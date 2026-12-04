@@ -1083,6 +1083,14 @@
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
+    },
+    {
+      "id": "CAP-136",
+      "disposition": "added",
+      "rationale": "Native build policy and selected browser acceptance; independent behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
     }
   ]
 }
