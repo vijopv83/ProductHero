@@ -31,6 +31,9 @@ class PlanningTests(unittest.TestCase):
         p=plan(self.doc)
         self.assertEqual(p["actual_hours_reported"],5)
         self.assertEqual(p["actuals_reported"],1)
+        tracking={r["task"]:r for r in p["actual_tracking"]}
+        self.assertEqual(tracking["TASK-001"]["actual_hours_minus_total_plan"],-11)
+        self.assertIsNone(tracking["TASK-002"]["actual_hours"])
     def test_reforecast(self):
         d=copy.deepcopy(self.doc);d["version"]="1.0.1";d["planning"]["tasks"][0]["hours"]=24
         p=compare_plans(self.doc,d)

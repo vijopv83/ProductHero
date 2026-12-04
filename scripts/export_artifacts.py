@@ -46,8 +46,10 @@ def export(source,out,formats):
                     ws=wb.create_sheet(name[:31]);cols=list(dict.fromkeys(k for row in rows for k in row)) or ["id"]
                     ws.append(cols)
                     for row in rows:
-                        ws.append([json.dumps(row.get(k),ensure_ascii=False) if isinstance(row.get(k),(list,dict)) else str(row.get(k,"")) for k in cols])
-                        for cell in ws[ws.max_row]:cell.data_type="s"
+                        values=[row.get(k,"") for k in cols]
+                        ws.append([v if type(v) in (int,float,bool) or v is None else json.dumps(v,ensure_ascii=False) if isinstance(v,(list,dict)) else str(v) for v in values])
+                        for cell in ws[ws.max_row]:
+                            if isinstance(cell.value,str):cell.data_type="s"
                     for cell in ws[1]:cell.font=Font(bold=True,color="FFFFFF");cell.fill=PatternFill("solid",fgColor="173B69")
                     ws.freeze_panes="A2";ws.auto_filter.ref=ws.dimensions
                     for i,col in enumerate(cols,1):
@@ -55,7 +57,12 @@ def export(source,out,formats):
                     for row in ws.iter_rows(min_row=2):
                         for cell in row:cell.alignment=Alignment(vertical="top",wrap_text=True)
                 target=out/"product-register.xlsx";wb.save(target);check=load_workbook(target,read_only=True)
-                require("traceability" in check.sheetnames,"XLSX readback failed");check.close()
+                require("traceability" in check.sheetnames,"XLSX readback failed")
+                if "project-plan.json" in files:
+                    require("plan_schedule" in check.sheetnames and "plan_budget" in check.sheetnames,"Planning workbook sheets missing")
+                    sheet=check["plan_budget"]; cols=[c.value for c in next(sheet.iter_rows())]
+                    require(sum(row[cols.index("cost_minor")].value for row in sheet.iter_rows(min_row=2))==plan["budget_minor"],"Planning budget readback mismatch")
+                check.close()
             elif fmt=="pdf":
                 from reportlab.lib.pagesizes import A4
                 from reportlab.lib.styles import getSampleStyleSheet
