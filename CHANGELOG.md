@@ -2,7 +2,7 @@
 
 ## v1.6.1 — Capability preservation (draft)
 - Restore on-demand specialist contracts, intelligent routing, design intelligence/engineering/governance, management coaching and continuous improvement; automatic agent-document review when applicable.
-- Add 43-capability registry, reconstructed historical inventory, per-version disposition register, local structure/release-record gate, 12 deterministic gate tests and 43 proposed behavior scenarios. Prior baseline and retirement authority remain outside candidate control.
+- Add 43-capability registry, reconstructed historical inventory, per-version disposition register, local structure/release-record gate, 13 deterministic gate tests and 43 proposed behavior scenarios. Prior baseline and retirement authority remain outside candidate control.
 - Preserve six modules, static HTML objective, UI kit, domain packs, calculators and existing tests. No external skill calls. Validation pending.
 
 ## v1.6.0 — Reusable UI foundation (draft)

@@ -19,3 +19,5 @@ Source-level inspection of registry: 13 component selectors present, 33 unique H
 ## Capability preservation candidate
 
 Master now 6112 bytes. Restored on-demand methods and added 43 capability IDs, 42 reconstructed prior obligations and one new gate. Historical inventory is reconstructed from reviewed v1.4.1 and v1.6.0, not an approved historical registry. All behavioral evaluation evidence is NOT RUN. Source-level checking alone does not establish equivalent agent behavior. Full local Git checkout remains blocked by DNS; do not claim package/browser/behavioral execution. See capabilities/ and references/capability-preservation.md.
+
+Bootstrap approval must reference the exact reconstructed inventory SHA-256. No approval or behavioral evidence has been supplied. The draft is not release-ready.

@@ -71,6 +71,16 @@ class CapabilityGateTests(unittest.TestCase):
         self.assertTrue(any("stale" in x for x in self.check(release=True,fingerprint="b"*64)))
         row["fingerprint"]="b"*64
         self.assertEqual([], self.check(release=True,fingerprint="b"*64))
+    def test_bootstrap_approval_bound_to_inventory_digest(self):
+        approval={"schema":1,"baseline_ref":"a"*40,"candidate_version":"2.0.0",
+                  "bootstrap_approved":True,"owner":"fixture owner","approval_ref":"fixture decision",
+                  "bootstrap_sha256":"c"*64}
+        errors=self.check(release=True,fingerprint="b"*64,approvals=approval,
+                          bootstrap=True,bootstrap_digest="d"*64)
+        self.assertTrue(any("exact SHA-256" in x for x in errors))
+        errors=self.check(release=True,fingerprint="b"*64,approvals=approval,
+                          bootstrap=True,bootstrap_digest="c"*64)
+        self.assertFalse(any("Bootstrap inventory" in x for x in errors))
     def test_path_traversal_rejected(self):
         self.registry["capabilities"][0]["sources"][0]["path"]="../source.md"
         self.assertTrue(any("Unsafe path" in x for x in self.check()))

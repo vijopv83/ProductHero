@@ -68,7 +68,7 @@ def package_fingerprint(root):
     return h.hexdigest()
 
 def check(root, registry, review, baseline=None, release=False,
-          fingerprint=None, approvals=None, bootstrap=False):
+          fingerprint=None, approvals=None, bootstrap=False, bootstrap_digest=None):
     errors = []
     def need(condition, message):
         if not condition:
@@ -99,8 +99,10 @@ def check(root, registry, review, baseline=None, release=False,
         approved = indexed(approvals.get("retirements", []), "retirement approvals")
     if release and bootstrap:
         need(approvals is not None and approvals.get("bootstrap_approved") is True
-             and nonempty(approvals.get("owner")) and nonempty(approvals.get("approval_ref")),
-             "Bootstrap inventory needs external owner approval")
+             and nonempty(approvals.get("owner")) and nonempty(approvals.get("approval_ref"))
+             and isinstance(bootstrap_digest, str) and DIGEST.fullmatch(bootstrap_digest)
+             and approvals.get("bootstrap_sha256") == bootstrap_digest,
+             "Bootstrap inventory needs external owner approval bound to its exact SHA-256")
     for cid, cap in caps.items():
         row = rows.get(cid, {})
         old = previous.get(cid) if previous is not None else None
@@ -189,11 +191,13 @@ def main(argv=None):
             return 0
         registry, review = read_json(ROOT / REG), read_json(ROOT / REV)
         baseline = None
+        bootstrap_digest = None
         if args.bootstrap:
             if registry.get("version") != "1.6.1" or review.get("baseline_ref") != BOOT_REF:
                 raise ValueError("Bootstrap is limited to the initial v1.6.1 historical inventory")
             baseline = read_json(ROOT / BOOT)
-            print("BOOTSTRAP: reconstructed historical inventory; owner review required")
+            bootstrap_digest = hashlib.sha256((ROOT / BOOT).read_bytes()).hexdigest()
+            print("BOOTSTRAP: reconstructed historical inventory; owner review required; SHA-256:", bootstrap_digest)
         elif args.base_ref:
             if not SHA.fullmatch(args.base_ref):
                 raise ValueError("Use reviewer-selected full prior commit SHA")
@@ -209,9 +213,9 @@ def main(argv=None):
             if path.is_relative_to(ROOT.resolve()):
                 raise ValueError("Approval record must be outside candidate repository")
             approvals = read_json(path)
-        # Always compare pending results before computing Git fingerprint for release.
+        # Release evidence is bound to the current tracked package content.
         fp = package_fingerprint(ROOT) if args.release else None
-        errors = check(ROOT, registry, review, baseline, args.release, fp, approvals, args.bootstrap)
+        errors = check(ROOT, registry, review, baseline, args.release, fp, approvals, args.bootstrap, bootstrap_digest)
         print("Disposition:", dict(Counter(x.get("disposition") for x in review["records"])))
         print("Evidence:", dict(Counter(x.get("result") for x in review["records"])))
         if errors:
