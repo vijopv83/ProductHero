@@ -19,6 +19,7 @@ ProductHero helps product owners, product managers, business analysts, designers
 | UX improvement | Heuristic critique, technical UI audit, accessibility, responsive behavior, hardening, copy and performance |
 | Prototyping | Interactive static HTML, Tailwind CSS and vanilla JavaScript with synthetic data, simulated roles and resettable scenarios |
 | Existing application changes | Baseline protection, scoped implementation, change impact and regression evidence |
+| Engineering discipline | Explicit assumptions, minimal scoped diffs, test-first behavior, debugging, two-pass review and fresh verification |
 | Quality engineering | Manual and executable test cases, traceability, role/negative/boundary tests, visual review and release gates |
 | Walkthroughs and handoff | Audience-specific demonstrations, UAT scenarios, developer/tester handoff and release evidence |
 | Learning | Cited learning paths, practice exercises, decision coaching and plain-language explanations |
@@ -47,7 +48,7 @@ mkdir -p ~/.agents/skills
 git clone https://github.com/vijopv83/ProductHero.git ~/.agents/skills/producthero
 ```
 
-The standalone v1.4.0 candidate is currently in the [draft pull request](https://github.com/vijopv83/ProductHero/pull/3). Until it is merged, use this command **instead** if you specifically want to evaluate that candidate:
+The standalone v1.4.1 candidate is currently in the [draft pull request](https://github.com/vijopv83/ProductHero/pull/3). Until it is merged, use this command **instead** if you specifically want to evaluate that candidate:
 
 ```bash
 git clone --branch feature/taste-skill-integration \
@@ -55,7 +56,7 @@ git clone --branch feature/taste-skill-integration \
   ~/.agents/skills/producthero
 ```
 
-The commands assume the destination does not exist. If it already exists, inspect its Git status and branch before updating; do not delete local changes or unrelated skills. The default branch may contain an earlier version. Check `VERSION` and confirm that `SKILL.md` declares `name: producthero` for v1.4.0.
+The commands assume the destination does not exist. If it already exists, inspect its Git status and branch before updating; do not delete local changes or unrelated skills. The default branch may contain an earlier version. Check `VERSION` and confirm that `SKILL.md` declares `name: producthero` for v1.4.1.
 
 Open your **actual product repository** in Codex, not the ProductHero skill repository. Start a new session if the skill is not discovered. In the Codex prompt, enter:
 
@@ -78,7 +79,7 @@ mkdir -p .agents/skills
 git clone https://github.com/vijopv83/ProductHero.git .agents/skills/producthero
 ```
 
-For the v1.4.0 draft, add `--branch feature/taste-skill-integration` to the clone command. If distributing the skill inside a team repository, agree on how to pin and track its files; a nested Git clone is not automatically a committed copy of those files. Keep one active copy of ProductHero per scope and avoid ambiguous versions. Do not overwrite the product repository's own `AGENTS.md`.
+For the v1.4.1 draft, add `--branch feature/taste-skill-integration` to the clone command. If distributing the skill inside a team repository, agree on how to pin and track its files; a nested Git clone is not automatically a committed copy of those files. Keep one active copy of ProductHero per scope and avoid ambiguous versions. Do not overwrite the product repository's own `AGENTS.md`.
 
 ### ChatGPT Projects
 
@@ -198,6 +199,10 @@ Native design aliases are described in [the native design studio](references/nat
 | Prompt alias | What to ask for / what you get |
 |---|---|
 | `/simulate` | Synthetic persona and role-based task scenarios; distinguish simulation from real user research. |
+| `/debug` | Reproduce, classify failures and test root-cause hypotheses. |
+| `/tdd` | Observe valid Red, implement minimal Green and rerun regression. |
+| `/code-review` | Read-only specification compliance and engineering quality review. |
+| `/verify` | Fresh checks of exact candidate; report evidence and blockers. |
 | `/test` | Relevant prior/new, positive, negative, role, boundary, theme and browser tests with actual results. |
 | `/audit` | Evaluate product requirements, business controls, traceability and release evidence. |
 | `/walkthrough` | Client, developer, tester, trainer or manager demonstration with scenarios and reset. |
@@ -337,6 +342,21 @@ to obtain a green result. List pending UAT and approval gates.
 ```
 
 For client demonstrations use `/walkthrough`; for a new session or team handover use `/handoff`. Publication is a separate explicitly approved action.
+
+### H. Diagnose and implement a change safely
+
+```text
+Use ProductHero /debug and /tdd.
+Reproduce the reported issue against the current baseline.
+Separate application, harness and environment failures.
+State root-cause evidence and approved scope. Write a regression test,
+observe the expected failure, implement the smallest fix, then rerun
+the test and impacted protected tests. Use /code-review and /verify.
+Do not edit unrelated code or claim completion without fresh evidence.
+No external skill calls.
+```
+
+For material work use [native engineering](references/native-engineering.md), [implementation plan](templates/engineering/implementation-plan.md) and [execution ledger](templates/engineering/execution-ledger.md). Keep trivial edits proportionate. Financial and permission controls remain mandatory.
 
 ## 5. Native design studio
 

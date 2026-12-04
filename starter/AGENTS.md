@@ -30,3 +30,7 @@ Update `spec/project.json` and regenerate docs with the Product Prototype OS doc
 - Use targeted questionnaires when answers belong to a client/domain expert; never guess those answers.
 - Use `GLOSSARY.md` and ADRs as canonical project language/decision records.
 - Create a handoff only when work must move to another context/person/repository; redact secrets and link canonical docs.
+
+## Native engineering discipline
+
+Read ProductHero's `references/native-engineering.md` from the installed skill for behavioral changes, debugging and review. State assumptions, protect user edits, use minimum scoped implementation, observe valid Red/Green and rerun affected protected tests. A harness failure is not Red. Separate spec compliance from code quality; label self-review. Record fresh evidence and blockers. No external skill calls or automatic integration/deployment.

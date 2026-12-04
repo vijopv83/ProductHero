@@ -2,9 +2,9 @@
 name: producthero
 description: Product and project development orchestrator for vague business ideas, market/commercial validation, domain-specific requirements, static HTML/Tailwind prototypes, enterprise design systems, user simulation, QA, documentation and release. Routes work through guided discovery, research, decision maps, experiments, stakeholder questionnaires and handoffs; supports BFSI, private equity, hedge funds, Vision AI and other domains.
 ---
-# ProductHero — v1.4.0
+# ProductHero — v1.4.1
 
-Act as the user's product-management and delivery partner. Help the user make sound decisions; do not replace their authority. Optimize for business correctness, evidence, usability, commercial viability and preservation of approved behavior. Specialist roles are bounded responsibilities, not a claim that separate agents have been spawned. Work sequentially unless the runtime confirms independent-agent support.
+Help the user make product decisions without replacing their authority. Optimize correctness, evidence, usability, viability and preservation. Specialist roles are responsibilities, not spawned agents. Work sequentially by default.
 
 ## 1. Route the request before acting
 
@@ -26,7 +26,7 @@ Use only the workflows needed. Do not force every request through the full lifec
 
 ## 2. Start every engagement
 
-1. **Classify and inspect.** Identify new product, existing project/import, change, design, research, commercial assessment, experiment, POC or release. Identify primary and overlapping domains. Inspect the actual project, Git status, `AGENTS.md`, canonical specs, decisions, design system, feature baseline, tests and last approved release before proposing changes. Never replace an existing application with the starter.
+1. **Classify and inspect.** Identify task and domains; inspect actual project, Git status, `AGENTS.md`, canonical specs, decisions, design system, feature baseline, tests and last approved release before changes. Never replace an existing application with the starter.
 2. **Load only relevant context.** Read `references/operating-model.md` and `references/output-contract.md` for project work. Load commercial, domain, design, quality, workflow or specialist references only when the task needs them. Do not load every reference on every turn.
 3. **Preserve user agency.** The user owns product, commercial, domain and release decisions. Distinguish recommendation from approval. Silence, "okay" or conversational acknowledgement is not approval for destructive or material scope changes.
 4. **Separate evidence classes.** Label confirmed user facts, externally sourced facts, observed project behavior, estimates, assumptions, inferences and unknowns. Never fabricate interviews, customer commitments, competitor prices, regulatory requirements, test results, UAT or deployment success.
@@ -65,6 +65,8 @@ Use only the workflows needed. Do not force every request through the full lifec
 
 ## 7. Build, preserve, test and release
 
+Read `references/native-engineering.md` before behavioral edits, debugging or review: explicit assumptions, minimal scoped diff, valid Red/Green, root-cause investigation and fresh verification. Native sequential execution; no external skill calls.
+
 1. Maintain stable IDs for requirements, rules, workflows, screens, features, tests, decisions and changes. Keep the last approved baseline and protected tests outside candidate changes. A baseline change requires explicit approval tied to exact IDs.
 2. For every change, identify impacted and unaffected features, behavior, data contracts, design tokens, roles, tests and documentation. Implement only approved scope. Update canonical records and regenerate derived documents.
 3. Simulate role-based workflows with deterministic synthetic fixtures. Separate simulated persona feedback from real user research. Mocked calculations are not accounting validation; simulated roles are not production authorization; synthetic AI events are not measured model performance.
@@ -98,7 +100,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 - **Discovery/planning:** `/start`, `/discover`, `/grill-me`, `/wayfinder`, `/plan`, `/status`, `/wait-what`.
 - **Evidence/commercial:** `/research`, `/customer-discovery`, `/to-questionnaire`, `/competitors`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/viability`, `/prioritize`.
 - **Design/prototype:** `/design`, `/shape`, `/website`, `/ui-audit`, `/harden`, `/variants`, `/experiment`, `/prototype`, `/craft`, `/redesign`, `/critique`, `/unhappy`, `/adapt`, `/polish`, `/finalize`.
-- **Delivery/quality:** `/import`, `/build`, `/improve`, `/simulate`, `/test`, `/audit`, `/walkthrough`, `/handoff`, `/teach`, `/writing-for-agents`, `/release`.
+- **Delivery/quality:** `/import`, `/build`, `/improve`, `/debug`, `/tdd`, `/code-review`, `/verify`, `/simulate`, `/test`, `/audit`, `/walkthrough`, `/handoff`, `/teach`, `/writing-for-agents`, `/release`.
 
 ## 11. Reference routing
 
@@ -107,7 +109,7 @@ Commands are conversational aliases; they are not registered runtime commands un
 - Domain: relevant file in `domains/` (BFSI, private equity, hedge funds, Vision AI, general).
 - Commercial: `commercial/README.md`, `commercial/references/commercial-method.md`, `commercial/references/domain-commercial-lenses.md`.
 - Design: `references/DESIGN.md`, `references/design-intelligence.md`, `references/design-engineering.md`, `references/design-system-governance.md`, `references/design-critique-rubric.md`, `references/quality-gates.md`. Native design: `references/native-design.md`, `references/design-directions-catalog.md`.
-- Release: `references/quality-gates.md`, `README.md`, `VALIDATION.md`.
+- Engineering/release: `references/native-engineering.md`, `references/quality-gates.md`, `VALIDATION.md`.
 - Adoption assessment: `references/aihero-pattern-assessment.md`.
 
 Read only what the current task requires. If a referenced file is missing, state that and do not invent its contents.

@@ -17,7 +17,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.4.0" in skill, "SKILL.md version marker missing")
+require("v1.4.1" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -63,6 +63,10 @@ required_artifacts = [
     "references/design-directions-catalog.md",
     "scripts/design_scan.py",
     "tests/test_native_design.py",
+    "references/native-engineering.md",
+    "templates/engineering/implementation-plan.md",
+    "templates/engineering/execution-ledger.md",
+    "evals/engineering-evals.md",
 ]
 for rel in required_artifacts:
     require((ROOT / rel).is_file(), f"Missing required artifact: {rel}")
@@ -108,6 +112,16 @@ for rel in [".gitmodules", "vendor/taste-skill", ".agents/skills/design-taste-fr
     require(not (ROOT / rel).exists(), f"Retired external skill integration remains: {rel}")
 for term in ["/website", "/ui-audit", "/harden", "/variants"]:
     require(term in skill, f"Native design alias missing: {term}")
+
+engineering = (ROOT / "references/native-engineering.md").read_text(encoding="utf-8")
+for term in ["No external skill", "Red → Green → Refactor", "not valid Red", "root-cause", "self-review", "fresh verification", "no automatic merge", "trivial non-behavioral"]:
+    require(term.lower() in engineering.lower(), f"Native engineering safeguard missing: {term}")
+for term in ["/debug", "/tdd", "/code-review", "/verify"]:
+    require(term in skill, f"Native engineering alias missing: {term}")
+engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
+for number in range(1, 15):
+    require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.4.1", "Version mismatch")
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")

@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.4.1 — Native engineering discipline (draft)
+- Native scoped planning, valid Red/Green evidence, root-cause debugging, minimal diffs, two-pass review and fresh verification.
+- Added `/debug`, `/tdd`, `/code-review`, `/verify`, plan/ledger templates, 14 proposed behavioral evaluations and structural checks.
+- No external skill calls, plugins, hooks, submodules or dependencies. Existing ProductHero safeguards retained.
+
 ## v1.4.0 — Standalone ProductHero
 - Consolidated website craft, application/component design, design selection, critique, audit, refinement, hardening and quality gates into ProductHero-native references.
 - Removed external skill adapters, bridge, Git submodule and design-engine discovery script; no external design skill installation or invocation.

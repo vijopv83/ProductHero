@@ -24,3 +24,9 @@ See `DESIGN_REFERENCES.md` for UI UX Pro Max, UI Craft, Tasteful UI, UI/UX Agent
 - Impeccable 4.13.1, https://github.com/pbakaus/impeccable (Apache-2.0), reviewed commit `85d0df9e210df6e5f88db32fd44657a2e34ce9f8`: interface modes, refinement and audit concepts.
 - UI UX Pro Max, https://github.com/nextlevelbuilder/ui-ux-pro-max-skill: domain-aware design selection concepts.
 - These are research references only. ProductHero's native playbooks, catalogue and scanner wrapper are independently authored; no third-party skill source, catalogue, engine, assets, binary, hooks or runtime dependency is bundled or required. Upstream attribution remains for traceability, not installation.
+
+## Native engineering discipline — research provenance
+
+- Superpowers by Jesse Vincent and contributors, https://github.com/obra/superpowers, MIT (verified LICENSE), reviewed commit `22f0b463e7a5e579904dd6211a520321035526f7`. Concepts: design approval, scoped plans, workspace isolation, test-first execution, debugging, review and verification.
+- Karpathy-inspired guidelines, https://github.com/multica-ai/andrej-karpathy-skills, MIT as stated in README, reviewed commit `2c606141936f1eeef17fa3043a72095b4765b9c2`. Concepts: explicit assumptions, simplicity, surgical edits and goal-driven checks. Community-authored, not asserted to be Karpathy's own skill.
+- Independently written native playbook, templates and evaluations. No upstream code, external skill calls, plugins, hooks or dependencies added.

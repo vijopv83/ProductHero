@@ -1,11 +1,11 @@
-# ProductHero v1.4.0 — Validation record (draft)
+# ProductHero v1.4.1 — Validation record (draft)
 
-Date: 2026-12-03. Candidate scope: standalone native design consolidation.
+Date: 2026-12-04. Candidate scope: standalone design and engineering discipline.
 
 ## Repository structure
 
 - Candidate Git tree inspected: one SKILL.md, no Git submodule or retired external skill adapter paths.
-- Master context: 14,835 bytes at the candidate tree; under the 15,000-byte limit.
+- Master context: 14829 bytes in the updated skill; under the 15,000-byte limit.
 - Existing v1.3.1 historical evidence is retained under evidence/. It does not prove this candidate passes.
 
 ## Candidate execution status
@@ -20,7 +20,7 @@ Date: 2026-12-03. Candidate scope: standalone native design consolidation.
 | Product-specific browser, accessibility and performance | NOT RUN |
 | Deployment and UAT | NOT RUN |
 
-Remote GitHub source edits do not execute Python or prove visual/functional quality. Local Git checkout was blocked by network/DNS in the editing environment. The ten ND scenarios are proposed behavior evaluations, not executed model benchmarks.
+Remote GitHub source edits do not execute Python or prove visual/functional quality. The ten ND and fourteen ENG scenarios are proposed behavior evaluations, not executed model benchmarks. Structural content checks do not establish model adherence.
 
 ## Reproduce locally from repository root
 

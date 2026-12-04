@@ -13,6 +13,12 @@
 | User signals confusion | `/wait-what` | Plain-English re-pitch | Auto-invoke or simply truncate |
 | Editing agent-readable docs | `/writing-for-agents` | Clear, tested instruction artifact | Optimize word count at cost of behavior |
 
+| Unexpected behavior or failing test | `/debug` | Reproduction, classification and root-cause evidence | Guess fixes or weaken tests |
+| Approved behavior change | `/tdd` | Valid Red, minimal Green, regression | Treat harness failures as Red |
+| Candidate review and completion | `/code-review`, `/verify` | Spec/quality review and fresh evidence | Claim release readiness without approvals |
+
+See [native engineering](native-engineering.md) for proportional planning and local execution.
+
 ## Shared lifecycle
 
 `grill-me` / `research` / `to-questionnaire` / `experiment` → decisions and evidence → `wayfinder` if multi-session → `plan` → durable `/prototype` → test/review → handoff/release. This is a routing aid, not a mandatory linear waterfall; use only the steps needed for the task.

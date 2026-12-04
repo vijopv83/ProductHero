@@ -1,4 +1,6 @@
-# Upgrade notes — ProductHero v1.4.0
+# Upgrade notes — ProductHero v1.4.1
+
+From v1.4.0: update the existing skill folder to the reviewed revision. No new skill installation. Use native engineering playbook, plan/ledger templates and `/debug`, `/tdd`, `/code-review`, `/verify`. Preserve project baselines and rerun validation.
 
 ## Migration from v1.3.1 or unmerged v1.3.2
 

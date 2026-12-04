@@ -1,4 +1,6 @@
-# ProductHero v1.4.0 — Standalone skill (draft)
+# ProductHero v1.4.1 — Standalone engineering discipline (draft)
+
+Adds native engineering workflows for scoped changes, test-first implementation, root-cause investigation, execution ledger, two-pass review and fresh verification. See references/native-engineering.md. Existing standalone product and design capabilities remain.
 
 One canonical skill, named `producthero`, with native product discovery, commercial intelligence, requirements, design, prototyping, testing and delivery workflows. Supersedes the unmerged v1.3.2 proposal.
 
