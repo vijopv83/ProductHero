@@ -34,6 +34,11 @@ class TestStandalone(unittest.TestCase):
         out=self.parse('<p id="target"></p><script type="application/json" id="mock">{"n":1}</script>','<script defer src="app.js"></script>')
         self.assertLess(out.index('id="target"'),out.index('document.querySelector'))
         self.assertIn('{"n":1}',out)
+    def test_compiler_svg_nested_url(self):
+        # daisyUI's actual noise texture contains an internal SVG url(%23a).
+        css=':root{--fx-noise:url("data:image/svg+xml,%3Crect filter=\'url(%23a)\'/%3E")}'
+        self.assertIn("url(%23a)",self.assets.css(css,".",compiler=True))
+        with self.assertRaises(ValueError):self.assets.css('div{background:url ("remote.png")}',".")
     def test_css_relative_font(self):
         (self.site/"font.woff2").write_bytes(b"synthetic placeholder bytes, not a valid font")
         self.assets.licenses={"font.woff2":{"license":"unit fixture","redistribute":True}}

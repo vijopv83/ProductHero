@@ -131,7 +131,7 @@ class Assets:
                     raise ValueError("Unsupported CSS URL syntax")
                 return 'url("'+self.media(raw,parent).replace('"',"%22")+'")'
             result=URL.sub(repl,text)
-            if len(re.findall(r"\burl\s*\(",text,re.I))!=len(list(URL.finditer(text))):
+            if re.search(r"\burl\s*\(",URL.sub("",text),re.I):
                 raise ValueError("Unsupported/unparsed CSS URL")
             # image-set string URLs are ambiguous; use url(...) instead or omit.
             if re.search(r"(?:-webkit-)?image-set\(\s*['\"]",text,re.I):
