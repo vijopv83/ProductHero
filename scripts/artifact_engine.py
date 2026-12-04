@@ -100,7 +100,7 @@ def compare(before,after):
             if new["status"]=="retired":
                 require(nonempty(new.get("retirement_approval_ref")),"Retirement needs explicit approval: "+rid)
                 retired.append(rid)
-    require(not(added or changed) or before["version"]!=after["version"],"Changed records need a new version")
+    require(before==after or before["version"]!=after["version"],"Changed canonical content needs a new version")
     # Conservative undirected dependency closure; candidates require source verification.
     edges={rid:set() for rid in b}
     for rid,(kind,row) in list(a.items())+list(b.items()):
@@ -181,6 +181,7 @@ def build_content(doc,mode,before=None):
     add("walkthrough","Walkthrough and UAT — approval pending",tables["workflows"]+"\n\n"+tables["tests"])
     add("implementation","Application development handoff",implementation_prompt(doc))
     content["product.json"]=encoded(doc)
+    if before is not None: content["previous-product.json"]=encoded(before)
     content["traceability.csv"]=csv_bytes(rows,["requirement","feature","screen","test","test_result","status"])
     content["test-cases.csv"]=csv_bytes(doc["tests"],["id","text","status","features","precondition","steps","expected","test_type"])
     content["consistency.json"]=encoded({"status":"GAPS" if gaps or orphans else "STRUCTURALLY_MAPPED","requirement_gaps":gaps,"screen_gaps":orphans,"trace_rows":len(rows),"execution":"NOT RUN","limitations":"Valid IDs and links only; semantic approval, real source behavior and test execution are separate."})
@@ -218,22 +219,43 @@ def verify(out,doc):
     before=load(before_path) if before_path.is_file() else None
     expected=build_content(doc,manifest["mode"],before)
     expected["portal.html"]=portal(expected,doc)
+    require(manifest.get("version")==doc["version"] and manifest.get("status")=="GENERATED_NOT_ACCEPTED","Manifest metadata differs")
     require(set(expected)==set(manifest["files"]),"Artifact inventory differs")
     for p,data in expected.items():
         require(manifest["files"][p]==sha(data) and (out/p).read_bytes()==data,"Drift: "+p)
     return {"status":"PASSED","scope":"Deterministic artifact consistency only; no semantic or execution certification.","files":len(expected)}
 
-def package(out,dest):
+def package(out,dest,attachments=None,product_root=None):
     out=Path(out);dest=Path(dest)
     require(not dest.exists() and not dest.is_symlink(),"ZIP must be new")
     require(not dest.resolve().is_relative_to(out.resolve()),"ZIP must be outside generated folder")
     doc=load(out/"product.json");verify(out,doc)
     names=set(load(out/"manifest.json")["files"])|{"manifest.json"}
     if (out/"previous-product.json").is_file():names.add("previous-product.json")
-    # Only verified allowlisted generated records, no entire workspace or implicit source copy.
+    # Optional explicitly reviewed files, never copy a whole workspace.
+    extra={}
+    if attachments is not None:
+        require(isinstance(attachments,list) and product_root is not None,"Explicit attachment list and product root required")
+        root=Path(product_root).resolve()
+        for item in attachments:
+            require(isinstance(item,dict) and item.get("approved_private_delivery") is True and nonempty(item.get("approval_ref")),"Attachment approval missing")
+            name=item["path"]; rel=Path(name)
+            require(not rel.is_absolute() and ".." not in rel.parts and "\\" not in name and all(not part.startswith(".") for part in rel.parts),"Unsafe attachment path")
+            require(not any(part.lower() in ("node_modules","credentials","secrets","private_keys") for part in rel.parts),"Disallowed attachment path")
+            source=(root/rel).resolve()
+            require(source.is_relative_to(root) and source.is_file() and not (root/rel).is_symlink(),"Unsafe attachment")
+            arc="product/"+rel.as_posix()
+            require(arc not in extra,"Duplicate attachment")
+            data=source.read_bytes()
+            require(item.get("sha256")==sha(data),"Attachment hash changed: "+name)
+            extra[arc]=data
+    all_files={name:(out/name).read_bytes() for name in names}
+    all_files.update(extra)
+    inventory={"status":"PACKAGED_PRIVATE","publication":"NOT AUTHORIZED","files":{k:sha(v) for k,v in sorted(all_files.items())}}
     with zipfile.ZipFile(dest,"x",compression=zipfile.ZIP_DEFLATED) as z:
-        for name in sorted(names):z.write(out/name,name)
-    return {"status":"PACKAGED_PRIVATE","files":len(names),"sha256":sha(dest.read_bytes())}
+        for name,data in sorted(all_files.items()):z.writestr(name,data)
+        z.writestr("delivery-manifest.json",encoded(inventory))
+    return {"status":"PACKAGED_PRIVATE","files":len(all_files)+1,"sha256":sha(dest.read_bytes())}
 
 def main():
     p=argparse.ArgumentParser(description=__doc__)
@@ -241,16 +263,16 @@ def main():
     g=sub.add_parser("generate");g.add_argument("product");g.add_argument("out");g.add_argument("--mode",choices=MODES,default="complete");g.add_argument("--before")
     v=sub.add_parser("verify");v.add_argument("product");v.add_argument("out")
     d=sub.add_parser("compare");d.add_argument("before");d.add_argument("after")
-    z=sub.add_parser("package");z.add_argument("out");z.add_argument("zip")
+    z=sub.add_parser("package");z.add_argument("out");z.add_argument("zip");z.add_argument("--attachments");z.add_argument("--product-root")
     a=p.parse_args()
     try:
         if a.cmd=="generate":
             before=load(a.before) if a.before else None
             result=generate(load(a.product),a.mode,a.out,before)
-            if before is not None:(Path(a.out)/"previous-product.json").write_bytes(encoded(before))
+
         elif a.cmd=="verify":result=verify(a.out,load(a.product))
         elif a.cmd=="compare":result=compare(load(a.before),load(a.after))
-        else:result=package(a.out,a.zip)
+        else:result=package(a.out,a.zip,load(a.attachments) if a.attachments else None,a.product_root)
         print(json.dumps(result,indent=2));return 0
     except (OSError,ValueError,KeyError,TypeError,AttributeError) as exc:
         print("BLOCKED:",exc,file=sys.stderr);return 2
