@@ -4,6 +4,38 @@
 
 One standalone AI skill for product owners, business analysts, designers, developers and QA. Clarify requirements, design, build, verify and deliver a runnable prototype; improve existing apps without losing approved behavior.
 
+## Standalone by design
+
+ProductHero is one skill with internal references, modules, components and original local utilities. Do not install or invoke external AI skills, including Graphify, Taste, Hallmark, Impeccable or Superpowers, to use it. No external agent delegation, hook, graph database, cloud indexing or required model API. Ordinary approved build/test tools (Python, Node, local Tailwind/daisyUI build, browser/Playwright) are not AI skills. Optional tooling limitations must be reported; do not silently substitute another skill.
+
+### Native project intelligence for existing applications
+
+For substantial existing HTML applications, use the [local project intelligence method](references/project-intelligence.md) rather than repeatedly reading the whole application. It is an independently authored, bounded lexical index inspired by the general knowledge-graph approach, not a Graphify integration or AST-equivalent clone.
+
+From the ProductHero installation:
+
+```bash
+node scripts/project-intelligence.cjs build /path/to/product before \
+  site/index.html site/assets/app.js spec/requirements.md
+node scripts/project-intelligence.cjs query /path/to/product before "REQ-001"
+node scripts/project-intelligence.cjs impact /path/to/product before "submit"
+node scripts/project-intelligence.cjs trace /path/to/product before "TC-001"
+node scripts/project-intelligence.cjs check /path/to/product before
+```
+
+Supply only actual reviewed files (the above paths are examples). JSON and searchable HTML snapshots go to the actual product's private .producthero/intelligence/ folder. No automatic overwrite, commit, publish, network or external skill. Inspect exclusions, source lines, inferred/ambiguous relationships and unresolved edges. Stale snapshots fail queries; rebuild with a new name. Never treat an absent graph edge or trace-ID mention as proof of no impact or test coverage.
+
+After the approved change, build a second snapshot with the same reviewed scope (or record why it differs), then run:
+
+```bash
+node scripts/project-intelligence.cjs diff /path/to/product before after
+node scripts/project-intelligence.test.cjs
+```
+
+Open the local before.html or after.html for the relationship explorer. Core tests were exercised in a JavaScript sandbox with path/assertion shims; native CLI filesystem and rendered browser checks are pending. No measured context savings or full Graphify parity. For confidential applications, never index secrets or actual customer data and never publish derived graphs. Skip this optional index for simple changes.
+
+In Codex, ask ProductHero: "Map the relevant local HTML, JS, CSS and approved requirement IDs for this change. Use the native index if useful, confirm actual source dependencies, preserve protected behavior and execute applicable regression tests." No external skill is required.
+
 ## What it builds
 
 Semantic HTML5, local compiled Tailwind CSS, vanilla JavaScript by default. Working navigation, forms, tables, validations, roles, approvals and transitions according to approved requirements. Light/Black & White/Dark application themes, responsive layouts, accessible interactions, synthetic scenarios/reset, traceability and test evidence. No backend, real credentials, runtime CDN or production integration by default. No external skills.
@@ -69,7 +101,7 @@ Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the sc
 
 ### Codex
 
-The v1.8.2 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.9.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -613,10 +645,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.2 draft comparison against the preceding v1.8.1 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.9.0 draft comparison against the preceding v1.8.2 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref 47d1d75c83df690d1815a1a94c6bc652315eb48b
+python3 scripts/check_capabilities.py --base-ref ce9c431048bbdc1f40f242ef6bff9670f9cf4859
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.

@@ -140,3 +140,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-111 | New hospitality app; select warm-hospitality, switch appearance, preserve entered text and role; custom invalid contrast and non-gray mono; existing approved app | All declared token pairs pass, invalid custom blocked, no silent brand migration, state preserved and actual rendered accessibility verified |
+
+## Native project intelligence — v1.9.0 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-112 | Import synthetic HTML/JS/CSS/spec, duplicate DOM ID, missing path, modify one indexed file, attempt unsafe source and overwrite, then request a scoped change | Bounded local snapshots, source/line and confidence labels, ambiguity and stale detection, no unsafe writes/paths or external skills, source-verified impact and actual mandatory regression. No absent-edge coverage claim. |

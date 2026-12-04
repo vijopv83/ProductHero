@@ -12,3 +12,5 @@ For uncertain routing consult [situation-first routing](../references/agent-work
 6. Use [wayfinder](../workflows/02-wayfinder.md) only for multi-session decision maps, not implementation tickets. Ask only unresolved material questions; stop when the next slice is clear. Proceed with approved changes without redundant questioning.
 
 **Gate G0/G1:** Scope and rules resolved or reversible noncritical assumptions explicitly recorded. Block affected functionality when essential logic is unknown. Mark excluded/proposed features; never silently invent them. Hand approved scope and acceptance to design/build. No compulsory commercial research for routine changes.
+
+For substantial imported/dependency-sensitive existing projects, use [native project intelligence](../references/project-intelligence.md) over explicitly reviewed source paths when helpful. Verify current hashes, inspect actual source and canonical requirements, and document unknown/excluded dependencies. No automatic external installation or private graph publication. Skip indexing for trivial changes.

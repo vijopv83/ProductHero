@@ -1,4 +1,4 @@
-# Upgrade notes — v1.8.2
+# Upgrade notes — v1.9.0
 
 Update existing producthero folder to reviewed revision after inspecting local changes. No external skills/dependencies. Original command aliases/domain packs remain; master now loads relevant modules rather than all references. Legacy instructions redirect to canonical stages. Use /build or /prototype for real HTML, /improve for approved changes, read-only routes for assessments. Preserve project code, decisions, baseline and tests. Run package, commercial and actual project tests before release.
 
@@ -16,3 +16,5 @@ New projects may use scripts/scaffold.py with verified compiled CSS; explicitly 
 Expressive guidance loads only for applicable public websites/demos. Existing 12 directions and operational design remain unchanged. No new dependency or migration required.
 
 Existing applications keep approved colours; opt in to new palettes explicitly. New scaffold copies palette CSS. Rebuild local daisyUI because runtime template source changed. No new dependencies.
+
+Optional native project intelligence uses Node standard libraries. No Graphify installation or skill needed. Existing products and UI stack remain unchanged; never publish local snapshots. Run core and native CLI tests before relying on it.

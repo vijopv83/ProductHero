@@ -20,3 +20,5 @@ Runtime consumers: run `node prototype-runtime/tests/core.test.cjs` from the ski
 For expressive Persuade/Experience scope execute the applicable [motion/performance acceptance](../references/expressive-design.md): keyboard/touch, reduced-motion, missing media/JS baseline, interruption, resize, cleanup, responsive first-screen action and measured resources. Preserve workflow and three-theme application behavior. No visual/benchmark claims from descriptive references alone.
 
 For palette consumers run `node ui-kit/palettes/build.cjs --check` and `node ui-kit/palettes/test.cjs`; verify custom overrides and actual rendered component states, focus/adjacent backgrounds, theme parity and persistence. Token results are not rendered accessibility certification.
+
+For indexed projects, compare relevant before/after snapshots and actual source; treat lexical/inferred links as candidates and never as proof of coverage or no impact. Verify mandatory protected regressions independently. Use [native project intelligence](../references/project-intelligence.md) for local query/freshness rules.

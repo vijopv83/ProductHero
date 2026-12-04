@@ -17,3 +17,5 @@ Persist glossary, approved decisions, research index, requirements, design maste
 Optional requested support: [teach](../workflows/07-teach.md) for sustained learning; [wait-what](../workflows/08-wait-what.md) only on user cue; [writing-for-agents](../workflows/09-writing-for-agents.md) when editing agent instructions. These are not mandatory build stages. Use four-part run report in SKILL.md.
 
 Record selected pack IDs and rationale for new/material scope in the canonical project record. Deliver scoped coverage, unresolved rules, actual HTML and test evidence; no separate report for each pack.
+
+For authorized project-intelligence snapshots, retain them only in the actual product workspace; report scope, revision/freshness and unresolved dependencies. No automatic publication or transfer to public ProductHero repository.

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.8.2",
+  "version": "1.9.0",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2273,6 +2273,43 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-111"
+      }
+    },
+    {
+      "id": "CAP-112",
+      "module": "cross-cutting",
+      "name": "Standalone project intelligence",
+      "contract": "Index explicitly reviewed local source paths with bounded lexical nodes and inferred links, verify freshness, query/compare local snapshots and use source evidence and canonical tests for impact and traceability. Reject unsafe inputs, do not overwrite or publish, no external skill, network, automatic indexing, AST/coverage equivalence claim or reliance on missing edges.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/project-intelligence-core.cjs",
+          "anchors": [
+            "function build",
+            "function query",
+            "function diff",
+            "INFERRED"
+          ]
+        },
+        {
+          "path": "scripts/project-intelligence.cjs",
+          "anchors": [
+            "function fresh",
+            "Symlink source rejected",
+            "Snapshot exists"
+          ]
+        },
+        {
+          "path": "references/project-intelligence.md",
+          "anchors": [
+            "## Safe scope and local snapshots",
+            "## Preserve and verify"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-112"
       }
     }
   ]

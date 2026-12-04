@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.0 — Standalone project intelligence (draft)
+- Original bounded lexical source index, local query/impact/trace, freshness and graph diff, searchable HTML relationship explorer. No external AI skill or network dependency; explicit reviewed source scope and no automatic publication.
+- 111 prior contracts preserved; CAP-112 added. Fifteen core assertions passed in JavaScript sandbox; native CLI/browser/behavioral validation pending.
+
 ## v1.8.2 — Original palette library (draft)
 - Ten original presets, 30 appearances, 1,320 computed semantic contrast checks. Custom exact token overrides validated, no silent recolouring. Terminal selector, local gallery and new scaffold support.
 - 110 prior capability contracts retained; one added. Native package/browser/behavioral validation remains pending.

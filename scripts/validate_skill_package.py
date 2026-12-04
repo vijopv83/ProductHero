@@ -18,7 +18,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.8.2" in skill, "SKILL.md version marker missing")
+require("v1.9.0" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -63,6 +63,10 @@ required_artifacts = [
     "references/native-design.md",
     "references/expressive-design.md",
     "references/palette-system.md",
+    "references/project-intelligence.md",
+    "scripts/project-intelligence.cjs",
+    "scripts/project-intelligence-core.cjs",
+    "scripts/project-intelligence.test.cjs",
     "ui-kit/palettes/catalog.json",
     "ui-kit/palettes/compiler.cjs",
     "ui-kit/palettes/build.cjs",
@@ -182,7 +186,7 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.8.2", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.9.0", "Version mismatch")
 
 # Modular HTML delivery contract
 for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:
@@ -211,6 +215,9 @@ pack_check = subprocess.run([sys.executable, str(ROOT / "scripts/select_packs.py
 require(pack_check.returncode == 0, "Domain catalogue structure failed: " + pack_check.stdout + pack_check.stderr)
 require("references/domain-composition.md" in skill, "Missing selective domain composition routing")
 
+require("references/project-intelligence.md" in skill, "Missing native project intelligence routing")
+require("No external skill calls" in skill, "Missing standalone skill guard")
+require(not (ROOT / "vendor/graphify").exists(), "External Graphify implementation is not permitted")
 # Structural gate only; prior comparison and release evidence require explicit maintainer invocation.
 capability_check = subprocess.run([sys.executable, str(ROOT / "scripts/check_capabilities.py"), "--structure-only"], capture_output=True, text=True, cwd=ROOT)
 require(capability_check.returncode == 0, "Capability structure check failed: " + capability_check.stdout + capability_check.stderr)
