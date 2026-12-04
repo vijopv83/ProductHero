@@ -7,3 +7,5 @@ Build approved interactive static HTML in site/ with semantic HTML5, local compi
 Use spec/project.json as example canonical register for the generator; update impacted specs/tests. Requirement→feature→screen/action→test IDs. Modules 01, 03, 04, 05 own requirements, design, build, verify. Native engineering for material work: valid Red/Green, minimal scope, baseline regression, fresh evidence and separate spec/quality review. Harness failure is not Red. Label self-review. Actual browser/token checks before release; static check is not behavior.
 
 Commercial workspace/calculators only when relevant. Examples are illustrative; demo does not establish demand/compliance. Maintain glossary, decisions and research index; keep experiments separate. No automatic merge, push or deployment.
+
+This existing native starter remains intact for baseline compatibility. For new application prototypes prefer the separate ProductHero `ui-kit/` daisyUI foundation and registered markup; use a labelled original fallback only when compilation is blocked. Never replace an approved application's UI stack without approval.

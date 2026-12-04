@@ -79,6 +79,7 @@ required_artifacts = [
     "ui-kit/site/assets/build-info.js",
     "ui-kit/scripts/build-info.mjs",
     "ui-kit/scripts/check.mjs",
+    "ui-kit/scripts/reuse.py",
     "ui-kit/tests/test_workbench.py",
     "modules/01-requirements.md",
     "modules/02-evidence.md",

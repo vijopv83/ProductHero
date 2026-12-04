@@ -22,6 +22,18 @@ Use components.json as the canonical catalogue: copy the matching data-component
 
 The 13 patterns cover shell, themes, metrics, searchable queue, form, confirmation, feedback, maker-checker, evidence/ATR, capital call summary, reconciliation, camera health, incident review. Domain examples are synthetic and deliberately do not encode actual fund accounting, NBFC policy or surveillance inference. Adapt to approved requirements and test permissions, calculations and transitions.
 
+### Exact markup reuse (no AI regeneration)
+
+From ui-kit/:
+
+```bash
+python3 scripts/reuse.py list
+python3 scripts/reuse.py extract PH-108
+python3 scripts/reuse.py copy-workbench /path/to/new-product/site
+```
+
+Extraction returns the registered HTML block verbatim. PH-101 is the entire workbench shell including its examples; other IDs are individual markup patterns. The example behavior script is shared and tied to workbench IDs, not a generic drop-in component runtime. Wire and test only the required behavior in the new product. The copy command refuses existing directories and requires a verified local compiled CSS file/hash; for explicitly labelled non-daisyUI fallback only, add `--allow-fallback`. It copies the example, not a finished product. Do not retain unused example sections.
+
 ## Quality and efficiency
 
 Reuse before generating; select a component ID and record any deviation. Existing design master is authoritative; map tokens to the daisyUI semantic color variables. Keep monochrome grayscale, accessible focus and text status. Never import a second competing UI library. Test actual browser, keyboard, narrow widths, all themes, reset, state changes, denied transitions and no unexpected network requests. Static structural checks cannot replace browser tests. Use smoke tests in tests/ after installing the project's approved Playwright/Chromium environment.

@@ -47,7 +47,7 @@ a{color:var(--color-primary)}button,input,select,textarea{font:inherit} :focus-v
 .ph-status{min-height:1.5em;overflow-wrap:anywhere}.ph-warning{border-inline-start:3px solid var(--color-warning);padding:8px 12px;background:var(--color-base-200)}
 .ph-kpi strong{font-size:1.5rem;display:block;font-variant-numeric:tabular-nums}.ph-kpi{padding:12px;border:1px solid var(--ph-line);border-radius:8px}
 .ph-evidence{padding:12px;border:1px dashed var(--ph-line);border-radius:8px}
-dialog{color:var(--color-base-content);background:var(--color-base-100);border:1px solid var(--ph-line);padding:20px;border-radius:10px;width:min(440px,calc(100% - 32px));max-height:90vh;overflow:auto}dialog::backdrop{background:rgb(0 0 0/.55)}
+dialog{margin:auto;color:var(--color-base-content);background:var(--color-base-100);border:1px solid var(--ph-line);padding:20px;border-radius:10px;width:min(440px,calc(100% - 32px));max-height:90vh;overflow:auto}dialog::backdrop{background:rgb(0 0 0/.55)}
 [hidden]{display:none!important}
 html[data-library="native"] .btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:7px 14px;border:1px solid var(--ph-line);border-radius:6px;background:var(--color-base-100);color:inherit;cursor:pointer;text-decoration:none}
 html[data-library="native"] .btn-primary{background:var(--color-primary);border-color:var(--color-primary);color:var(--color-primary-content)}
