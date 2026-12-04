@@ -576,6 +576,295 @@
         "PH-108",
         "PH-111"
       ]
+    },
+    {
+      "id": "DOM-16",
+      "kind": "domain",
+      "name": "Fund Administration",
+      "path": "domains/fund-administration.md",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-110",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-01",
+      "kind": "fund",
+      "name": "Fund setup",
+      "path": "domains/fund-administration/fund-setup.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-105",
+        "PH-108"
+      ]
+    },
+    {
+      "id": "FA-02",
+      "kind": "fund",
+      "name": "Investor relations",
+      "path": "domains/fund-administration/investor-relations.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-105"
+      ]
+    },
+    {
+      "id": "FA-03",
+      "kind": "fund",
+      "name": "Investor onboarding",
+      "path": "domains/fund-administration/investor-onboarding.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-105",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "FA-04",
+      "kind": "fund",
+      "name": "Transfer agency",
+      "path": "domains/fund-administration/transfer-agency.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-05",
+      "kind": "fund",
+      "name": "Commitments & closings",
+      "path": "domains/fund-administration/commitments-closings.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-105",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-06",
+      "kind": "fund",
+      "name": "Capital calls",
+      "path": "domains/fund-administration/capital-calls.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-110",
+        "PH-111",
+        "PH-108"
+      ]
+    },
+    {
+      "id": "FA-07",
+      "kind": "fund",
+      "name": "Equalization & rebalancing",
+      "path": "domains/fund-administration/equalization-rebalancing.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-110",
+        "PH-111",
+        "PH-108"
+      ]
+    },
+    {
+      "id": "FA-08",
+      "kind": "fund",
+      "name": "Distributions",
+      "path": "domains/fund-administration/distributions.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-09",
+      "kind": "fund",
+      "name": "Subscriptions & redemptions",
+      "path": "domains/fund-administration/subscriptions-redemptions.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-10",
+      "kind": "fund",
+      "name": "Fund accounting",
+      "path": "domains/fund-administration/fund-accounting.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-11",
+      "kind": "fund",
+      "name": "NAV & valuation",
+      "path": "domains/fund-administration/nav-valuation.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-12",
+      "kind": "fund",
+      "name": "Fees & expenses",
+      "path": "domains/fund-administration/fees-expenses.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-13",
+      "kind": "fund",
+      "name": "Treasury & cash",
+      "path": "domains/fund-administration/treasury-cash.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-14",
+      "kind": "fund",
+      "name": "Portfolio administration",
+      "path": "domains/fund-administration/portfolio-administration.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-15",
+      "kind": "fund",
+      "name": "Reconciliation",
+      "path": "domains/fund-administration/reconciliation.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-16",
+      "kind": "fund",
+      "name": "Regulatory compliance",
+      "path": "domains/fund-administration/regulatory-compliance.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "FA-17",
+      "kind": "fund",
+      "name": "Reporting",
+      "path": "domains/fund-administration/reporting.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-18",
+      "kind": "fund",
+      "name": "Document management",
+      "path": "domains/fund-administration/document-management.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-108",
+        "PH-109"
+      ]
+    },
+    {
+      "id": "FA-19",
+      "kind": "fund",
+      "name": "Integration",
+      "path": "domains/fund-administration/integration.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-104",
+        "PH-107",
+        "PH-111"
+      ]
+    },
+    {
+      "id": "FA-20",
+      "kind": "fund",
+      "name": "Fund operations oversight",
+      "path": "domains/fund-administration/operations-oversight.md",
+      "parent": "DOM-16",
+      "mode": "Operate",
+      "direction": "Ledger clarity",
+      "components": [
+        "PH-103",
+        "PH-104",
+        "PH-108"
+      ]
     }
   ]
 }

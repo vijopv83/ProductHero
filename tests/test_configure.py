@@ -26,7 +26,7 @@ class ConfigureTests(unittest.TestCase):
         values = iter(["999","DOM-03"])
         self.assertEqual("DOM-03",configure.choose("Domain",[("DOM-03","Hedge Funds")],ask=lambda _:next(values),show=lambda _:None))
     def test_review_never_builds(self):
-        c = self.run_answers(["Review","3","3","","","","","Audit screens"])
+        c = self.run_answers(["Review","3","3","","","","","","Audit screens"])
         p = configure.format_prompt(c,self.packs)
         self.assertIn("Do not edit source",p)
         self.assertNotIn("Build the actual interactive static HTML",p)

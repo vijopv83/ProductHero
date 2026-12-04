@@ -36,3 +36,5 @@ Return approved working static HTML, relevant docs and actual test evidence. No 
 ## Interactive intake
 
 If configuration is incomplete, ask only missing questions one at a time in the agent's terminal conversation. Show numbered choices when useful; accept plain language or stable IDs, and allow optional selections to be skipped. No graphical interface is required. Users can run `python3 scripts/configure.py` from the skill root for a standalone questionnaire; it prints a prompt to paste into the product workspace and never writes a project or launches an agent. Do not invoke the interactive script from a noninteractive agent process. For fully specified scope or routine edits, proceed without re-running intake.
+
+Fund Administration: DOM-16 may be primary or additional. FA-01–FA-20 overlays include parent DOM-16 once, independent of PE/HF selection. Do not load all 20. Example: `python3 scripts/select_packs.py select --primary DOM-16 --domain DOM-02 --domain DOM-03 --fund FA-06 --fund FA-19 --business BIZ-03`. Confirm fund-specific accounting and integration source; do not assume vendor features.

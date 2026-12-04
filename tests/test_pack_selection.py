@@ -11,7 +11,7 @@ class PackSelectionTests(unittest.TestCase):
     def setUpClass(cls):
         cls.packs = mod.load_catalog()
     def test_initial_inventory(self):
-        for kind, minimum in {"domain":15,"bfsi":12,"business":16}.items():
+        for kind, minimum in {"domain":16,"bfsi":12,"business":16,"fund":20}.items():
             self.assertGreaterEqual(sum(p["kind"]==kind for p in self.packs.values()),minimum)
     def test_parent_and_deduplication(self):
         r = mod.resolve_selection(self.packs,"DOM-04",["DOM-01","DOM-01"],["BFSI-03","BFSI-03"],["BIZ-07"])
@@ -24,6 +24,9 @@ class PackSelectionTests(unittest.TestCase):
         r = mod.resolve_selection(self.packs,"DOM-08",business=["BIZ-13"])
         self.assertEqual(["DOM-08","BIZ-13"],r["selected_ids"])
         self.assertEqual(2,len(r["references"]))
+    def test_fund_parent(self):
+        r = mod.resolve_selection(self.packs,"DOM-02",fund=["FA-06","FA-06"])
+        self.assertEqual(["DOM-02","DOM-16","FA-06"],r["selected_ids"])
     def test_invalid_id(self):
         with self.assertRaises(ValueError):
             mod.resolve_selection(self.packs,"DOM-999")

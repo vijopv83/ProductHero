@@ -1,6 +1,6 @@
 # Domain and business capability catalogue
 
-15 industry packs, 12 BFSI overlays and 16 business modules. Load only selected paths, not every pack. See [selection procedure](../references/domain-composition.md). IDs are stable; do not rename or remove without preservation review. Component IDs refer to existing [UI kit registry](../ui-kit/components.json), not new domain implementations.
+16 industry packs, 12 BFSI overlays, 20 Fund Administration overlays and 16 business modules. Load only selected paths, not every pack. See [selection procedure](../references/domain-composition.md). IDs are stable; do not rename or remove without preservation review. Component IDs refer to existing [UI kit registry](../ui-kit/components.json), not new domain implementations.
 
 ## Industry packs
 
@@ -59,3 +59,30 @@
 | BIZ-14 | [Customer Engagement](../business-modules/customer-engagement.md) | Operate / Controlled workflow |
 | BIZ-15 | [Booking & Scheduling](../business-modules/booking-scheduling.md) | Operate / Controlled workflow |
 | BIZ-16 | [Workflow Automation](../business-modules/workflow-automation.md) | Operate / Controlled workflow |
+
+## Fund Administration
+
+[DOM-16 — Fund Administration](fund-administration.md). Combine with PE/HF when applicable. Select only relevant overlays.
+
+| ID | Overlay |
+|---|---|
+| FA-01 | [Fund setup](fund-administration/fund-setup.md) |
+| FA-02 | [Investor relations](fund-administration/investor-relations.md) |
+| FA-03 | [Investor onboarding](fund-administration/investor-onboarding.md) |
+| FA-04 | [Transfer agency](fund-administration/transfer-agency.md) |
+| FA-05 | [Commitments & closings](fund-administration/commitments-closings.md) |
+| FA-06 | [Capital calls](fund-administration/capital-calls.md) |
+| FA-07 | [Equalization & rebalancing](fund-administration/equalization-rebalancing.md) |
+| FA-08 | [Distributions](fund-administration/distributions.md) |
+| FA-09 | [Subscriptions & redemptions](fund-administration/subscriptions-redemptions.md) |
+| FA-10 | [Fund accounting](fund-administration/fund-accounting.md) |
+| FA-11 | [NAV & valuation](fund-administration/nav-valuation.md) |
+| FA-12 | [Fees & expenses](fund-administration/fees-expenses.md) |
+| FA-13 | [Treasury & cash](fund-administration/treasury-cash.md) |
+| FA-14 | [Portfolio administration](fund-administration/portfolio-administration.md) |
+| FA-15 | [Reconciliation](fund-administration/reconciliation.md) |
+| FA-16 | [Regulatory compliance](fund-administration/regulatory-compliance.md) |
+| FA-17 | [Reporting](fund-administration/reporting.md) |
+| FA-18 | [Document management](fund-administration/document-management.md) |
+| FA-19 | [Integration](fund-administration/integration.md) |
+| FA-20 | [Fund operations oversight](fund-administration/operations-oversight.md) |

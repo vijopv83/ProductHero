@@ -51,11 +51,14 @@ def configure(packs, ask=input, show=print):
     secondary = choose("Additional domains (optional)", [x for x in domain_options if x[0]!=primary], ask, show, multiple=True)
     overlays = choose("BFSI specialist overlays (optional; includes BFSI parent if selected)",
                       [(p["id"],p["name"]) for p in packs.values() if p["kind"]=="bfsi"], ask, show, multiple=True)
+    fund = []
+    if primary in ("DOM-02","DOM-03","DOM-16") or any(x in ("DOM-02","DOM-03","DOM-16") for x in secondary):
+        fund = choose("Fund Administration overlays (optional)", [(p["id"],p["name"]) for p in packs.values() if p["kind"]=="fund"], ask, show, multiple=True)
     business = choose("Business modules (optional)",
                       [(p["id"],p["name"]) for p in packs.values() if p["kind"]=="business"], ask, show, multiple=True)
     mode = choose("Design mode", [(x,x) for x in MODES], ask, show, default=MODES[0])
     scope = ask("Approved requirements / change / review scope (optional): ").strip() or "Inspect approved requirements in the product workspace; clarify material gaps."
-    selected = resolve_selection(packs, primary, secondary, overlays, business)
+    selected = resolve_selection(packs, primary, secondary, overlays, business, fund)
     return {"name":name,"task":task,"mode":mode,"scope":scope,"selection":selected}
 
 def format_prompt(config, packs):
@@ -67,7 +70,7 @@ def format_prompt(config, packs):
     lines = ["$producthero", "", "Product: "+config["name"], "Task: "+config["task"],
              "Primary domain: "+packs[primary]["name"]+" ("+primary+")",
              "Additional domains: "+names("domain",primary),
-             "BFSI overlays: "+names("bfsi"), "Business modules: "+names("business"),
+             "BFSI overlays: "+names("bfsi"), "Fund Administration overlays: "+names("fund"), "Business modules: "+names("business"),
              "Design mode: "+config["mode"], "Scope: "+config["scope"], "",
              "Inspect existing requirements and source; use known decisions. Load only applicable references and lifecycle modules.",
              "Selected pack IDs: "+", ".join(sel["selected_ids"])+".",

@@ -6,7 +6,7 @@ from pathlib import Path
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-KINDS = {"domain", "bfsi", "business"}
+KINDS = {"domain", "bfsi", "business", "fund"}
 
 def load_catalog(root=ROOT):
     data = json.loads((root / "domains/catalog.json").read_text(encoding="utf-8"))
@@ -27,17 +27,20 @@ def load_catalog(root=ROOT):
             raise ValueError("Missing or unsafe reference: " + str(rel))
         if not set(p["components"]) <= valid_components:
             raise ValueError("Unknown component: " + key)
-        if kind == "bfsi" and p.get("parent") != "DOM-01":
+        parents = {"bfsi":"DOM-01", "fund":"DOM-16"}
+        if kind in parents and p.get("parent") != parents[kind]:
             raise ValueError("Invalid overlay parent: " + key)
-        if kind != "bfsi" and p.get("parent"):
+        if kind not in parents and p.get("parent"):
             raise ValueError("Unexpected parent: " + key)
         packs[key] = p
         paths.add(rel)
     if packs.get("DOM-01", {}).get("kind") != "domain":
         raise ValueError("Missing BFSI parent")
+    if packs.get("DOM-16", {}).get("kind") != "domain":
+        raise ValueError("Missing Fund Administration parent")
     return packs
 
-def resolve_selection(packs, primary, domains=(), bfsi=(), business=()):
+def resolve_selection(packs, primary, domains=(), bfsi=(), business=(), fund=()):
     selected = []
     def add(key, kind):
         p = packs.get(key)
@@ -54,6 +57,8 @@ def resolve_selection(packs, primary, domains=(), bfsi=(), business=()):
         add(key, "bfsi")
     for key in business:
         add(key, "business")
+    for key in fund:
+        add(key, "fund")
     chosen = [packs[key] for key in selected]
     return {"primary":primary, "selected_ids":selected,
             "references":[p["path"] for p in chosen],
@@ -68,7 +73,7 @@ def main(argv=None):
     sub.add_parser("check")
     select = sub.add_parser("select")
     select.add_argument("--primary", required=True)
-    for option in ("domain","bfsi","business"):
+    for option in ("domain","bfsi","business","fund"):
         select.add_argument("--"+option, action="append", default=[])
     args = parser.parse_args(argv)
     try:
@@ -79,7 +84,7 @@ def main(argv=None):
         elif args.command == "check":
             print("PASS catalogue structure:",len(packs),"reference paths; not behavioral evidence")
         else:
-            print(json.dumps(resolve_selection(packs,args.primary,args.domain,args.bfsi,args.business),indent=2))
+            print(json.dumps(resolve_selection(packs,args.primary,args.domain,args.bfsi,args.business,args.fund),indent=2))
         return 0
     except (OSError, ValueError, TypeError, KeyError) as exc:
         print("ERROR:",exc,file=sys.stderr)
