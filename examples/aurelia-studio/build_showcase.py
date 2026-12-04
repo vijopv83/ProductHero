@@ -1,5 +1,5 @@
 """Build reproducible Aurelia deliverables, run actual checks, and generate evidence dashboard."""
-import argparse,html,json,math,subprocess,sys,hashlib
+import argparse,html,json,math,subprocess,sys,hashlib,zipfile
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 HERE=Path(__file__).resolve().parent
@@ -74,14 +74,29 @@ def main(out,skip_browser=False,skip_office=False):
         record(id,name,"Outside synthetic scope","NOT RUN","Requires separate reviewed environment, policy and execution.")
     (out/"quality-results.json").write_bytes(encoded({"rows":rows,"limitations":"Selected synthetic checks only; no production acceptance."}))
     dashboard(out,rows,p,commerce)
-    # Explicit allowlist of locally generated public-synthetic demo outputs; not a deployment.
+    # Preserve the complete relative output tree in a separately hash-inventoried showcase ZIP.
+    # No database, credential, environment, node_modules or arbitrary workspace is collected.
     if (out/"docs/manifest.json").exists():
-        approved=[]
-        for name in ["quality-dashboard.html","quality-results.json","commercial-report.json","mock/standalone.html","mock/build-report.json","mock/verification-report.json","office/export-report.json"]:
-            path=out/name
-            if path.is_file():approved.append({"path":name,"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),"approved_private_delivery":True,"approval_ref":"synthetic showcase packaging fixture"})
-        # Package only derived documents and explicit lab files, not actual database or credentials.
-        try:package(out/"docs",out/"delivery.zip",approved,out)
+        try:
+            approved={}
+            manifest=load(out/"docs/manifest.json")
+            for name in list(manifest["files"])+["manifest.json"]:
+                approved["docs/"+name]=out/"docs"/name
+            for name in ["quality-dashboard.html","quality-results.json","commercial-report.json","mock/standalone.html","mock/build-report.json","mock/verification-report.json","mock/LICENSES.txt","office/export-report.json","office/product-documents.docx","office/product-register.xlsx","office/product-documents.pdf","office/product-overview.pptx","screenshots/storefront.png","screenshots/staff.png","screenshots/mobile.png"]:
+                if (out/name).is_file():approved[name]=out/name
+            if (out/"mock/build-report.json").is_file():
+                build_meta=load(out/"mock/build-report.json")
+                for name in ["index.html",*[a["path"] for a in build_meta["assets"]]]:
+                    approved["mock/modular/"+name]=out/"mock/modular"/name
+            for name in ["README.md","discovery.md","product.json","commercial-input.json","backend.py","backend-adapter.js","test_backend.py","browser_test.py","build_showcase.py","mock-parity.json","implementation-prompt.md","mock/index.html","mock/assets/catalogue.js","mock/assets/adapter.js","mock/assets/app.js","mock/assets/store.css"]:
+                approved["source/"+name]=HERE/name
+            with zipfile.ZipFile(out/"delivery.zip","x",compression=zipfile.ZIP_DEFLATED) as z:
+                inventory={}
+                for name,path in sorted(approved.items()):
+                    data=path.read_bytes();z.writestr(name,data);inventory[name]=hashlib.sha256(data).hexdigest()
+                z.writestr("delivery-manifest.json",encoded({"classification":"synthetic","publication":"NOT AUTHORIZED","files":inventory}))
+            with zipfile.ZipFile(out/"delivery.zip") as z:
+                for name,digest in inventory.items():assert hashlib.sha256(z.read(name)).hexdigest()==digest
         except Exception as e:record("ZIP","Delivery archive","Hash-bound derived artifacts","FAILED",repr(e));(out/"quality-results.json").write_bytes(encoded({"rows":rows}));dashboard(out,rows,p,commerce)
     print(json.dumps({"rows":[{"id":r["id"],"status":r["status"]} for r in rows],"dashboard":str(out/"quality-dashboard.html")},indent=2))
     return 1 if any(r["status"] in ("FAILED","BLOCKED") for r in rows) else 0

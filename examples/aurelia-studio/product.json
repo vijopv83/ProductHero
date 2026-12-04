@@ -316,7 +316,7 @@
       "fields": [
         "FLD-001"
       ],
-      "acceptance": "₹4,000.00 for two studs; server uses 400000 minor units."
+      "acceptance": "INR 4,000.00 for two studs; server uses 400000 minor units."
     },
     {
       "id": "F-004",
@@ -425,7 +425,7 @@
       ],
       "precondition": "Fresh synthetic inventory; authorized demo context; use backend for security and concurrency.",
       "steps": "Add two Solstice studs; submit a tampered client total.",
-      "expected": "₹4,000.00 for two studs; server uses 400000 minor units.",
+      "expected": "INR 4,000.00 for two studs; server uses 400000 minor units.",
       "test_type": "functional/negative"
     },
     {
