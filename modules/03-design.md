@@ -12,3 +12,5 @@ For substantial or uncertain UX work load [design engineering](../references/des
 6. For a new system/material redesign maintain master, editable tokens, generated CSS, component registry, justified overrides, rationale and preview. Reuse existing artifacts for smaller changes.
 
 **Gate G2:** Screen/role/state coverage maps to approved requirements; material design direction accepted. Hand to build with acceptance. A design drawing alone is not implementation.
+
+For new/material scope select archetypes and existing UI component IDs from applicable [domain composition](../references/domain-composition.md) guidance. Treat these as starting points, not fixed templates.

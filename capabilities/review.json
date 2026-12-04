@@ -1,14 +1,13 @@
 {
   "schema": 1,
-  "version": "1.6.1",
-  "baseline_version": "1.6.0",
-  "baseline_ref": "32febe1d9a1c5f041e1daf481a8a1359878e451b",
+  "version": "1.7.0",
+  "baseline_version": "1.6.1",
+  "baseline_ref": "907535602fee42b7104b6281ec81356c468f5f9d",
   "records": [
     {
       "id": "CAP-001",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -16,7 +15,7 @@
     {
       "id": "CAP-002",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -24,7 +23,7 @@
     {
       "id": "CAP-003",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -32,7 +31,7 @@
     {
       "id": "CAP-004",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -40,25 +39,23 @@
     {
       "id": "CAP-005",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-006",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-007",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -66,16 +63,15 @@
     {
       "id": "CAP-008",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-009",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -83,7 +79,7 @@
     {
       "id": "CAP-010",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -91,7 +87,7 @@
     {
       "id": "CAP-011",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -99,7 +95,7 @@
     {
       "id": "CAP-012",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -107,7 +103,7 @@
     {
       "id": "CAP-013",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -115,7 +111,7 @@
     {
       "id": "CAP-014",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -123,7 +119,7 @@
     {
       "id": "CAP-015",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -131,7 +127,7 @@
     {
       "id": "CAP-016",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -139,34 +135,31 @@
     {
       "id": "CAP-017",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-018",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-019",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-020",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -174,7 +167,7 @@
     {
       "id": "CAP-021",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -182,7 +175,7 @@
     {
       "id": "CAP-022",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -190,7 +183,7 @@
     {
       "id": "CAP-023",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -198,7 +191,7 @@
     {
       "id": "CAP-024",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -206,7 +199,7 @@
     {
       "id": "CAP-025",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -214,7 +207,7 @@
     {
       "id": "CAP-026",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -222,7 +215,7 @@
     {
       "id": "CAP-027",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -230,7 +223,7 @@
     {
       "id": "CAP-028",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -238,7 +231,7 @@
     {
       "id": "CAP-029",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -246,7 +239,7 @@
     {
       "id": "CAP-030",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -254,7 +247,7 @@
     {
       "id": "CAP-031",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -262,16 +255,15 @@
     {
       "id": "CAP-032",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-033",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -279,7 +271,7 @@
     {
       "id": "CAP-034",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -287,7 +279,7 @@
     {
       "id": "CAP-035",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -295,7 +287,7 @@
     {
       "id": "CAP-036",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -303,7 +295,7 @@
     {
       "id": "CAP-037",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -311,7 +303,7 @@
     {
       "id": "CAP-038",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -319,25 +311,23 @@
     {
       "id": "CAP-039",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-040",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-041",
-      "disposition": "improved",
-      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
-      "previous_contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
@@ -345,15 +335,327 @@
     {
       "id": "CAP-042",
       "disposition": "retained",
-      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
     },
     {
       "id": "CAP-043",
+      "disposition": "retained",
+      "rationale": "Prior contract retained without weakening; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-044",
       "disposition": "added",
-      "rationale": "Introduces explicit cross-version preservation controls.",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-045",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-046",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-047",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-048",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-049",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-050",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-051",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-052",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-053",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-054",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-055",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-056",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-057",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-058",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-059",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-060",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-061",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-062",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-063",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-064",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-065",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-066",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-067",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-068",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-069",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-070",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-071",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-072",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-073",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-074",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-075",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-076",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-077",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-078",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-079",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-080",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-081",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-082",
+      "disposition": "added",
+      "rationale": "Adds selective domain/business guidance or composition; behavioral evidence pending.",
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []

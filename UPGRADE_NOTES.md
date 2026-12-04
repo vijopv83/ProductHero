@@ -1,4 +1,4 @@
-# Upgrade notes — v1.6.1
+# Upgrade notes — v1.7.0
 
 Update existing producthero folder to reviewed revision after inspecting local changes. No external skills/dependencies. Original command aliases/domain packs remain; master now loads relevant modules rather than all references. Legacy instructions redirect to canonical stages. Use /build or /prototype for real HTML, /improve for approved changes, read-only routes for assessments. Preserve project code, decisions, baseline and tests. Run package, commercial and actual project tests before release.
 
@@ -6,3 +6,5 @@ New applications should reuse ui-kit components. Existing starter and product so
 
 
 Skill maintainers: bootstrap v1.6.1 against the audited historical inventory only; subsequent revisions compare against the independently approved previous Git revision's registry. See references/capability-preservation.md. Never refresh the baseline just to clear a gate.
+
+Use domains/README.md and scripts/select_packs.py for new material requirements. Existing pack paths and aliases remain. v1.7.0 compares against prior v1.6.1 draft; historical bootstrap approval remains pending. Run structural, regression and behavioral checks before release.

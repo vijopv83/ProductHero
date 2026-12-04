@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.7.0 — Composable domain intelligence (draft)
+- 10 new industry packs, 16 business modules, 12 BFSI specialist overlays; 43 selectable reference packs.
+- Local catalogue and selection utility, six selector unit tests, domain composition and README examples.
+- 43 prior capability contracts retained, 39 added (38 packs + composition), zero retired. Behavioral evidence pending. Six lifecycle modules and existing UI kit retained.
+
 ## v1.6.1 — Capability preservation (draft)
 - Restore on-demand specialist contracts, intelligent routing, design intelligence/engineering/governance, management coaching and continuous improvement; automatic agent-document review when applicable.
 - Add 43-capability registry, reconstructed historical inventory, per-version disposition register, local structure/release-record gate, 13 deterministic gate tests and 43 proposed behavior scenarios. Prior baseline and retirement authority remain outside candidate control.

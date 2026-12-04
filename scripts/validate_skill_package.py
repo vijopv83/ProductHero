@@ -18,7 +18,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.6.1" in skill, "SKILL.md version marker missing")
+require("v1.7.0" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -82,6 +82,12 @@ required_artifacts = [
     "ui-kit/scripts/check.mjs",
     "ui-kit/scripts/reuse.py",
     "capabilities/registry.json",
+    "domains/catalog.json",
+    "domains/README.md",
+    "business-modules/README.md",
+    "references/domain-composition.md",
+    "scripts/select_packs.py",
+    "tests/test_pack_selection.py",
     "capabilities/bootstrap-v1.6.0.json",
     "capabilities/review.json",
     "references/capability-preservation.md",
@@ -150,7 +156,7 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.6.1", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.7.0", "Version mismatch")
 
 # Modular HTML delivery contract
 for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:
@@ -166,7 +172,7 @@ for number in range(1, 13):
 
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")
-for folder in ["modules", "workflows", "references", "templates", "starter"]:
+for folder in ["modules", "workflows", "references", "templates", "starter", "domains", "business-modules"]:
     for md in (ROOT / folder).rglob("*.md"):
         text = md.read_text(encoding="utf-8", errors="replace")
         for target in link_pattern.findall(text):
@@ -174,6 +180,10 @@ for folder in ["modules", "workflows", "references", "templates", "starter"]:
                 continue
             resolved = (md.parent / target).resolve()
             require(resolved.exists(), f"Broken Markdown link in {md.relative_to(ROOT)}: {target}")
+
+pack_check = subprocess.run([sys.executable, str(ROOT / "scripts/select_packs.py"), "check"], capture_output=True, text=True, cwd=ROOT)
+require(pack_check.returncode == 0, "Domain catalogue structure failed: " + pack_check.stdout + pack_check.stderr)
+require("references/domain-composition.md" in skill, "Missing selective domain composition routing")
 
 # Structural gate only; prior comparison and release evidence require explicit maintainer invocation.
 capability_check = subprocess.run([sys.executable, str(ROOT / "scripts/check_capabilities.py"), "--structure-only"], capture_output=True, text=True, cwd=ROOT)

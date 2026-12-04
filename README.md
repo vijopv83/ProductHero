@@ -16,7 +16,7 @@ New prototypes prefer [ProductHero UI kit](ui-kit/README.md) with pinned daisyUI
 
 ### Codex
 
-The v1.6.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.7.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -176,9 +176,114 @@ For substantial new products provide relevant BRD, PRD, SRS, rules/roles/states,
 
 ProductHero uses domain knowledge to choose the correct business workflows, controls, terminology, screen patterns and acceptance tests. It does not apply the same generic dashboard to every product. The goal is a working static HTML application that reflects the approved requirements.
 
+### How to select and combine packs
+
+ProductHero has **15 industry packs, 12 BFSI specialist overlays and 16 reusable business modules** — 43 selectively loaded local references, not separate skills or completed applications. Use the [full catalogue](domains/README.md) and [composition procedure](references/domain-composition.md). The six lifecycle modules remain unchanged.
+
+Choose a primary domain, optional additional domains, applicable BFSI overlays and only the horizontal business modules needed by the approved requirements. Ordinary language is sufficient; IDs make selection repeatable. Overlapping guidance is reconciled in one canonical requirements/rules register; no pack automatically authorizes scope expansion.
+
+#### All industry domains
+
+| ID | Pack | Starting design mode / direction |
+|---|---|---|
+| DOM-01 | [BFSI](domains/bfsi.md) | Operate / Controlled workflow |
+| DOM-02 | [Private Equity & VC](domains/private-equity.md) | Operate / Ledger clarity |
+| DOM-03 | [Hedge Funds](domains/hedge-funds.md) | Operate / Portfolio lens |
+| DOM-04 | [Vision AI](domains/vision-ai.md) | Operate / Signal room |
+| DOM-05 | [General](domains/general.md) | Operate / Guided setup |
+| DOM-06 | [Insurance](domains/insurance.md) | Operate / Controlled workflow |
+| DOM-07 | [Retail & E-commerce](domains/retail-ecommerce.md) | Operate / Local commerce |
+| DOM-08 | [Education & EdTech](domains/education-edtech.md) | Read / Editorial field guide |
+| DOM-09 | [Manufacturing](domains/manufacturing.md) | Operate / Controlled workflow |
+| DOM-10 | [Logistics & Supply Chain](domains/logistics-supply-chain.md) | Operate / Signal room |
+| DOM-11 | [Healthcare](domains/healthcare.md) | Operate / Controlled workflow |
+| DOM-12 | [Real Estate & Construction](domains/real-estate-construction.md) | Operate / Portfolio lens |
+| DOM-13 | [Agriculture & AgriTech](domains/agriculture-agritech.md) | Operate / Branch desk |
+| DOM-14 | [Government & Public Services](domains/government-public-services.md) | Operate / Guided setup |
+| DOM-15 | [Hospitality & Travel](domains/hospitality-travel.md) | Operate / Guided setup |
+
+#### BFSI specialist overlays
+
+The parent DOM-01 is included automatically when selecting any BFSI overlay.
+
+| ID | Overlay | ID | Overlay |
+|---|---|---|---|
+| BFSI-01 | [Retail banking](domains/bfsi/retail-banking.md) | BFSI-07 | [Wealth management](domains/bfsi/wealth-management.md) |
+| BFSI-02 | [NBFC lending](domains/bfsi/nbfc-lending.md) | BFSI-08 | [Trade finance](domains/bfsi/trade-finance.md) |
+| BFSI-03 | [Gold loans](domains/bfsi/gold-loans.md) | BFSI-09 | [Regulatory technology](domains/bfsi/regulatory-technology.md) |
+| BFSI-04 | [Microfinance](domains/bfsi/microfinance.md) | BFSI-10 | [Risk management](domains/bfsi/risk-management.md) |
+| BFSI-05 | [Co-operative institutions](domains/bfsi/cooperative-institutions.md) | BFSI-11 | [Financial audit](domains/bfsi/financial-audit.md) |
+| BFSI-06 | [Digital payments](domains/bfsi/digital-payments.md) | BFSI-12 | [Treasury](domains/bfsi/treasury.md) |
+
+#### Cross-domain business modules
+
+Reusable discovery, workflow, rules, screen, exception and test guidance; not executable CRM/ERP engines.
+
+| ID | Module | ID | Module |
+|---|---|---|---|
+| BIZ-01 | [CRM & Sales](business-modules/crm-sales.md) | BIZ-09 | [Document Management](business-modules/document-management.md) |
+| BIZ-02 | [HRMS](business-modules/hrms.md) | BIZ-10 | [Identity & Access](business-modules/identity-access.md) |
+| BIZ-03 | [ERP & Accounting](business-modules/erp-accounting.md) | BIZ-11 | [Analytics & BI](business-modules/analytics-bi.md) |
+| BIZ-04 | [Procurement](business-modules/procurement.md) | BIZ-12 | [Asset Management](business-modules/asset-management.md) |
+| BIZ-05 | [Inventory](business-modules/inventory.md) | BIZ-13 | [Learning Management](business-modules/learning-management.md) |
+| BIZ-06 | [Project Management](business-modules/project-management.md) | BIZ-14 | [Customer Engagement](business-modules/customer-engagement.md) |
+| BIZ-07 | [Audit & Compliance](business-modules/audit-compliance.md) | BIZ-15 | [Booking & Scheduling](business-modules/booking-scheduling.md) |
+| BIZ-08 | [Service Management](business-modules/service-management.md) | BIZ-16 | [Workflow Automation](business-modules/workflow-automation.md) |
+
+### Copy-ready configuration
+
+Open the product repository (not the skill repository) in Codex:
+
+```text
+$producthero
+
+Build the approved requirements as an interactive static HTML application.
+Product: [name]
+Primary domain: [name or DOM-ID]
+Additional domains: [only if applicable]
+BFSI overlays: [if applicable]
+Business modules: [required modules only]
+Design: choose mode/direction per task; preserve approved tokens.
+Scope: [roles, main journeys, exceptions, approved rules, exclusions]
+
+Load only selected domain/business references and relevant lifecycle modules.
+Ask only material gaps. Reuse existing UI kit markup, local CSS and scoped
+handlers. Implement working approved interactions with synthetic data.
+Deliver runnable HTML, three application themes, traceability, actual
+test evidence and limitations. No external AI skills or auto-publication.
+```
+
+| Product | Domain(s) | Overlays | Business modules |
+|---|---|---|---|
+| NBFC Internal Audit | DOM-01 | BFSI-11; BFSI-03 only for gold appraisal | BIZ-07, BIZ-16, BIZ-11 |
+| PE/HF fund administration | DOM-02 + DOM-03 | None by default | BIZ-03, BIZ-09, BIZ-16 |
+| Branch camera monitoring | DOM-04 + DOM-01 | BFSI-03 if gold custody in scope | BIZ-12, BIZ-07 |
+| Learning platform | DOM-08 | None by default | BIZ-13, BIZ-14 |
+| FPO procurement | DOM-13 | None by default | BIZ-04, BIZ-05, BIZ-03 |
+| Retail online store | DOM-07 | None | BIZ-01, BIZ-05, BIZ-08 |
+| Healthcare appointments | DOM-11 | None | BIZ-15, BIZ-10 |
+| Factory operations | DOM-09 | None | BIZ-12, BIZ-05, BIZ-04 |
+
+For example: "Build an FPO produce procurement and member settlement prototype. Use Agriculture plus Procurement, Inventory and Accounting. Confirm grading, weights, price and settlement rules before implementation. Reuse the work queue, form and reconciliation patterns."
+
+### Optional local selection utility
+
+From the skill root:
+
+```bash
+python3 scripts/select_packs.py list
+python3 scripts/select_packs.py check
+python3 scripts/select_packs.py select --primary DOM-01 \
+  --bfsi BFSI-11 --business BIZ-07 \
+  --business BIZ-16 --business BIZ-11
+```
+
+The output is JSON listing selected IDs, local reference paths, design suggestions and deduplicated existing UI component IDs. It includes the BFSI parent when needed and rejects unknown or wrong-kind IDs. It does not write a project, load all pack contents, approve scope or build an application. Record selected IDs/rationale with the product's requirements; pass approved requirements to the build workflow. Skip this step for routine small edits.
+
+
 ### 1. Domain intelligence packs
 
-Load the relevant pack only when the requirements call for it. Each pack supplies discovery questions, rule-modeling guidance, personas, scenario families, research starting points, screen archetypes and design considerations. These are guidance, not pre-approved business policies or complete ready-made applications.
+The following five original packs illustrate the guidance structure in detail. Load relevant original or new packs only when requirements call for them. Each pack supplies discovery questions, rule-modeling guidance, personas, scenario families, research starting points, screen archetypes and design considerations. These are guidance, not pre-approved business policies or complete ready-made applications.
 
 | Domain | Typical prototype scope | Primary screen patterns |
 |---|---|---|
@@ -362,14 +467,13 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For this initial v1.6.1 bootstrap:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.7.0 draft comparison against the preceding v1.6.1 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --bootstrap
-python3 scripts/check_capabilities.py --bootstrap --release
+python3 scripts/check_capabilities.py --base-ref 907535602fee42b7104b6281ec81356c468f5f9d
 ```
 
-For future versions use `--base-ref <approved-prior-commit>` instead of `--bootstrap` (full Git commit SHA). The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
+That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
 
 ## Package map
 

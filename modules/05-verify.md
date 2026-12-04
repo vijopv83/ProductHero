@@ -12,3 +12,5 @@ For substantial verification load relevant [specialist contracts](../references/
 6. Record actual PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL per applicable check with command, environment, revision, expected/actual, evidence and next action. Classify mandatory (non-waivable), contextual (reasoned exception), finish (optional). Separate deterministic findings, heuristic judgment and measured results. Rerun affected checks after final edit.
 
 **Gate G3:** Mandatory acceptance and protected regression pass for release; otherwise explicit blockers/untested scope. Draft can be delivered with limitations, not release-ready. Read-only /critique, /ui-audit, /code-review and /finalize stop at findings unless edits separately authorized.
+
+Trace applicable selected-pack exceptions to project acceptance tests; check cross-domain conflicts and actual browser behavior. Loading a pack is not domain verification.
