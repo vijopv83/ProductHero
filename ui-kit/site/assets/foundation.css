@@ -44,6 +44,8 @@ a{color:var(--color-primary)}button,input,select,textarea{font:inherit} :focus-v
 .ph-field{display:grid;gap:5px;min-width:0}.ph-field input,.ph-field select,.ph-field textarea{width:100%;min-width:0}
 .ph-scroll{overflow:auto}.ph-num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
 .ph-table{width:100%;border-collapse:collapse;text-align:left}.ph-table th,.ph-table td{padding:10px;border-bottom:1px solid var(--ph-line);vertical-align:top}.ph-table th{background:var(--color-base-200)}
+/* daisyUI mutes table section text via color-mix; use the semantic foreground directly for readable headers, totals and inherited sort controls in every appearance. */
+.ph-table :is(thead,tfoot) :is(th,td){color:var(--color-base-content)}
 .ph-status{min-height:1.5em;overflow-wrap:anywhere}.ph-warning{border-inline-start:3px solid var(--color-warning);padding:8px 12px;background:var(--color-base-200)}
 .ph-kpi strong{font-size:1.5rem;display:block;font-variant-numeric:tabular-nums}.ph-kpi{padding:12px;border:1px solid var(--ph-line);border-radius:8px}
 .ph-evidence{padding:12px;border:1px dashed var(--ph-line);border-radius:8px}
