@@ -1,0 +1,21 @@
+{
+  "classification": "synthetic",
+  "currency": "INR",
+  "minor_unit_digits": 2,
+  "order_revenue_minor": 200000,
+  "variable_costs_minor": {
+    "product": 110000,
+    "packaging": 8000,
+    "shipping_subsidy": 12000,
+    "payment_fee": 4000,
+    "expected_return_cost": 6000
+  },
+  "monthly_fixed_cost_minor": 3000000,
+  "acquisition_cost_minor": 15000,
+  "order_volume_scenarios": [
+    50,
+    100,
+    200
+  ],
+  "limitations": "Illustrative arithmetic only; not actual jewellery costs, merchant pricing, tax advice or market research."
+}
