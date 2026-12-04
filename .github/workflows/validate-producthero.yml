@@ -150,6 +150,37 @@ jobs:
           path: standalone-results/
           if-no-files-found: warn
 
+  aurelia-showcase:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install approved local libraries
+        run: |
+          python -m pip install -r starter/requirements-dev.txt -r requirements-artifacts.txt
+          python -m playwright install --with-deps chromium
+      - name: Install pinned UI kit dependencies
+        working-directory: ui-kit
+        run: |
+          if [ -f package-lock.json ]; then npm ci; else npm install; fi
+      - name: Build Aurelia and execute actual verification
+        run: python examples/aurelia-studio/build_showcase.py aurelia-results
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: aurelia-showcase
+          path: aurelia-results/
+          if-no-files-found: warn
+
   acceptance-benchmark:
     runs-on: ubuntu-latest
     timeout-minutes: 20

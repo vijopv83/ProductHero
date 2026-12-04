@@ -1,5 +1,7 @@
 # ProductHero example library
 
+**Flagship:** [Aurelia Studio](aurelia-studio/README.md) — executable synthetic e-commerce storefront and staff workbench, artifact generation, local backend and test runner. Production commerce remains out of scope.
+
 Start with the [complete reference journey](review-journey/README.md), a runnable synthetic example; other domain exercises below are suggested prompts, not completed applications. All 135 capability contracts have a [cookbook exercise](capability-cookbook.md). Use synthetic data and review actual rules.
 
 | Scenario | Copyable prompt fragment | Expected artifacts |
