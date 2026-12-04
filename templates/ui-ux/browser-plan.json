@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "revision": "replace-with-candidate-sha",
+  "cases": [
+    {
+      "id": "review-light-360",
+      "url": "http://127.0.0.1:8000/index.html",
+      "width": 360,
+      "height": 800,
+      "context": "synthetic fixture; actual role/theme/state/density to confirm",
+      "steps": []
+    }
+  ]
+}

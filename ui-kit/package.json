@@ -1,0 +1,15 @@
+{
+  "name": "producthero-ui-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-info.mjs --pending && tailwindcss -i ./src/ui.css -o ./site/assets/daisyui.css --minify && node scripts/build-info.mjs",
+    "check": "node scripts/check.mjs"
+  },
+  "devDependencies": {
+    "tailwindcss": "4.1.18",
+    "@tailwindcss/cli": "4.1.18",
+    "daisyui": "5.8.3"
+  }
+}

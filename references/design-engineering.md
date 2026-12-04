@@ -1,22 +1,6 @@
-# Design engineering operating system
+# Design engineering — composition detail
 
-## Purpose
-
-Design is an engineering discipline and a product decision, not a decorative pass. The output must fit the user, domain, task, risk, information density, brand and static HTML/Tailwind constraints.
-
-## Routing modes
-
-| Mode | Use when | Code changes? | Required output |
-|---|---|---:|---|
-| Discover | New product, unclear users or weak design brief | No | UX discovery summary and design brief |
-| Shape | New screen or complex workflow | No | Wireframe, content inventory, screen/state matrix, open questions |
-| Craft | Approved design brief and composition | Yes | Implemented screen/component and tests |
-| Redesign | Existing screen needs improvement | Only after scope approval | Preservation inventory, refresh/reskin/rebuild recommendation, impact plan |
-| Critique-only | User asks for review or score | No | Severity-ranked findings and evidence |
-| Adapt | Responsive/mobile/tablet request | Yes, within scope | Breakpoint and touch behavior changes |
-| Unhappy-states | Missing loading/empty/error/conflict/offline states | Yes, within scope | State coverage and recovery behavior |
-| Polish | Existing screen needs refinement | Yes, within scope | Typography, rhythm, copy, icon, data-format and interaction refinements |
-| Finalize | Release/readiness review | No automatic fixes | Gate report: PASS/FAIL/NOT RUN/MANUAL/BLOCKED |
+[Design module](../modules/03-design.md) owns acceptance. [Native design](native-design.md) owns commands and surface craft; [UI standard](DESIGN.md) foundations; [governance](design-system-governance.md) tokens. Load this detail for substantial work.
 
 ## Discovery knobs
 
@@ -80,6 +64,6 @@ Choose from or adapt: operational work queue, financial workstation, maker-check
 
 Marketing landing pages may use a five-part scaffold (hero, proof, features, pricing/offer, CTA) only when suitable. Do not apply marketing-page structure to internal operational applications.
 
-## Persistent artifacts
+Reuse approved components or ProductHero UI kit before bespoke HTML. Record the composition contract in the existing design spec, not a duplicate design master.
 
-Maintain `design-system/brief.md`, `MASTER.md`, `tokens.json`, generated `tokens.css`, `components.md`, `decisions.md`, `preview.html`, `pages/<page>.md`, and `specs/<surface>.md`. The project master is the source of truth. Page overrides may add only justified differences and must not silently fork global tokens.
+For substantial Persuade/Experience work, extend the existing composition spec with the original art-direction, storyboard and motion contract in [expressive design](expressive-design.md). Select up to three task-appropriate directions, not only the three enterprise-oriented examples above. Preserve approved business/interaction contracts.

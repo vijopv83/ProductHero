@@ -72,6 +72,13 @@ class WorkflowPackageTests(unittest.TestCase):
         self.assertIn("progressive disclosure", text)
         self.assertIn("no required capability, safety rule or acceptance condition has been removed", text)
 
+    def test_native_design_scope_and_evidence(self):
+        reference = self.read("references/native-design.md")
+        for term in ["Persuade", "Operate", "Read", "Experience", "No external design skill", "Mandatory", "no source edits"]:
+            self.assertIn(term, reference)
+        for case in range(1, 11):
+            self.assertIn(f"ND-{case:02}", self.read("evals/design-skill-evals.md"))
+
     def test_evaluation_cases_cover_all_nine_patterns(self):
         text = self.read("evals/aihero-workflow-evals.md")
         for case in [f"AH-{i:02d}" for i in range(1, 13)]:

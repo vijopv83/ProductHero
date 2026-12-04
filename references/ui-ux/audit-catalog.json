@@ -1,0 +1,1165 @@
+{
+  "schema": 1,
+  "weights": {
+    "visual": 40,
+    "usability": 35,
+    "technical": 25
+  },
+  "categories": [
+    {
+      "id": "UI-01",
+      "name": "Visual consistency",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-01-01",
+          "description": "Consistent visual language across screens",
+          "expected": "Consistent visual language across screens",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare equivalent screens against approved design system; inspect screenshots and variants.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Align equivalent components to approved patterns."
+        },
+        {
+          "id": "UI-01-02",
+          "description": "Consistent header, sidebar, navigation and footer",
+          "expected": "Consistent header, sidebar, navigation and footer",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare equivalent screens against approved design system; inspect screenshots and variants.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Align equivalent components to approved patterns."
+        },
+        {
+          "id": "UI-01-03",
+          "description": "Consistent button, card and container styles",
+          "expected": "Consistent button, card and container styles",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare equivalent screens against approved design system; inspect screenshots and variants.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Align equivalent components to approved patterns."
+        },
+        {
+          "id": "UI-01-04",
+          "description": "Consistent page structure and alignment",
+          "expected": "Consistent page structure and alignment",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare equivalent screens against approved design system; inspect screenshots and variants.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Align equivalent components to approved patterns."
+        },
+        {
+          "id": "UI-01-05",
+          "description": "No unexplained visual deviations",
+          "expected": "No unexplained visual deviations",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare equivalent screens against approved design system; inspect screenshots and variants.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Align equivalent components to approved patterns."
+        }
+      ]
+    },
+    {
+      "id": "UI-02",
+      "name": "Typography",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-02-01",
+          "description": "Consistent font families",
+          "expected": "Consistent font families",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed fonts, hierarchy, weights, line heights and long content.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved type scale, wrapping and tabular figures."
+        },
+        {
+          "id": "UI-02-02",
+          "description": "Clear heading hierarchy",
+          "expected": "Clear heading hierarchy",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed fonts, hierarchy, weights, line heights and long content.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved type scale, wrapping and tabular figures."
+        },
+        {
+          "id": "UI-02-03",
+          "description": "Readable body text and labels",
+          "expected": "Readable body text and labels",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed fonts, hierarchy, weights, line heights and long content.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved type scale, wrapping and tabular figures."
+        },
+        {
+          "id": "UI-02-04",
+          "description": "Consistent font weights and line heights",
+          "expected": "Consistent font weights and line heights",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed fonts, hierarchy, weights, line heights and long content.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved type scale, wrapping and tabular figures."
+        },
+        {
+          "id": "UI-02-05",
+          "description": "No unintended clipping, overlap or truncation",
+          "expected": "No unintended clipping, overlap or truncation",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed fonts, hierarchy, weights, line heights and long content.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved type scale, wrapping and tabular figures."
+        }
+      ]
+    },
+    {
+      "id": "UI-03",
+      "name": "Colour and contrast",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-03-01",
+          "description": "Approved brand and semantic palette",
+          "expected": "Approved brand and semantic palette",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved tokens and actual rendered foreground/background pairs in each enabled theme; manual for complex backgrounds.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Correct semantic tokens and add non-colour cues."
+        },
+        {
+          "id": "UI-03-02",
+          "description": "Applicable text contrast requirements",
+          "expected": "Applicable text contrast requirements",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved tokens and actual rendered foreground/background pairs in each enabled theme; manual for complex backgrounds.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Correct semantic tokens and add non-colour cues."
+        },
+        {
+          "id": "UI-03-03",
+          "description": "Consistent success, warning, error and information colours",
+          "expected": "Consistent success, warning, error and information colours",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved tokens and actual rendered foreground/background pairs in each enabled theme; manual for complex backgrounds.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Correct semantic tokens and add non-colour cues."
+        },
+        {
+          "id": "UI-03-04",
+          "description": "All supported themes verified",
+          "expected": "All supported themes verified",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved tokens and actual rendered foreground/background pairs in each enabled theme; manual for complex backgrounds.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Correct semantic tokens and add non-colour cues."
+        },
+        {
+          "id": "UI-03-05",
+          "description": "Meaning not communicated through colour alone",
+          "expected": "Meaning not communicated through colour alone",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved tokens and actual rendered foreground/background pairs in each enabled theme; manual for complex backgrounds.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Correct semantic tokens and add non-colour cues."
+        }
+      ]
+    },
+    {
+      "id": "UI-04",
+      "name": "Spacing and layout",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-04-01",
+          "description": "Defined spacing scale",
+          "expected": "Defined spacing scale",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed spacing, screenshots and overflow across required widths/densities.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse spacing tokens and reflow content; retain required information."
+        },
+        {
+          "id": "UI-04-02",
+          "description": "Consistent padding and margins",
+          "expected": "Consistent padding and margins",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed spacing, screenshots and overflow across required widths/densities.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse spacing tokens and reflow content; retain required information."
+        },
+        {
+          "id": "UI-04-03",
+          "description": "Correct alignment and grid structure",
+          "expected": "Correct alignment and grid structure",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed spacing, screenshots and overflow across required widths/densities.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse spacing tokens and reflow content; retain required information."
+        },
+        {
+          "id": "UI-04-04",
+          "description": "No unintended clipping, overflow or overlap",
+          "expected": "No unintended clipping, overflow or overlap",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed spacing, screenshots and overflow across required widths/densities.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse spacing tokens and reflow content; retain required information."
+        },
+        {
+          "id": "UI-04-05",
+          "description": "Supported density modes remain usable",
+          "expected": "Supported density modes remain usable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect computed spacing, screenshots and overflow across required widths/densities.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse spacing tokens and reflow content; retain required information."
+        }
+      ]
+    },
+    {
+      "id": "UI-05",
+      "name": "Components",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-05-01",
+          "description": "Standard component patterns",
+          "expected": "Standard component patterns",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare component contracts and exercise applicable states.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse approved variants and scoped interaction handlers."
+        },
+        {
+          "id": "UI-05-02",
+          "description": "Consistent borders, corners and shadows",
+          "expected": "Consistent borders, corners and shadows",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare component contracts and exercise applicable states.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse approved variants and scoped interaction handlers."
+        },
+        {
+          "id": "UI-05-03",
+          "description": "Consistent modal, drawer and dropdown behaviour",
+          "expected": "Consistent modal, drawer and dropdown behaviour",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare component contracts and exercise applicable states.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse approved variants and scoped interaction handlers."
+        },
+        {
+          "id": "UI-05-04",
+          "description": "Complete interactive states",
+          "expected": "Complete interactive states",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare component contracts and exercise applicable states.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse approved variants and scoped interaction handlers."
+        },
+        {
+          "id": "UI-05-05",
+          "description": "Reusable components without unnecessary duplication",
+          "expected": "Reusable components without unnecessary duplication",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare component contracts and exercise applicable states.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reuse approved variants and scoped interaction handlers."
+        }
+      ]
+    },
+    {
+      "id": "UI-06",
+      "name": "Iconography",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-06-01",
+          "description": "Consistent icon family or approved conventions",
+          "expected": "Consistent icon family or approved conventions",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect equivalent actions, sizing and accessible names across themes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved icon family and explicit accessible labels."
+        },
+        {
+          "id": "UI-06-02",
+          "description": "Consistent icon sizes and strokes",
+          "expected": "Consistent icon sizes and strokes",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect equivalent actions, sizing and accessible names across themes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved icon family and explicit accessible labels."
+        },
+        {
+          "id": "UI-06-03",
+          "description": "Equivalent actions use equivalent icons",
+          "expected": "Equivalent actions use equivalent icons",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect equivalent actions, sizing and accessible names across themes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved icon family and explicit accessible labels."
+        },
+        {
+          "id": "UI-06-04",
+          "description": "Icon-only controls have accessible names",
+          "expected": "Icon-only controls have accessible names",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect equivalent actions, sizing and accessible names across themes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved icon family and explicit accessible labels."
+        },
+        {
+          "id": "UI-06-05",
+          "description": "Icons recognizable across themes",
+          "expected": "Icons recognizable across themes",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Inspect equivalent actions, sizing and accessible names across themes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use approved icon family and explicit accessible labels."
+        }
+      ]
+    },
+    {
+      "id": "UI-07",
+      "name": "Design system",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-07-01",
+          "description": "Centralized design tokens",
+          "expected": "Centralized design tokens",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare design master, tokens, version and approved exceptions against source.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Centralize tokens and document approved changes."
+        },
+        {
+          "id": "UI-07-02",
+          "description": "Reusable component patterns",
+          "expected": "Reusable component patterns",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare design master, tokens, version and approved exceptions against source.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Centralize tokens and document approved changes."
+        },
+        {
+          "id": "UI-07-03",
+          "description": "Controlled brand and theme overrides",
+          "expected": "Controlled brand and theme overrides",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare design master, tokens, version and approved exceptions against source.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Centralize tokens and document approved changes."
+        },
+        {
+          "id": "UI-07-04",
+          "description": "No unauthorized styling deviations",
+          "expected": "No unauthorized styling deviations",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare design master, tokens, version and approved exceptions against source.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Centralize tokens and document approved changes."
+        },
+        {
+          "id": "UI-07-05",
+          "description": "Design changes documented and versioned",
+          "expected": "Design changes documented and versioned",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare design master, tokens, version and approved exceptions against source.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Centralize tokens and document approved changes."
+        }
+      ]
+    },
+    {
+      "id": "UI-08",
+      "name": "Visual hierarchy",
+      "group": "visual",
+      "checks": [
+        {
+          "id": "UI-08-01",
+          "description": "Primary actions immediately identifiable",
+          "expected": "Primary actions immediately identifiable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Review actual task screens and primary actions against approved journey.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Prioritize essential actions and remove competing emphasis."
+        },
+        {
+          "id": "UI-08-02",
+          "description": "Primary and secondary actions distinguishable",
+          "expected": "Primary and secondary actions distinguishable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Review actual task screens and primary actions against approved journey.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Prioritize essential actions and remove competing emphasis."
+        },
+        {
+          "id": "UI-08-03",
+          "description": "Important information appropriately prominent",
+          "expected": "Important information appropriately prominent",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Review actual task screens and primary actions against approved journey.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Prioritize essential actions and remove competing emphasis."
+        },
+        {
+          "id": "UI-08-04",
+          "description": "Related information logically grouped",
+          "expected": "Related information logically grouped",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Review actual task screens and primary actions against approved journey.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Prioritize essential actions and remove competing emphasis."
+        },
+        {
+          "id": "UI-08-05",
+          "description": "Avoid unnecessary decoration and competing emphasis",
+          "expected": "Avoid unnecessary decoration and competing emphasis",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Review actual task screens and primary actions against approved journey.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Prioritize essential actions and remove competing emphasis."
+        }
+      ]
+    },
+    {
+      "id": "UX-01",
+      "name": "Navigation and information architecture",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-01-01",
+          "description": "Menu grouping reflects business functions",
+          "expected": "Menu grouping reflects business functions",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise navigation destinations, context and back paths for each role.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Correct route/link and active state without losing approved destinations."
+        },
+        {
+          "id": "UX-01-02",
+          "description": "Current page and active navigation identifiable",
+          "expected": "Current page and active navigation identifiable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise navigation destinations, context and back paths for each role.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Correct route/link and active state without losing approved destinations."
+        },
+        {
+          "id": "UX-01-03",
+          "description": "Consistent navigation terminology",
+          "expected": "Consistent navigation terminology",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise navigation destinations, context and back paths for each role.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Correct route/link and active state without losing approved destinations."
+        },
+        {
+          "id": "UX-01-04",
+          "description": "Search, filters and breadcrumbs where applicable",
+          "expected": "Search, filters and breadcrumbs where applicable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise navigation destinations, context and back paths for each role.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Correct route/link and active state without losing approved destinations."
+        },
+        {
+          "id": "UX-01-05",
+          "description": "Back navigation preserves appropriate context",
+          "expected": "Back navigation preserves appropriate context",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise navigation destinations, context and back paths for each role.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Correct route/link and active state without losing approved destinations."
+        }
+      ]
+    },
+    {
+      "id": "UX-02",
+      "name": "Business workflows",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-02-01",
+          "description": "Critical user journeys implemented",
+          "expected": "Critical user journeys implemented",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute approved positive and exception task journeys; assert business outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "critical",
+          "remediation": "Restore approved transitions, controls and ownership."
+        },
+        {
+          "id": "UX-02-02",
+          "description": "Logical business sequences",
+          "expected": "Logical business sequences",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute approved positive and exception task journeys; assert business outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore approved transitions, controls and ownership."
+        },
+        {
+          "id": "UX-02-03",
+          "description": "Avoid unnecessary steps and duplicate entry",
+          "expected": "Avoid unnecessary steps and duplicate entry",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute approved positive and exception task journeys; assert business outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore approved transitions, controls and ownership."
+        },
+        {
+          "id": "UX-02-04",
+          "description": "Approval, rejection and exception paths represented",
+          "expected": "Approval, rejection and exception paths represented",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute approved positive and exception task journeys; assert business outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore approved transitions, controls and ownership."
+        },
+        {
+          "id": "UX-02-05",
+          "description": "Next action and responsible user identifiable",
+          "expected": "Next action and responsible user identifiable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute approved positive and exception task journeys; assert business outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore approved transitions, controls and ownership."
+        }
+      ]
+    },
+    {
+      "id": "UX-03",
+      "name": "Forms and data entry",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-03-01",
+          "description": "Clear labels and mandatory indicators",
+          "expected": "Clear labels and mandatory indicators",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise empty, invalid, valid and recoverable input paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Fix labels, validation and draft recovery."
+        },
+        {
+          "id": "UX-03-02",
+          "description": "Appropriate input types, defaults and validation",
+          "expected": "Appropriate input types, defaults and validation",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise empty, invalid, valid and recoverable input paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Fix labels, validation and draft recovery."
+        },
+        {
+          "id": "UX-03-03",
+          "description": "Actionable field-level errors",
+          "expected": "Actionable field-level errors",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise empty, invalid, valid and recoverable input paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Fix labels, validation and draft recovery."
+        },
+        {
+          "id": "UX-03-04",
+          "description": "Appropriate grouping and draft handling",
+          "expected": "Appropriate grouping and draft handling",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise empty, invalid, valid and recoverable input paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Fix labels, validation and draft recovery."
+        },
+        {
+          "id": "UX-03-05",
+          "description": "Entered information survives recoverable errors",
+          "expected": "Entered information survives recoverable errors",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise empty, invalid, valid and recoverable input paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Fix labels, validation and draft recovery."
+        }
+      ]
+    },
+    {
+      "id": "UX-04",
+      "name": "UI states and feedback",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-04-01",
+          "description": "Loading and progress states",
+          "expected": "Loading and progress states",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise required state fixtures and verify real rendered feedback.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Implement missing applicable states and recovery actions."
+        },
+        {
+          "id": "UX-04-02",
+          "description": "Empty and no-result states",
+          "expected": "Empty and no-result states",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise required state fixtures and verify real rendered feedback.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Implement missing applicable states and recovery actions."
+        },
+        {
+          "id": "UX-04-03",
+          "description": "Error, timeout and offline states where applicable",
+          "expected": "Error, timeout and offline states where applicable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise required state fixtures and verify real rendered feedback.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Implement missing applicable states and recovery actions."
+        },
+        {
+          "id": "UX-04-04",
+          "description": "Success and completion feedback",
+          "expected": "Success and completion feedback",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise required state fixtures and verify real rendered feedback.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Implement missing applicable states and recovery actions."
+        },
+        {
+          "id": "UX-04-05",
+          "description": "Disabled, read-only, permission-denied and partial states",
+          "expected": "Disabled, read-only, permission-denied and partial states",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise required state fixtures and verify real rendered feedback.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Implement missing applicable states and recovery actions."
+        }
+      ]
+    },
+    {
+      "id": "UX-05",
+      "name": "Error prevention and recovery",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-05-01",
+          "description": "Destructive-action safeguards",
+          "expected": "Destructive-action safeguards",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run negative, duplicate, cancellation and recovery paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Guard invalid operations and preserve unsaved data."
+        },
+        {
+          "id": "UX-05-02",
+          "description": "Duplicate submission prevention",
+          "expected": "Duplicate submission prevention",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run negative, duplicate, cancellation and recovery paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Guard invalid operations and preserve unsaved data."
+        },
+        {
+          "id": "UX-05-03",
+          "description": "Invalid business-action prevention",
+          "expected": "Invalid business-action prevention",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run negative, duplicate, cancellation and recovery paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Guard invalid operations and preserve unsaved data."
+        },
+        {
+          "id": "UX-05-04",
+          "description": "Recovery or undo where appropriate",
+          "expected": "Recovery or undo where appropriate",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run negative, duplicate, cancellation and recovery paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Guard invalid operations and preserve unsaved data."
+        },
+        {
+          "id": "UX-05-05",
+          "description": "Unsaved changes protection",
+          "expected": "Unsaved changes protection",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run negative, duplicate, cancellation and recovery paths.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Guard invalid operations and preserve unsaved data."
+        }
+      ]
+    },
+    {
+      "id": "UX-06",
+      "name": "Content and microcopy",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-06-01",
+          "description": "Accurate business terminology",
+          "expected": "Accurate business terminology",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved glossary and formatted data with screens and messages.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use precise terminology and actionable feedback."
+        },
+        {
+          "id": "UX-06-02",
+          "description": "Clear action-oriented labels",
+          "expected": "Clear action-oriented labels",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved glossary and formatted data with screens and messages.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use precise terminology and actionable feedback."
+        },
+        {
+          "id": "UX-06-03",
+          "description": "Concise actionable messages",
+          "expected": "Concise actionable messages",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved glossary and formatted data with screens and messages.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use precise terminology and actionable feedback."
+        },
+        {
+          "id": "UX-06-04",
+          "description": "Consistent financial, numerical and date formats",
+          "expected": "Consistent financial, numerical and date formats",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved glossary and formatted data with screens and messages.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use precise terminology and actionable feedback."
+        },
+        {
+          "id": "UX-06-05",
+          "description": "No inappropriate placeholders or raw technical errors",
+          "expected": "No inappropriate placeholders or raw technical errors",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Compare approved glossary and formatted data with screens and messages.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Use precise terminology and actionable feedback."
+        }
+      ]
+    },
+    {
+      "id": "UX-07",
+      "name": "User control and efficiency",
+      "group": "usability",
+      "checks": [
+        {
+          "id": "UX-07-01",
+          "description": "Cancel or exit unfinished operations",
+          "expected": "Cancel or exit unfinished operations",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute frequent and cancelled tasks, reload and preference journeys.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Preserve context and reduce unnecessary friction."
+        },
+        {
+          "id": "UX-07-02",
+          "description": "Frequent actions easily accessible",
+          "expected": "Frequent actions easily accessible",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute frequent and cancelled tasks, reload and preference journeys.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Preserve context and reduce unnecessary friction."
+        },
+        {
+          "id": "UX-07-03",
+          "description": "Search, sorting, filters and bulk actions work",
+          "expected": "Search, sorting, filters and bulk actions work",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute frequent and cancelled tasks, reload and preference journeys.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Preserve context and reduce unnecessary friction."
+        },
+        {
+          "id": "UX-07-04",
+          "description": "User preferences persist where required",
+          "expected": "User preferences persist where required",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute frequent and cancelled tasks, reload and preference journeys.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Preserve context and reduce unnecessary friction."
+        },
+        {
+          "id": "UX-07-05",
+          "description": "Critical tasks meet agreed usability expectations",
+          "expected": "Critical tasks meet agreed usability expectations",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute frequent and cancelled tasks, reload and preference journeys.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Preserve context and reduce unnecessary friction."
+        }
+      ]
+    },
+    {
+      "id": "QA-01",
+      "name": "Responsive UI",
+      "group": "technical",
+      "checks": [
+        {
+          "id": "QA-01-01",
+          "description": "Supported mobile layouts function",
+          "expected": "Supported mobile layouts function",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Render required profiles and inspect actual layout and task outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Adapt navigation, tables and forms without hiding required content."
+        },
+        {
+          "id": "QA-01-02",
+          "description": "Supported tablet layouts function",
+          "expected": "Supported tablet layouts function",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Render required profiles and inspect actual layout and task outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Adapt navigation, tables and forms without hiding required content."
+        },
+        {
+          "id": "QA-01-03",
+          "description": "Desktop and widescreen layouts function",
+          "expected": "Desktop and widescreen layouts function",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Render required profiles and inspect actual layout and task outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Adapt navigation, tables and forms without hiding required content."
+        },
+        {
+          "id": "QA-01-04",
+          "description": "Tables, forms and navigation adapt",
+          "expected": "Tables, forms and navigation adapt",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Render required profiles and inspect actual layout and task outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Adapt navigation, tables and forms without hiding required content."
+        },
+        {
+          "id": "QA-01-05",
+          "description": "No unintended scrolling or broken layouts",
+          "expected": "No unintended scrolling or broken layouts",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Render required profiles and inspect actual layout and task outcomes.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Adapt navigation, tables and forms without hiding required content."
+        }
+      ]
+    },
+    {
+      "id": "QA-02",
+      "name": "Accessibility",
+      "group": "technical",
+      "checks": [
+        {
+          "id": "QA-02-01",
+          "description": "Keyboard navigation and logical focus order",
+          "expected": "Keyboard navigation and logical focus order",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run browser checks plus keyboard, focus, contrast, zoom and manual/assistive review.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Use semantic controls, visible focus, accessible alternatives and contrast fixes."
+        },
+        {
+          "id": "QA-02-02",
+          "description": "Visible unobscured focus",
+          "expected": "Visible unobscured focus",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run browser checks plus keyboard, focus, contrast, zoom and manual/assistive review.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Use semantic controls, visible focus, accessible alternatives and contrast fixes."
+        },
+        {
+          "id": "QA-02-03",
+          "description": "Accessible names, labels and semantic structure",
+          "expected": "Accessible names, labels and semantic structure",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run browser checks plus keyboard, focus, contrast, zoom and manual/assistive review.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Use semantic controls, visible focus, accessible alternatives and contrast fixes."
+        },
+        {
+          "id": "QA-02-04",
+          "description": "Applicable contrast and target-size requirements",
+          "expected": "Applicable contrast and target-size requirements",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run browser checks plus keyboard, focus, contrast, zoom and manual/assistive review.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Use semantic controls, visible focus, accessible alternatives and contrast fixes."
+        },
+        {
+          "id": "QA-02-05",
+          "description": "Zoom, reflow and additional applicable accessibility checks",
+          "expected": "Zoom, reflow and additional applicable accessibility checks",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Run browser checks plus keyboard, focus, contrast, zoom and manual/assistive review.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Use semantic controls, visible focus, accessible alternatives and contrast fixes."
+        }
+      ]
+    },
+    {
+      "id": "QA-03",
+      "name": "Performance",
+      "group": "technical",
+      "checks": [
+        {
+          "id": "QA-03-01",
+          "description": "Loading meets agreed prototype budgets",
+          "expected": "Loading meets agreed prototype budgets",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Measure agreed budgets with controlled fixtures; repeated operations and memory where supported.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reduce unnecessary work; clean up resources and retest."
+        },
+        {
+          "id": "QA-03-02",
+          "description": "Interactions respond within agreed limits",
+          "expected": "Interactions respond within agreed limits",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Measure agreed budgets with controlled fixtures; repeated operations and memory where supported.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reduce unnecessary work; clean up resources and retest."
+        },
+        {
+          "id": "QA-03-03",
+          "description": "No unexpected layout shifts",
+          "expected": "No unexpected layout shifts",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Measure agreed budgets with controlled fixtures; repeated operations and memory where supported.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reduce unnecessary work; clean up resources and retest."
+        },
+        {
+          "id": "QA-03-04",
+          "description": "Large mock datasets remain usable",
+          "expected": "Large mock datasets remain usable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Measure agreed budgets with controlled fixtures; repeated operations and memory where supported.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reduce unnecessary work; clean up resources and retest."
+        },
+        {
+          "id": "QA-03-05",
+          "description": "Repeated operations do not introduce material memory growth",
+          "expected": "Repeated operations do not introduce material memory growth",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Measure agreed budgets with controlled fixtures; repeated operations and memory where supported.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Reduce unnecessary work; clean up resources and retest."
+        }
+      ]
+    },
+    {
+      "id": "QA-04",
+      "name": "Role-based experience",
+      "group": "technical",
+      "checks": [
+        {
+          "id": "QA-04-01",
+          "description": "Navigation reflects responsibilities",
+          "expected": "Navigation reflects responsibilities",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise allowed and denied actions across explicit synthetic identities/contexts.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Restore approved permissions and context; label simulation."
+        },
+        {
+          "id": "QA-04-02",
+          "description": "Actions respect simulated role and workflow permissions",
+          "expected": "Actions respect simulated role and workflow permissions",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise allowed and denied actions across explicit synthetic identities/contexts.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Restore approved permissions and context; label simulation."
+        },
+        {
+          "id": "QA-04-03",
+          "description": "Sensitive information represented or masked appropriately",
+          "expected": "Sensitive information represented or masked appropriately",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise allowed and denied actions across explicit synthetic identities/contexts.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Restore approved permissions and context; label simulation."
+        },
+        {
+          "id": "QA-04-04",
+          "description": "Maker-checker and independent approval clear",
+          "expected": "Maker-checker and independent approval clear",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise allowed and denied actions across explicit synthetic identities/contexts.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Restore approved permissions and context; label simulation."
+        },
+        {
+          "id": "QA-04-05",
+          "description": "Tenant, branch, fund and other contexts identifiable",
+          "expected": "Tenant, branch, fund and other contexts identifiable",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Exercise allowed and denied actions across explicit synthetic identities/contexts.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "high",
+          "remediation": "Restore approved permissions and context; label simulation."
+        }
+      ]
+    },
+    {
+      "id": "QA-05",
+      "name": "Compatibility and regression",
+      "group": "technical",
+      "checks": [
+        {
+          "id": "QA-05-01",
+          "description": "Supported browsers or engines tested",
+          "expected": "Supported browsers or engines tested",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute supported browser matrix, approved baseline diff and protected regression.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore missing behavior or obtain explicit approval; retest."
+        },
+        {
+          "id": "QA-05-02",
+          "description": "No unapproved visual regression",
+          "expected": "No unapproved visual regression",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute supported browser matrix, approved baseline diff and protected regression.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore missing behavior or obtain explicit approval; retest."
+        },
+        {
+          "id": "QA-05-03",
+          "description": "No unapproved feature removal",
+          "expected": "No unapproved feature removal",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute supported browser matrix, approved baseline diff and protected regression.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "critical",
+          "remediation": "Restore missing behavior or obtain explicit approval; retest."
+        },
+        {
+          "id": "QA-05-04",
+          "description": "Existing workflows and preferences functional",
+          "expected": "Existing workflows and preferences functional",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute supported browser matrix, approved baseline diff and protected regression.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore missing behavior or obtain explicit approval; retest."
+        },
+        {
+          "id": "QA-05-05",
+          "description": "Findings retested after remediation",
+          "expected": "Findings retested after remediation",
+          "applicability": "Enumerate required applicable screen/role/state/theme/viewport instances in approved scope; exclusions require owner approval and rationale.",
+          "method": "Execute supported browser matrix, approved baseline diff and protected regression.",
+          "evidence": "Actual observed result with case/instance, revision, method and local evidence reference; no inferred pass.",
+          "severity": "medium",
+          "remediation": "Restore missing behavior or obtain explicit approval; retest."
+        }
+      ]
+    }
+  ],
+  "mandatoryGates": [
+    "critical-defects",
+    "high-blockers",
+    "required-screens",
+    "critical-workflows",
+    "primary-navigation",
+    "feature-preservation",
+    "visual-regression",
+    "required-roles",
+    "required-themes",
+    "required-viewports",
+    "audit-evidence",
+    "limitations-disclosed",
+    "approvals-recorded"
+  ]
+}

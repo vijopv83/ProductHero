@@ -1,0 +1,1048 @@
+{
+  "schema": 1,
+  "version": "1.9.5",
+  "baseline_version": "1.9.4",
+  "baseline_ref": "6cdb4c59623e88bf6189ee27db9a1ec39673aacb",
+  "records": [
+    {
+      "id": "CAP-001",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-002",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-003",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-004",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-005",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-006",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-007",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-008",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-009",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-010",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-011",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-012",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-013",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-014",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-015",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-016",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-017",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-018",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-019",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-020",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-021",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-022",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-023",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-024",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-025",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-026",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-027",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-028",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-029",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-030",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-031",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-032",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-033",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-034",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-035",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-036",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-037",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-038",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-039",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-040",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-041",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-042",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-043",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-044",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-045",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-046",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-047",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-048",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-049",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-050",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-051",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-052",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-053",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-054",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-055",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-056",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-057",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-058",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-059",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-060",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-061",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-062",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-063",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-064",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-065",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-066",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-067",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-068",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-069",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-070",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-071",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-072",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-073",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-074",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-075",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-076",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-077",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-078",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-079",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-080",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-081",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-082",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-083",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-084",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-085",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-086",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-087",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-088",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-089",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-090",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-091",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-092",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-093",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-094",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-095",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-096",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-097",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-098",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-099",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-100",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-101",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-102",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-103",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-104",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-105",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-106",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-107",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-108",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-109",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-110",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-111",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-112",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-113",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-114",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-115",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-116",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-117",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-118",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-119",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-120",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-121",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-122",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-123",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-124",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-125",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-126",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-127",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-128",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-129",
+      "disposition": "retained",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-130",
+      "disposition": "added",
+      "rationale": "Prior contract retained or new advanced evidence capability; behavioral evaluation pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    }
+  ]
+}

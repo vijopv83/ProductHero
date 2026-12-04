@@ -19,12 +19,7 @@ A question cannot be settled by discussion or research: interaction feel, page s
 
 ## Track B: `/prototype` — durable stakeholder walkthrough prototype
 
-This is the Product Prototype OS's normal deliverable. It is not throwaway.
-- Keep it in the project's versioned prototype/site path.
-- Maintain approved feature IDs, requirements, business rules, three themes, resettable synthetic scenarios, docs and browser regression tests.
-- Preserve prior approved functionality and use change impact analysis.
-- Make it suitable for client, developer and tester walkthroughs and static GitHub Pages deployment.
-- Label simulated roles, calculations, integrations and AI behavior honestly.
+This is the durable stakeholder walkthrough prototype, not throwaway. [Build HTML](../modules/04-build-html.md) owns implementation and [verify](../modules/05-verify.md) acceptance. Use actual versioned entry point and approved requirement/feature/test IDs.
 
 ## Route
 Use `/experiment` to answer a design/logic question. Use `/prototype` to deliver or extend the persistent walkthrough artifact. Use `/improve` for a defect or change in an existing durable prototype; do not use an experiment to mask a production bug.

@@ -1,6 +1,6 @@
 # Design-system governance
 
-## Design brief and modes
+## Design brief and modes (substantial work only)
 
 Before a substantial new surface, maintain `design-system/brief.md` with product purpose, primary user/task, ranked design principles, brand constraints, target devices, density, success metric and out-of-scope items. For each screen, maintain a composition spec and state matrix. Route work through discover, shape, craft, redesign, critique-only, adapt, unhappy-states, polish or finalize. Critique-only must not modify source.
 
@@ -58,3 +58,7 @@ Before changing the design system:
 7. Update decision records and release notes.
 
 Do not overwrite an existing `MASTER.md`, tokens file or page override merely because a generator can recreate it. Read and reconcile first.
+
+For new projects map UI kit daisyUI semantic variables to approved tokens; do not mix competing libraries. See [UI kit](../ui-kit/README.md) and [design module](../modules/03-design.md).
+
+For new visual identity or approved changes see [native palette system](palette-system.md). Palette and appearance are separate, exact custom overrides must pass semantic contrast checks, and approved existing tokens retain precedence. Never silently recolour existing applications.

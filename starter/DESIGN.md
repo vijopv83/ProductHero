@@ -15,7 +15,7 @@ For every new project or material redesign, produce:
 - `design-system/pages/<page>.md` — only justified page-specific deviations.
 - `design-system/preview.html` — preview of tokens and the three themes.
 
-Use the optional UI UX Pro Max engine when installed. Its search results must be verified and recorded. If unavailable, use local defaults and say the external design search was not run.
+Use ProductHero's native design directions and design studio. Record task fit and approved design rationale; no external skill is needed.
 
 ## Default foundations
 
@@ -89,4 +89,4 @@ Test at 360/375, 768, 1024 and 1440 CSS px; add relevant breakpoints for the pro
 
 ## Technology and licensing
 
-Compile Tailwind locally and pin dependencies. Use relative paths for GitHub Pages. No runtime CDN. Do not redistribute paid Tailwind Plus markup. UI UX Pro Max is an optional MIT-licensed upstream project; this package does not vendor its code or datasets. Follow `references/ui-ux-pro-max-integration.md` for optional integration and attribution.
+Compile Tailwind locally and pin dependencies. Use relative paths for GitHub Pages. No runtime CDN. Do not redistribute paid Tailwind Plus markup.

@@ -1,0 +1,2 @@
+.palette-swatch{padding:14px;border:1px solid var(--ph-line);border-radius:8px;display:grid;gap:5px;overflow-wrap:anywhere}.palette-status{display:inline-block;padding:3px 8px;border-radius:5px}.palette-status.success{background:var(--color-success);color:var(--color-success-content)}.palette-status.warning{background:var(--color-warning);color:var(--color-warning-content)}.palette-status.error{background:var(--color-error);color:var(--color-error-content)}
+html[data-palette] a{text-decoration:underline}

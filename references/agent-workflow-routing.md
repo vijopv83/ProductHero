@@ -1,18 +1,25 @@
-# Workflow routing quick reference
+# Workflow routing — situation first
 
-| Situation | Route | Output | Do not do |
-|---|---|---|---|
-| Vague idea, one-session decision | `/grill-me` | Confirmed decisions, assumptions, open questions | Draft a full plan before clarifying |
-| Large, multi-session unclear effort | `/wayfinder` | Decision map and tickets | Implement inside decision tickets |
-| External facts block a decision | `/research` | Cited, dated report | Endless browsing or unsourced conclusions |
-| Visual/behavior question cannot be discussed | `/experiment` | Disposable runnable evidence | Harden into production |
-| Need permanent stakeholder demo | `/prototype` | Versioned static HTML walkthrough | Treat as throwaway |
-| Missing knowledge belongs to another person | `/to-questionnaire` | Targeted questionnaire | Guess or ask the user to invent their answer |
-| Work must move to another session/person/repo | `/handoff` | Portable context file | Create redundant handoffs for same-session work |
-| User wants sustained capability development | `/teach` | Learning workspace and progress records | Claim mastery from reading |
-| User signals confusion | `/wait-what` | Plain-English re-pitch | Auto-invoke or simply truncate |
-| Editing agent-readable docs | `/writing-for-agents` | Clear, tested instruction artifact | Optimize word count at cost of behavior |
+Load only the matching workflow and module. Explicit read-only requests never authorize edits. The master owns aliases and boundaries; this table owns selection. No external skill execution.
 
-## Shared lifecycle
+| User situation | Workflow | First output |
+|---|---|---|
+| Vague idea or feature; user holds the missing context | `/grill-me` | Decision questions and clarified choices |
+| Large effort spanning sessions; route is unclear | `/wayfinder` | Decision map, dependencies and unresolved questions |
+| External facts block a decision | `/research` | Bounded, cited research report |
+| A client/domain expert holds missing facts | `/to-questionnaire` | Targeted questionnaire for that recipient |
+| Visual/behavioral question cannot be settled by talking | `/experiment` | Small disposable, runnable evidence |
+| Need a permanent stakeholder walkthrough | `/prototype` | Versioned static HTML prototype |
+| Need to transfer work to another context/person | `/handoff` | Portable handoff file |
+| User wants sustained capability development | `/teach` | Cited learning workspace and practice plan |
+| User signals they do not understand | `/wait-what` | Plain-English re-explanation |
+| Editing any document an agent must follow | `/writing-for-agents` | Tested, clear instruction artifact |
+| Request is already clear and bounded | `/plan` or `/improve` | Scoped implementation plan |
+| Approved HTML build | `/build`, `/prototype` | Runnable entry point and approved behavior; verify and deliver |
+| Existing approved change | `/import`, `/improve` | Protected baseline, scoped diff and regression |
+| Failure with uncertain cause | `/debug`, `/tdd` | Reproduction, classification and supported root cause |
+| Read-only assessment | `/critique`, `/ui-audit`, `/code-review` | Findings without edits |
+| New product or investment | `/viability` | Evidence, scenarios and proceed/validate/pivot/stop |
+| ProductHero itself changes | capability preservation gate | Baseline comparison, disposition per ID and actual evidence |
 
-`grill-me` / `research` / `to-questionnaire` / `experiment` → decisions and evidence → `wayfinder` if multi-session → `plan` → durable `/prototype` → test/review → handoff/release. This is a routing aid, not a mandatory linear waterfall; use only the steps needed for the task.
+Use [module map](../modules/README.md). For agent-readable documents always apply [writing-for-agents](../workflows/09-writing-for-agents.md). Do not force a full lifecycle on clear small changes.

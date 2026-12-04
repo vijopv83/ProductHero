@@ -50,7 +50,7 @@ This is a heuristic decision aid, not a scientific metric. Record the rationale 
 
 ### 3. Choose density, motion and variance
 
-Use a consistent 1–10 scale if the external engine supports it:
+Use a consistent 1–10 scale:
 - Density: 1 = spacious, 10 = highly compact. Keep body text readable; increase density through layout and information hierarchy, not tiny text.
 - Motion: 1 = minimal, 10 = expressive. Enterprise workflows normally use low motion; motion must clarify state and respect reduced-motion settings.
 - Visual variance: 1 = conservative, 10 = experimental. Regulated and operational systems usually need restrained variance; marketing or consumer experiences may justify more.
@@ -86,11 +86,11 @@ Examples to test for—not universal prohibitions:
 - Vision AI: avoid implying a simulated feed is live, hiding event confidence/uncertainty, treating detections as facts without review, or using a dark-only design without theme parity.
 - General SaaS: avoid dashboard overload, excessive cards, unclear primary actions and empty states without recovery paths.
 
-## Optional external search
+## Native direction selection
 
-Follow `ui-ux-pro-max-integration.md`. Use a broad design-system query for a new product, targeted UX queries for a specific problem, and `html-tailwind` for implementation guidance. Verify search result identity and relevance. Retry once. If still irrelevant or unavailable, use local guidance and record the fallback.
+Use [native design directions](design-directions-catalog.md) and the [native design studio](native-design.md). Select by actual task, domain, evidence and approved brand. No external search engine or skill is required. For new prototypes choose ProductHero UI kit patterns after deciding task fit; daisyUI is an implementation foundation, not a substitute for UX. Preserve existing approved libraries.
 
-## Persistent outputs
+## Persistent outputs (substantial designs only)
 
 Create or reconcile:
 - `design-system/MASTER.md`

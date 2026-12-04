@@ -1,0 +1,2781 @@
+{
+  "schema": 1,
+  "version": "1.9.5",
+  "capabilities": [
+    {
+      "id": "CAP-001",
+      "module": "requirements",
+      "name": "Intent routing",
+      "contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/agent-workflow-routing.md",
+          "anchors": [
+            "User situation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-001"
+      }
+    },
+    {
+      "id": "CAP-002",
+      "module": "requirements",
+      "name": "Guided discovery",
+      "contract": "Ask bounded high-value questions, reuse answers and stop when material decisions are clear.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/01-grill-me.md",
+          "anchors": [
+            "grill-me"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-002"
+      }
+    },
+    {
+      "id": "CAP-003",
+      "module": "requirements",
+      "name": "Decision mapping",
+      "contract": "Keep multi-session destination, decisions, fog and out-of-scope separate from implementation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/02-wayfinder.md",
+          "anchors": [
+            "planning-only"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-003"
+      }
+    },
+    {
+      "id": "CAP-004",
+      "module": "requirements",
+      "name": "Stakeholder questionnaire",
+      "contract": "Ask atomic questions of one fact owner, mark unknowns and never invent answers.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/05-to-questionnaire.md",
+          "anchors": [
+            "one recipient"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-004"
+      }
+    },
+    {
+      "id": "CAP-005",
+      "module": "requirements",
+      "name": "Business requirements and traceability",
+      "contract": "Model actors, workflows, states, exceptions, rules, permissions, fields, stable IDs and observable acceptance.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/01-requirements.md",
+          "anchors": [
+            "Stable IDs"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-005"
+      }
+    },
+    {
+      "id": "CAP-006",
+      "module": "requirements",
+      "name": "Product and project management",
+      "contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "critical path"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-006"
+      }
+    },
+    {
+      "id": "CAP-007",
+      "module": "requirements",
+      "name": "Specialist responsibility contracts",
+      "contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/specialists.md",
+          "anchors": [
+            "Exit criterion"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-007"
+      }
+    },
+    {
+      "id": "CAP-008",
+      "module": "evidence",
+      "name": "Bounded research",
+      "contract": "Use primary sources, jurisdiction, effective dates, confidence, freshness and stop condition; no fabricated evidence or recursive delegation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/03-research.md",
+          "anchors": [
+            "stop condition"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-008"
+      }
+    },
+    {
+      "id": "CAP-009",
+      "module": "evidence",
+      "name": "Market and product strategy",
+      "contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "build/buy/partner/no-change"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-009"
+      }
+    },
+    {
+      "id": "CAP-010",
+      "module": "evidence",
+      "name": "Customer discovery and viability",
+      "contract": "Separate problem, demand, solution, commercial and strategic validity; collect recent actual behavior and disconfirming evidence; critical gates override scores.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/references/commercial-method.md",
+          "anchors": [
+            "Demand validity"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-010"
+      }
+    },
+    {
+      "id": "CAP-011",
+      "module": "evidence",
+      "name": "Market sizing and pricing",
+      "contract": "Use bottom-up TAM/SAM/SOM, geography and units; distinguish actual/list/hypothetical prices and willingness-to-pay evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/references/commercial-method.md",
+          "anchors": [
+            "TAM/SAM/SOM"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-011"
+      }
+    },
+    {
+      "id": "CAP-012",
+      "module": "evidence",
+      "name": "Economics and prioritization",
+      "contract": "Use transparent cost, margin, CAC, payback, ROI and scenario logic; do not trade away mandatory controls.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/README.md",
+          "anchors": [
+            "unit-economics"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-012"
+      }
+    },
+    {
+      "id": "CAP-013",
+      "module": "evidence",
+      "name": "BFSI domain",
+      "contract": "Load relevant BFSI rules and controls, confirm actual institution policy and applicability, test prohibited transitions.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi.md",
+          "anchors": [
+            "BFSI"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-013"
+      }
+    },
+    {
+      "id": "CAP-014",
+      "module": "evidence",
+      "name": "Private equity domain",
+      "contract": "Model fund-specific commitments, closings, capital calls and controls; confirm governing documents and precision.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/private-equity.md",
+          "anchors": [
+            "Private Equity"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-014"
+      }
+    },
+    {
+      "id": "CAP-015",
+      "module": "evidence",
+      "name": "Hedge fund domain",
+      "contract": "Use fund-specific dealing, NAV, subscription/redemption and control guidance subject to approved policy.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/hedge-funds.md",
+          "anchors": [
+            "Hedge"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-015"
+      }
+    },
+    {
+      "id": "CAP-016",
+      "module": "evidence",
+      "name": "Vision AI domain",
+      "contract": "Use camera/event and human-review guidance; distinguish simulated events from live inference or measured performance.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/vision-ai.md",
+          "anchors": [
+            "Vision AI"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-016"
+      }
+    },
+    {
+      "id": "CAP-017",
+      "module": "evidence",
+      "name": "General domain",
+      "contract": "Apply generic workflow, state, role and error guidance where no specialized domain applies.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/general.md",
+          "anchors": [
+            "General"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-017"
+      }
+    },
+    {
+      "id": "CAP-018",
+      "module": "design",
+      "name": "UX discovery and product-aware selection",
+      "contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-intelligence.md",
+          "anchors": [
+            "frequency/criticality"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-018"
+      }
+    },
+    {
+      "id": "CAP-019",
+      "module": "design",
+      "name": "Design directions and composition",
+      "contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-engineering.md",
+          "anchors": [
+            "Composition spec"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-019"
+      }
+    },
+    {
+      "id": "CAP-020",
+      "module": "design",
+      "name": "Design system and theme governance",
+      "contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-system-governance.md",
+          "anchors": [
+            "Three-layer token model"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-020"
+      }
+    },
+    {
+      "id": "CAP-021",
+      "module": "design",
+      "name": "Website craft",
+      "contract": "Use persuasive, evidence-backed composition, meaningful CTA, approved assets and responsive behavior; no fake proof.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-design.md",
+          "anchors": [
+            "Persuade"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-021"
+      }
+    },
+    {
+      "id": "CAP-022",
+      "module": "design",
+      "name": "UX refinement and hardening",
+      "contract": "Support native focused critique, technical audit, adaptation, copy, performance, component states and error recovery with scoped edits.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-design.md",
+          "anchors": [
+            "harden, unhappy"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-022"
+      }
+    },
+    {
+      "id": "CAP-023",
+      "module": "build",
+      "name": "Durable static HTML",
+      "contract": "Deliver actual runnable HTML with local assets and working approved journeys, not just design or docs.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/04-build-html.md",
+          "anchors": [
+            "No dead controls"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-023"
+      }
+    },
+    {
+      "id": "CAP-024",
+      "module": "build",
+      "name": "Disposable experiments",
+      "contract": "Keep experiment separate from durable prototype, answer one uncertainty and never silently merge throwaway scaffolding.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/04-prototype-experiment.md",
+          "anchors": [
+            "throwaway learning artifact"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-024"
+      }
+    },
+    {
+      "id": "CAP-025",
+      "module": "build",
+      "name": "UI kit and exact reuse",
+      "contract": "Reuse registered HTML, local CSS, themes and approved library; compile actual pinned daisyUI or disclose original fallback; preserve existing stack.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "ui-kit/README.md",
+          "anchors": [
+            "Exact markup reuse"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-025"
+      }
+    },
+    {
+      "id": "CAP-026",
+      "module": "build",
+      "name": "Domain reusable patterns",
+      "contract": "Preserve common, BFSI, fund administration and Vision AI pattern registry and synthetic domain examples; no production-policy inference.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "ui-kit/components.json",
+          "anchors": [
+            "PH-113"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-026"
+      }
+    },
+    {
+      "id": "CAP-027",
+      "module": "build",
+      "name": "Change preservation",
+      "contract": "Inspect baseline, protect user edits and unrelated functionality, use small scoped diffs and retain approved tests.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Protect user edits"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-027"
+      }
+    },
+    {
+      "id": "CAP-028",
+      "module": "build",
+      "name": "TDD and verification discipline",
+      "contract": "Observe valid Red/Green and impacted regression; distinguish harness failures, fresh evidence and minimum implementation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Red → Green → Refactor"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-028"
+      }
+    },
+    {
+      "id": "CAP-029",
+      "module": "build",
+      "name": "Root-cause debugging",
+      "contract": "Reproduce, classify, test falsifiable hypotheses, distinguish actual cause from suspicion and verify original symptom.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Root-cause investigation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-029"
+      }
+    },
+    {
+      "id": "CAP-030",
+      "module": "verify",
+      "name": "Persona simulation and scenario testing",
+      "contract": "Use deterministic synthetic role/task fixtures, prohibited transitions and recovery; distinguish from human UAT.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/05-verify.md",
+          "anchors": [
+            "Synthetic persona tasks"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-030"
+      }
+    },
+    {
+      "id": "CAP-031",
+      "module": "verify",
+      "name": "QA and business correctness",
+      "contract": "Trace requirement to actual task assertions, protected regression, permissions, financial boundaries and fresh browser evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/quality-gates.md",
+          "anchors": [
+            "Negative self-test"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-031"
+      }
+    },
+    {
+      "id": "CAP-032",
+      "module": "verify",
+      "name": "UX and accessibility review",
+      "contract": "Check rendered states, themes, responsive, focus, contrast and zoom; separate static evidence, heuristic judgment and certification.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/quality-gates.md",
+          "anchors": [
+            "WCAG 2.2 AA"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-032"
+      }
+    },
+    {
+      "id": "CAP-033",
+      "module": "verify",
+      "name": "Separate review passes",
+      "contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/specialists.md",
+          "anchors": [
+            "Accessibility auditor"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-033"
+      }
+    },
+    {
+      "id": "CAP-034",
+      "module": "verify",
+      "name": "Local scan and evidence honesty",
+      "contract": "Preserve HTML contracts via local scan; distinguish static, browser, functional and NOT RUN/BLOCKED evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/design_scan.py",
+          "anchors": [
+            "removed_contracts"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-034"
+      }
+    },
+    {
+      "id": "CAP-035",
+      "module": "deliver",
+      "name": "Documentation and walkthrough",
+      "contract": "Deliver HTML, audience-relevant BRD/PRD/SRS, rules, RTM, tests, UAT and walkthrough from canonical data as scoped.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/output-contract.md",
+          "anchors": [
+            "field dictionary"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-035"
+      }
+    },
+    {
+      "id": "CAP-036",
+      "module": "deliver",
+      "name": "Release and approval",
+      "contract": "Mandatory checks, privacy, explicit approval, public synthetic site only and rollback; no automatic merge or deployment.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/06-deliver.md",
+          "anchors": [
+            "No automatic merge"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-036"
+      }
+    },
+    {
+      "id": "CAP-037",
+      "module": "deliver",
+      "name": "Handoff and project memory",
+      "contract": "Persist canonical decisions, glossary, evidence and exact next action; redact secrets; handoff only when transferring.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/06-handoff.md",
+          "anchors": [
+            "canonical"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-037"
+      }
+    },
+    {
+      "id": "CAP-038",
+      "module": "deliver",
+      "name": "Learning and coaching",
+      "contract": "Use high-trust sources, learning records and retrieval checks; no claim of mastery from a lesson.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/07-teach.md",
+          "anchors": [
+            "learning-records"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-038"
+      }
+    },
+    {
+      "id": "CAP-039",
+      "module": "deliver",
+      "name": "Plain-language explanation",
+      "contract": "Invoke wait-what on user cue; explain missing premise using glossary rather than merely shortening.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/08-wait-what.md",
+          "anchors": [
+            "User-invoked only"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-039"
+      }
+    },
+    {
+      "id": "CAP-040",
+      "module": "deliver",
+      "name": "Agent-facing instruction quality",
+      "contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/09-writing-for-agents.md",
+          "anchors": [
+            "no-op test"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-040"
+      }
+    },
+    {
+      "id": "CAP-041",
+      "module": "deliver",
+      "name": "Continuous improvement",
+      "contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "Continuous improvement"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-041"
+      }
+    },
+    {
+      "id": "CAP-042",
+      "module": "cross-cutting",
+      "name": "Single native skill and progressive disclosure",
+      "contract": "Keep six modules, load relevant references only, no external skill invocation; proportionate process for simple edits.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "SKILL.md",
+          "anchors": [
+            "Load only relevant context"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-042"
+      }
+    },
+    {
+      "id": "CAP-043",
+      "module": "cross-cutting",
+      "name": "Capability preservation",
+      "contract": "Compare every stable ID with an independently selected previous registry, record disposition and evidence, require authorized retirement and block unverified release.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/capability-preservation.md",
+          "anchors": [
+            "independently selected"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-043"
+      }
+    },
+    {
+      "id": "CAP-044",
+      "module": "evidence",
+      "name": "Insurance domain pack",
+      "contract": "Select DOM-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/insurance.md",
+          "anchors": [
+            "DOM-06",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-044"
+      }
+    },
+    {
+      "id": "CAP-045",
+      "module": "evidence",
+      "name": "Retail & E-commerce domain pack",
+      "contract": "Select DOM-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/retail-ecommerce.md",
+          "anchors": [
+            "DOM-07",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-045"
+      }
+    },
+    {
+      "id": "CAP-046",
+      "module": "evidence",
+      "name": "Education & EdTech domain pack",
+      "contract": "Select DOM-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/education-edtech.md",
+          "anchors": [
+            "DOM-08",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-046"
+      }
+    },
+    {
+      "id": "CAP-047",
+      "module": "evidence",
+      "name": "Manufacturing domain pack",
+      "contract": "Select DOM-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/manufacturing.md",
+          "anchors": [
+            "DOM-09",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-047"
+      }
+    },
+    {
+      "id": "CAP-048",
+      "module": "evidence",
+      "name": "Logistics & Supply Chain domain pack",
+      "contract": "Select DOM-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/logistics-supply-chain.md",
+          "anchors": [
+            "DOM-10",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-048"
+      }
+    },
+    {
+      "id": "CAP-049",
+      "module": "evidence",
+      "name": "Healthcare domain pack",
+      "contract": "Select DOM-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/healthcare.md",
+          "anchors": [
+            "DOM-11",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-049"
+      }
+    },
+    {
+      "id": "CAP-050",
+      "module": "evidence",
+      "name": "Real Estate & Construction domain pack",
+      "contract": "Select DOM-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/real-estate-construction.md",
+          "anchors": [
+            "DOM-12",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-050"
+      }
+    },
+    {
+      "id": "CAP-051",
+      "module": "evidence",
+      "name": "Agriculture & AgriTech domain pack",
+      "contract": "Select DOM-13 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/agriculture-agritech.md",
+          "anchors": [
+            "DOM-13",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-051"
+      }
+    },
+    {
+      "id": "CAP-052",
+      "module": "evidence",
+      "name": "Government & Public Services domain pack",
+      "contract": "Select DOM-14 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/government-public-services.md",
+          "anchors": [
+            "DOM-14",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-052"
+      }
+    },
+    {
+      "id": "CAP-053",
+      "module": "evidence",
+      "name": "Hospitality & Travel domain pack",
+      "contract": "Select DOM-15 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/hospitality-travel.md",
+          "anchors": [
+            "DOM-15",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-053"
+      }
+    },
+    {
+      "id": "CAP-054",
+      "module": "requirements",
+      "name": "CRM & Sales business capability",
+      "contract": "Select BIZ-01 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/crm-sales.md",
+          "anchors": [
+            "BIZ-01",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-054"
+      }
+    },
+    {
+      "id": "CAP-055",
+      "module": "requirements",
+      "name": "HRMS business capability",
+      "contract": "Select BIZ-02 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/hrms.md",
+          "anchors": [
+            "BIZ-02",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-055"
+      }
+    },
+    {
+      "id": "CAP-056",
+      "module": "requirements",
+      "name": "ERP & Accounting business capability",
+      "contract": "Select BIZ-03 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/erp-accounting.md",
+          "anchors": [
+            "BIZ-03",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-056"
+      }
+    },
+    {
+      "id": "CAP-057",
+      "module": "requirements",
+      "name": "Procurement business capability",
+      "contract": "Select BIZ-04 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/procurement.md",
+          "anchors": [
+            "BIZ-04",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-057"
+      }
+    },
+    {
+      "id": "CAP-058",
+      "module": "requirements",
+      "name": "Inventory business capability",
+      "contract": "Select BIZ-05 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/inventory.md",
+          "anchors": [
+            "BIZ-05",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-058"
+      }
+    },
+    {
+      "id": "CAP-059",
+      "module": "requirements",
+      "name": "Project Management business capability",
+      "contract": "Select BIZ-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/project-management.md",
+          "anchors": [
+            "BIZ-06",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-059"
+      }
+    },
+    {
+      "id": "CAP-060",
+      "module": "requirements",
+      "name": "Audit & Compliance business capability",
+      "contract": "Select BIZ-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/audit-compliance.md",
+          "anchors": [
+            "BIZ-07",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-060"
+      }
+    },
+    {
+      "id": "CAP-061",
+      "module": "requirements",
+      "name": "Service Management business capability",
+      "contract": "Select BIZ-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/service-management.md",
+          "anchors": [
+            "BIZ-08",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-061"
+      }
+    },
+    {
+      "id": "CAP-062",
+      "module": "requirements",
+      "name": "Document Management business capability",
+      "contract": "Select BIZ-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/document-management.md",
+          "anchors": [
+            "BIZ-09",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-062"
+      }
+    },
+    {
+      "id": "CAP-063",
+      "module": "requirements",
+      "name": "Identity & Access business capability",
+      "contract": "Select BIZ-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/identity-access.md",
+          "anchors": [
+            "BIZ-10",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-063"
+      }
+    },
+    {
+      "id": "CAP-064",
+      "module": "requirements",
+      "name": "Analytics & BI business capability",
+      "contract": "Select BIZ-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/analytics-bi.md",
+          "anchors": [
+            "BIZ-11",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-064"
+      }
+    },
+    {
+      "id": "CAP-065",
+      "module": "requirements",
+      "name": "Asset Management business capability",
+      "contract": "Select BIZ-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/asset-management.md",
+          "anchors": [
+            "BIZ-12",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-065"
+      }
+    },
+    {
+      "id": "CAP-066",
+      "module": "requirements",
+      "name": "Learning Management business capability",
+      "contract": "Select BIZ-13 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/learning-management.md",
+          "anchors": [
+            "BIZ-13",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-066"
+      }
+    },
+    {
+      "id": "CAP-067",
+      "module": "requirements",
+      "name": "Customer Engagement business capability",
+      "contract": "Select BIZ-14 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/customer-engagement.md",
+          "anchors": [
+            "BIZ-14",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-067"
+      }
+    },
+    {
+      "id": "CAP-068",
+      "module": "requirements",
+      "name": "Booking & Scheduling business capability",
+      "contract": "Select BIZ-15 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/booking-scheduling.md",
+          "anchors": [
+            "BIZ-15",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-068"
+      }
+    },
+    {
+      "id": "CAP-069",
+      "module": "requirements",
+      "name": "Workflow Automation business capability",
+      "contract": "Select BIZ-16 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "business-modules/workflow-automation.md",
+          "anchors": [
+            "BIZ-16",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-069"
+      }
+    },
+    {
+      "id": "CAP-070",
+      "module": "evidence",
+      "name": "Retail banking BFSI overlay",
+      "contract": "Select BFSI-01 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/retail-banking.md",
+          "anchors": [
+            "BFSI-01",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-070"
+      }
+    },
+    {
+      "id": "CAP-071",
+      "module": "evidence",
+      "name": "NBFC lending BFSI overlay",
+      "contract": "Select BFSI-02 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/nbfc-lending.md",
+          "anchors": [
+            "BFSI-02",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-071"
+      }
+    },
+    {
+      "id": "CAP-072",
+      "module": "evidence",
+      "name": "Gold loans BFSI overlay",
+      "contract": "Select BFSI-03 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/gold-loans.md",
+          "anchors": [
+            "BFSI-03",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-072"
+      }
+    },
+    {
+      "id": "CAP-073",
+      "module": "evidence",
+      "name": "Microfinance BFSI overlay",
+      "contract": "Select BFSI-04 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/microfinance.md",
+          "anchors": [
+            "BFSI-04",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-073"
+      }
+    },
+    {
+      "id": "CAP-074",
+      "module": "evidence",
+      "name": "Co-operative institutions BFSI overlay",
+      "contract": "Select BFSI-05 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/cooperative-institutions.md",
+          "anchors": [
+            "BFSI-05",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-074"
+      }
+    },
+    {
+      "id": "CAP-075",
+      "module": "evidence",
+      "name": "Digital payments BFSI overlay",
+      "contract": "Select BFSI-06 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/digital-payments.md",
+          "anchors": [
+            "BFSI-06",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-075"
+      }
+    },
+    {
+      "id": "CAP-076",
+      "module": "evidence",
+      "name": "Wealth management BFSI overlay",
+      "contract": "Select BFSI-07 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/wealth-management.md",
+          "anchors": [
+            "BFSI-07",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-076"
+      }
+    },
+    {
+      "id": "CAP-077",
+      "module": "evidence",
+      "name": "Trade finance BFSI overlay",
+      "contract": "Select BFSI-08 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/trade-finance.md",
+          "anchors": [
+            "BFSI-08",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-077"
+      }
+    },
+    {
+      "id": "CAP-078",
+      "module": "evidence",
+      "name": "Regulatory technology BFSI overlay",
+      "contract": "Select BFSI-09 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/regulatory-technology.md",
+          "anchors": [
+            "BFSI-09",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-078"
+      }
+    },
+    {
+      "id": "CAP-079",
+      "module": "evidence",
+      "name": "Risk management BFSI overlay",
+      "contract": "Select BFSI-10 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/risk-management.md",
+          "anchors": [
+            "BFSI-10",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-079"
+      }
+    },
+    {
+      "id": "CAP-080",
+      "module": "evidence",
+      "name": "Financial audit BFSI overlay",
+      "contract": "Select BFSI-11 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/financial-audit.md",
+          "anchors": [
+            "BFSI-11",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-080"
+      }
+    },
+    {
+      "id": "CAP-081",
+      "module": "evidence",
+      "name": "Treasury BFSI overlay",
+      "contract": "Select BFSI-12 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi/treasury.md",
+          "anchors": [
+            "BFSI-12",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-081"
+      }
+    },
+    {
+      "id": "CAP-082",
+      "module": "cross-cutting",
+      "name": "Selective domain and business composition",
+      "contract": "Resolve stable domain, BFSI overlay and business module IDs to only applicable local references; require parent BFSI for overlays, preserve approved existing scope, resolve conflicts with policy owners, deduplicate rules and UI patterns, and deliver runnable HTML with traceability. No automatic load-all or external skill execution.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/domain-composition.md",
+          "anchors": [
+            "Selection manifest",
+            "Resolve conflicts",
+            "Only selected packs"
+          ]
+        },
+        {
+          "path": "scripts/select_packs.py",
+          "anchors": [
+            "resolve_selection",
+            "DOM-01"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-082"
+      }
+    },
+    {
+      "id": "CAP-083",
+      "module": "requirements",
+      "name": "Interactive terminal configuration",
+      "contract": "For new or materially uncertain prototype scope, ask only missing configuration questions in the terminal conversation or optional interactive local questionnaire. Support numeric/ID selection, optional choices, validated pack dependencies, read-only task boundaries and cancellation without writes; emit a copy-ready prompt without launching an agent or requiring a graphical interface.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "def configure",
+            "def format_prompt",
+            "Read-only:",
+            "Cancelled; no files changed"
+          ]
+        },
+        {
+          "path": "SKILL.md",
+          "anchors": [
+            "terminal conversation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-083"
+      }
+    },
+    {
+      "id": "CAP-084",
+      "module": "evidence",
+      "name": "Fund Administration domain",
+      "contract": "Load DOM-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration.md",
+          "anchors": [
+            "DOM-16",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-084"
+      }
+    },
+    {
+      "id": "CAP-085",
+      "module": "evidence",
+      "name": "Fund setup fund overlay",
+      "contract": "Load FA-01 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fund-setup.md",
+          "anchors": [
+            "FA-01",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-085"
+      }
+    },
+    {
+      "id": "CAP-086",
+      "module": "evidence",
+      "name": "Investor relations fund overlay",
+      "contract": "Load FA-02 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/investor-relations.md",
+          "anchors": [
+            "FA-02",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-086"
+      }
+    },
+    {
+      "id": "CAP-087",
+      "module": "evidence",
+      "name": "Investor onboarding fund overlay",
+      "contract": "Load FA-03 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/investor-onboarding.md",
+          "anchors": [
+            "FA-03",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-087"
+      }
+    },
+    {
+      "id": "CAP-088",
+      "module": "evidence",
+      "name": "Transfer agency fund overlay",
+      "contract": "Load FA-04 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/transfer-agency.md",
+          "anchors": [
+            "FA-04",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-088"
+      }
+    },
+    {
+      "id": "CAP-089",
+      "module": "evidence",
+      "name": "Commitments & closings fund overlay",
+      "contract": "Load FA-05 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/commitments-closings.md",
+          "anchors": [
+            "FA-05",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-089"
+      }
+    },
+    {
+      "id": "CAP-090",
+      "module": "evidence",
+      "name": "Capital calls fund overlay",
+      "contract": "Load FA-06 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/capital-calls.md",
+          "anchors": [
+            "FA-06",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-090"
+      }
+    },
+    {
+      "id": "CAP-091",
+      "module": "evidence",
+      "name": "Equalization & rebalancing fund overlay",
+      "contract": "Load FA-07 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/equalization-rebalancing.md",
+          "anchors": [
+            "FA-07",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-091"
+      }
+    },
+    {
+      "id": "CAP-092",
+      "module": "evidence",
+      "name": "Distributions fund overlay",
+      "contract": "Load FA-08 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/distributions.md",
+          "anchors": [
+            "FA-08",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-092"
+      }
+    },
+    {
+      "id": "CAP-093",
+      "module": "evidence",
+      "name": "Subscriptions & redemptions fund overlay",
+      "contract": "Load FA-09 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/subscriptions-redemptions.md",
+          "anchors": [
+            "FA-09",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-093"
+      }
+    },
+    {
+      "id": "CAP-094",
+      "module": "evidence",
+      "name": "Fund accounting fund overlay",
+      "contract": "Load FA-10 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fund-accounting.md",
+          "anchors": [
+            "FA-10",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-094"
+      }
+    },
+    {
+      "id": "CAP-095",
+      "module": "evidence",
+      "name": "NAV & valuation fund overlay",
+      "contract": "Load FA-11 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/nav-valuation.md",
+          "anchors": [
+            "FA-11",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-095"
+      }
+    },
+    {
+      "id": "CAP-096",
+      "module": "evidence",
+      "name": "Fees & expenses fund overlay",
+      "contract": "Load FA-12 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/fees-expenses.md",
+          "anchors": [
+            "FA-12",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-096"
+      }
+    },
+    {
+      "id": "CAP-097",
+      "module": "evidence",
+      "name": "Treasury & cash fund overlay",
+      "contract": "Load FA-13 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/treasury-cash.md",
+          "anchors": [
+            "FA-13",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-097"
+      }
+    },
+    {
+      "id": "CAP-098",
+      "module": "evidence",
+      "name": "Portfolio administration fund overlay",
+      "contract": "Load FA-14 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/portfolio-administration.md",
+          "anchors": [
+            "FA-14",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-098"
+      }
+    },
+    {
+      "id": "CAP-099",
+      "module": "evidence",
+      "name": "Reconciliation fund overlay",
+      "contract": "Load FA-15 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/reconciliation.md",
+          "anchors": [
+            "FA-15",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-099"
+      }
+    },
+    {
+      "id": "CAP-100",
+      "module": "evidence",
+      "name": "Regulatory compliance fund overlay",
+      "contract": "Load FA-16 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/regulatory-compliance.md",
+          "anchors": [
+            "FA-16",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-100"
+      }
+    },
+    {
+      "id": "CAP-101",
+      "module": "evidence",
+      "name": "Reporting fund overlay",
+      "contract": "Load FA-17 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/reporting.md",
+          "anchors": [
+            "FA-17",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-101"
+      }
+    },
+    {
+      "id": "CAP-102",
+      "module": "evidence",
+      "name": "Document management fund overlay",
+      "contract": "Load FA-18 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/document-management.md",
+          "anchors": [
+            "FA-18",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-102"
+      }
+    },
+    {
+      "id": "CAP-103",
+      "module": "evidence",
+      "name": "Integration fund overlay",
+      "contract": "Load FA-19 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/integration.md",
+          "anchors": [
+            "FA-19",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-103"
+      }
+    },
+    {
+      "id": "CAP-104",
+      "module": "evidence",
+      "name": "Fund operations oversight fund overlay",
+      "contract": "Load FA-20 only when applicable, including DOM-16 parent for overlays; model fund-specific approved roles, rules, exceptions, UI and tests without assuming governing terms or live accounting.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/fund-administration/operations-oversight.md",
+          "anchors": [
+            "FA-20",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-104"
+      }
+    },
+    {
+      "id": "CAP-105",
+      "module": "build",
+      "name": "Reusable runtime core",
+      "contract": "Reuse validated cloned state, optional local persistence, role/state transition guards, synthetic history, validation, sorting/filtering/pagination and safe CSV/validated JSON utilities; keep policies product-specific and never imply production security.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "prototype-runtime/lib/core.js",
+          "anchors": [
+            "function store",
+            "function transition",
+            "function csv",
+            "function tablePage"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-105"
+      }
+    },
+    {
+      "id": "CAP-106",
+      "module": "build",
+      "name": "Instance-scoped UI behavior",
+      "contract": "Reuse independently mounted table, keyboard tabs, disclosure, feedback, download, theme and native confirmation patterns without duplicating component infrastructure; verify actual browser behavior and theme parity.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "prototype-runtime/lib/components.js",
+          "anchors": [
+            "mountTable",
+            "bindTabs",
+            "bindDisclosure",
+            "notify"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-106"
+      }
+    },
+    {
+      "id": "CAP-107",
+      "module": "build",
+      "name": "Safe project scaffold",
+      "contract": "Create a new local static HTML starter only in a separate unused workspace; refuse overwrites and stale CSS; use verified local build or explicitly labelled original fallback; no automatic publication; implement approved product scope after scaffolding.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/scaffold.py",
+          "anchors": [
+            "def scaffold",
+            "refusing overwrite",
+            "source_sha256",
+            "--allow-fallback"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-107"
+      }
+    },
+    {
+      "id": "CAP-108",
+      "module": "design",
+      "name": "Original art direction and storyboard",
+      "contract": "Select an original task-appropriate visual thesis, art direction, responsive storyboard and primary action; compare materially distinct directions only when open; protect approved brand and business truth; no vendor template copying.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Art direction contract",
+            "## Reference analysis without copying"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-108"
+      }
+    },
+    {
+      "id": "CAP-109",
+      "module": "design",
+      "name": "Purposeful motion and interactive experience",
+      "contract": "Choose simplest appropriate M0–M3 implementation, explicit user input/state/interrupt/fallback, keyboard/touch equivalence, semantic text, local assets, no new libraries without approval; no scroll hijack or misleading AI simulation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Interaction and motion contract",
+            "M0 static",
+            "No implicit React/Next.js"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-109"
+      }
+    },
+    {
+      "id": "CAP-110",
+      "module": "design",
+      "name": "Expressive design verification",
+      "contract": "Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Performance and accessibility acceptance",
+            "Measure network/media bytes"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-110"
+      }
+    },
+    {
+      "id": "CAP-111",
+      "module": "design",
+      "name": "Native palettes and approved custom brand",
+      "contract": "Select original palette independently of appearance, preserve approved existing identity, exact custom overrides validated without silent changes, grayscale mono, all declared semantic contrast pairs checked, no workflow reset or external theme assets.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/palette-system.md",
+          "anchors": [
+            "## Contrast contract",
+            "## Custom approved brand"
+          ]
+        },
+        {
+          "path": "ui-kit/palettes/compiler.cjs",
+          "anchors": [
+            "function resolve",
+            "function check"
+          ]
+        },
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "palette_options",
+            "Colour palette"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-111"
+      }
+    },
+    {
+      "id": "CAP-112",
+      "module": "cross-cutting",
+      "name": "Standalone project intelligence",
+      "contract": "Index explicitly reviewed local source paths with bounded lexical nodes and inferred links, verify freshness, query/compare local snapshots and use source evidence and canonical tests for impact and traceability. Reject unsafe inputs, do not overwrite or publish, no external skill, network, automatic indexing, AST/coverage equivalence claim or reliance on missing edges.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/project-intelligence-core.cjs",
+          "anchors": [
+            "function build",
+            "function query",
+            "function diff",
+            "INFERRED"
+          ]
+        },
+        {
+          "path": "scripts/project-intelligence.cjs",
+          "anchors": [
+            "function fresh",
+            "Symlink source rejected",
+            "Snapshot exists"
+          ]
+        },
+        {
+          "path": "references/project-intelligence.md",
+          "anchors": [
+            "## Safe scope and local snapshots",
+            "## Preserve and verify"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-112"
+      }
+    },
+    {
+      "id": "CAP-113",
+      "module": "evidence",
+      "name": "Cybersecurity domain pack",
+      "contract": "Select DOM-17 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/cybersecurity.md",
+          "anchors": [
+            "DOM-17",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-113"
+      }
+    },
+    {
+      "id": "CAP-114",
+      "module": "evidence",
+      "name": "Telecommunications domain pack",
+      "contract": "Select DOM-18 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/telecommunications.md",
+          "anchors": [
+            "DOM-18",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-114"
+      }
+    },
+    {
+      "id": "CAP-115",
+      "module": "evidence",
+      "name": "Energy & Utilities domain pack",
+      "contract": "Select DOM-19 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/energy-utilities.md",
+          "anchors": [
+            "DOM-19",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-115"
+      }
+    },
+    {
+      "id": "CAP-116",
+      "module": "evidence",
+      "name": "LegalTech domain pack",
+      "contract": "Select DOM-20 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/legaltech.md",
+          "anchors": [
+            "DOM-20",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-116"
+      }
+    },
+    {
+      "id": "CAP-117",
+      "module": "evidence",
+      "name": "Pharma & Life Sciences domain pack",
+      "contract": "Select DOM-21 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/pharma-life-sciences.md",
+          "anchors": [
+            "DOM-21",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-117"
+      }
+    },
+    {
+      "id": "CAP-118",
+      "module": "evidence",
+      "name": "Automotive domain pack",
+      "contract": "Select DOM-22 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/automotive.md",
+          "anchors": [
+            "DOM-22",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-118"
+      }
+    },
+    {
+      "id": "CAP-119",
+      "module": "evidence",
+      "name": "Media & Entertainment domain pack",
+      "contract": "Select DOM-23 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/media-entertainment.md",
+          "anchors": [
+            "DOM-23",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-119"
+      }
+    },
+    {
+      "id": "CAP-120",
+      "module": "evidence",
+      "name": "IT Operations domain pack",
+      "contract": "Select DOM-24 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/it-operations.md",
+          "anchors": [
+            "DOM-24",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-120"
+      }
+    },
+    {
+      "id": "CAP-121",
+      "module": "evidence",
+      "name": "Environmental & ESG domain pack",
+      "contract": "Select DOM-25 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/environmental-esg.md",
+          "anchors": [
+            "DOM-25",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-121"
+      }
+    },
+    {
+      "id": "CAP-122",
+      "module": "evidence",
+      "name": "Nonprofit & NGO domain pack",
+      "contract": "Select DOM-26 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/nonprofit-ngo.md",
+          "anchors": [
+            "DOM-26",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-122"
+      }
+    },
+    {
+      "id": "CAP-123",
+      "module": "evidence",
+      "name": "Professional Services domain pack",
+      "contract": "Select DOM-27 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/professional-services.md",
+          "anchors": [
+            "DOM-27",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-123"
+      }
+    },
+    {
+      "id": "CAP-124",
+      "module": "evidence",
+      "name": "Food & Beverage domain pack",
+      "contract": "Select DOM-28 only when applicable; use its distinct discovery, roles, workflow/rule/exception model, screen and fixture guidance; verify owner-approved rules and actual static HTML behavior without inferring policy or claiming production integration.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/food-beverage.md",
+          "anchors": [
+            "DOM-28",
+            "## Workflow and rule model",
+            "## Synthetic fixtures and acceptance"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-124"
+      }
+    },
+    {
+      "id": "CAP-125",
+      "module": "verify",
+      "name": "Unified package verification and CSS provenance",
+      "contract": "Execute scoped native package checks with actual command results and explicit failures, blockers and unrun scopes; verify compiled CSS against shared source/lockfile manifest for build, scaffold and reuse; test local synthetic runtime, workbench, palette and graph CLI behavior; no external AI skills, automatic release, weakened baseline or behavioral equivalence claim.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/verify_package.py",
+          "anchors": [
+            "class Runner",
+            "compiled CSS provenance",
+            "NOT RUN by this runner"
+          ]
+        },
+        {
+          "path": "ui-kit/build-inputs.json",
+          "anchors": [
+            "ui-kit/package-lock.json",
+            "ui-kit/site/palettes.html"
+          ]
+        },
+        {
+          "path": "references/package-verification.md",
+          "anchors": [
+            "One [CSS build manifest]",
+            "not an independently approved release baseline"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-125"
+      }
+    },
+    {
+      "id": "CAP-126",
+      "module": "build",
+      "name": "Reusable enterprise component foundation",
+      "contract": "Reuse independently mountable advanced grid, conditional form, searchable native selection, shell navigation and exact decimal input utilities with explicit selection and hidden-field semantics, validated precision, cleanup and product-specific callbacks; verify actual browser behavior and preserve prior components, approved design and financial rules. No external AI skills or production security/accounting claim.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/enterprise-components.md",
+          "anchors": [
+            "EL-101",
+            "EL-105",
+            "## Verify"
+          ]
+        },
+        {
+          "path": "ui-kit/site/assets/enterprise.js",
+          "anchors": [
+            "function mountGrid",
+            "function mountForm",
+            "function mountChoice",
+            "function minorUnits",
+            "function bindShell"
+          ]
+        },
+        {
+          "path": "ui-kit/enterprise-components.json",
+          "anchors": [
+            "EL-102",
+            "EL-105"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-126"
+      }
+    },
+    {
+      "id": "CAP-127",
+      "module": "design",
+      "name": "Native UI/UX lifecycle and design prevention",
+      "contract": "Use proportionate design contract, approved navigation/role/workflow/state/interaction inventory, product-aware design and guided saved preferences; preserve existing palettes/stack, accessibility and mock transparency, no external skill.",
+      "sources": [
+        {
+          "path": "references/ui-ux/lifecycle.md",
+          "anchors": [
+            "## Choose scope, profile and mode",
+            "## Design-time contract and reuse"
+          ]
+        },
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "DESIGN_PREFERENCES",
+            "--reuse-preferences"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-127"
+      }
+    },
+    {
+      "id": "CAP-128",
+      "module": "verify",
+      "name": "Deterministic UI/UX audit and delivery gates",
+      "contract": "Stable 20-category 100-check catalogue and atomic evidence, explicit NA approval, score and separate coverage, 13 mandatory gates override score, HTML and JSON evidence, no untested or heuristic automatic pass.",
+      "sources": [
+        {
+          "path": "references/ui-ux/audit-catalog.json",
+          "anchors": [
+            "UI-01-01",
+            "QA-05-05",
+            "mandatoryGates"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function assess",
+            "atomicCoverage",
+            "ELIGIBLE FOR DELIVERY REVIEW"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit.cjs",
+          "anchors": [
+            "function report",
+            "NOT READY"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-128"
+      }
+    },
+    {
+      "id": "CAP-129",
+      "module": "verify",
+      "name": "Prototype preservation and browser evidence",
+      "contract": "Separate prototype capability baseline, explicitly approved dispositions, protected regression, local browser evidence and screenshot manifest comparison; confirmed authorized remediation and retest, no automatic approval or unsupported conformance claims.",
+      "sources": [
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function compareCapabilities",
+            "function compareVisual",
+            "UNEXPECTEDLY MISSING"
+          ]
+        },
+        {
+          "path": "scripts/ui_audit_browser.py",
+          "anchors": [
+            "def capture",
+            "visual-manifest.json",
+            "CONTRAST_CANDIDATE"
+          ]
+        },
+        {
+          "path": "references/ui-ux/lifecycle.md",
+          "anchors": [
+            "## Preserve, remediate, retest"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-129"
+      }
+    },
+    {
+      "id": "CAP-130",
+      "module": "verify",
+      "name": "Advanced UI/UX evidence and regression",
+      "contract": "Execute scoped cross-screen computed style and AX-tree observations, keyboard/role/state and exact integer reconciliation assertions, hash-verified pixel difference reports, repeated lab measurements, synthetic remediation retest and comparable audit heatmap/history; preserve prior check IDs and gates, distinguish candidates and lab evidence from product/WCAG/production acceptance, no external AI skills.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/ui-ux/advanced-verification.md",
+          "anchors": [
+            "## Explicit browser cases",
+            "## Evidence and historical report"
+          ]
+        },
+        {
+          "path": "scripts/ui_audit_advanced.py",
+          "anchors": [
+            "def compare_styles",
+            "def run_steps",
+            "Runtime.getHeapUsage"
+          ]
+        },
+        {
+          "path": "scripts/ui_visual_diff.py",
+          "anchors": [
+            "ImageChops.difference",
+            "requires_review"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function screenMatrix",
+            "function compareHistory"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-130"
+      }
+    }
+  ]
+}

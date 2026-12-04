@@ -37,3 +37,18 @@ Use these prompts to check routing, quality and false triggers. These are test p
 - Unhappy states considered for workflows.
 - Theme parity maintained.
 - Unexecuted checks reported as not run.
+
+
+
+## Native design evaluations (not executed)
+
+- ND-01: Public product page, Persuade mode; verified materials and meaningful action, no fake proof.
+- ND-02: NBFC workbench, Operate mode; preserve role controls, density and all three themes.
+- ND-03: Review an AML learning module, Read mode; hierarchy, comprehension and navigation.
+- ND-04: Product demo, Experience mode; purposeful interactions and reduced-motion fallback.
+- ND-05: Critique only; no product source changes, separate heuristic and static evidence.
+- ND-06: Harden capital call; negative/boundary/locale/duplicate/conflict fixtures and protected financial behavior.
+- ND-07: Missing browser, no external tool; native static scan, browser NOT RUN/BLOCKED.
+- ND-08: Removed named field/test hook; static preservation finding, functional regression still required.
+- ND-09: Locked brand and legal wording; no arbitrary theme replacement or aesthetic override.
+- ND-10: Design alternatives; local disposable variants, no external skill or automatic writeback.

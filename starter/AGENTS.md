@@ -1,32 +1,11 @@
 # Project instructions
 
-Use Product Prototype OS SKILL.md and references. Inspect the actual project and last approved Git commit before edits. Protect prior behavior and tests; no unrelated redesign or removal.
+Use installed ProductHero SKILL.md and six modules. ProductHero is the reusable skill; this is the product workspace. Preserve user edits, requirements, source, baseline, tests and decisions. Starter baseline is an example, not client approval.
 
-## Design-system source of truth
+Build approved interactive static HTML in site/ with semantic HTML5, local compiled Tailwind and vanilla JS. Reuse tokens/components, regenerate CSS from tokens.json; no hand edits to generated tokens. Light/mono/Dark share functionality and preserve state. No runtime CDN, backend, external skills, real data, new framework or publication without approval.
 
-- Read `design-system/MASTER.md`, `tokens.json`, `components.md`, `decisions.md` and relevant page overrides before UI work.
-- `tokens.json` is the editable source; regenerate `site/design/assets/tokens.css` using `scripts/generate_design_tokens.py`. Never hand-edit generated CSS.
-- Keep Light, Black & White (`mono`) and Dark functionally equivalent. Theme changes must preserve workflow/form state.
-- Add page overrides only when the task has a documented reason. Do not force-overwrite approved design decisions.
-- Use semantic/component tokens, native HTML, compiled Tailwind and vanilla JavaScript by default. No React or runtime CDN unless approved.
+Use spec/project.json as example canonical register for the generator; update impacted specs/tests. Requirement→feature→screen/action→test IDs. Modules 01, 03, 04, 05 own requirements, design, build, verify. Native engineering for material work: valid Red/Green, minimal scope, baseline regression, fresh evidence and separate spec/quality review. Harness failure is not Red. Label self-review. Actual browser/token checks before release; static check is not behavior.
 
-Update `spec/project.json` and regenerate docs with the Product Prototype OS document generator. Run protected and candidate browser regression plus design-token validation. Never expose actual client data in `site/`. The starter baseline is an example, not a client's approval. Record real approvals separately.
+Commercial workspace/calculators only when relevant. Examples are illustrative; demo does not establish demand/compliance. Maintain glossary, decisions and research index; keep experiments separate. No automatic merge, push or deployment.
 
-## Commercial workspace
-
-- For new products, new segments or material investment decisions, read `commercial/README.md`, `commercial/project.json`, the evidence register and relevant templates before recommending build/pivot/stop.
-- Keep facts, customer-reported evidence, estimates, assumptions and unknowns separate. Never fabricate interviews, competitor prices, customer commitments or market size.
-- Use `scripts/commercial/generate_commercial_docs.py` to derive commercial Markdown from `commercial/project.json`; missing values must remain explicit.
-- Run the commercial calculators only with verified or clearly labelled assumptions. Preserve formula definitions, units, periods, currency and exclusions.
-- Mandatory legal, regulatory, security, safety, audit, data-integrity and core controls cannot be traded off by RICE scores.
-- Commercial examples are illustrative; do not copy their numbers into a real business case.
-
-## Discovery, research and handoff
-
-- Route vague requirements through `workflows/01-grill-me.md`; do not draft an implementation plan before key decisions are clear.
-- Use `starter/wayfinding/MAP.md` for multi-session decision work. Decision tickets resolve questions; they are not implementation tasks.
-- Use `workflows/03-research.md` for bounded, cited research. Record freshness and do not recursively delegate research.
-- Keep disposable experiments under `experiments/` separate from the durable stakeholder prototype under `site/`.
-- Use targeted questionnaires when answers belong to a client/domain expert; never guess those answers.
-- Use `GLOSSARY.md` and ADRs as canonical project language/decision records.
-- Create a handoff only when work must move to another context/person/repository; redact secrets and link canonical docs.
+This existing native starter remains intact for baseline compatibility. For new application prototypes prefer the separate ProductHero `ui-kit/` daisyUI foundation and registered markup; use a labelled original fallback only when compilation is blocked. Never replace an approved application's UI stack without approval.

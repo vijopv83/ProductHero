@@ -18,3 +18,6 @@
 - Archetypes: branch operations work queue, loan application detail, maker-checker review, gold appraisal assessment, audit observation/evidence panel, ATR verification, collections case and regulatory exception register.
 - States: draft, submitted, pending review, approved, rejected, resubmitted, overdue, breached, partially paid, reversed, expired, locked, not applicable and evidence pending.
 - UX rules: show institution/product applicability, maker vs checker identity, amount/currency/DPD/LTV precision, evidence provenance, SLA and audit history. A denied action must explain the permission or control rule without exposing sensitive data.
+
+## Optional specialist overlays
+Choose only applicable BFSI overlays from the [catalogue](README.md) via [domain composition](../references/domain-composition.md). Parent controls remain applicable according to actual institution policy.

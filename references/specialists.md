@@ -1,6 +1,6 @@
-# Nineteen specialist responsibility contracts
+# Nineteen specialist responsibility contracts — on demand
 
-Run only relevant roles; preserve separation of implementation and review. These are role instructions, not 16 automatically spawned agents.
+Load only relevant responsibilities. These are role contracts, not separate skills or spawned agents. Do not require every role's output for a small approved edit.
 
 | Specialist | Actions | Outputs | Exit criterion |
 |---|---|---|---|
@@ -31,4 +31,8 @@ Run only relevant roles; preserve separation of implementation and review. These
 - **Accessibility auditor:** checks semantics, labels, keyboard/focus, contrast, zoom, touch targets, reduced motion and assistive-technology behavior. Returns findings; does not edit.
 - **Flow auditor:** checks promised journeys against actual routes, controls, states, permissions and recovery behavior. Returns evidence and missing steps; does not edit.
 
-These are bounded review hats, not a claim that separate agents have been spawned. If the runtime supports independent read-only agents, they may run in parallel after implementation. Otherwise perform separate review passes and label them self-review.
+These are bounded review hats. Work sequentially by default. Use a separately authorized local reviewer only when available; otherwise perform distinct review passes and label them self-review. No external delegation.
+
+## Module ownership
+
+Requirements: BA, product manager, project manager, workflow architect, requirements engineer. Evidence: market researcher, domain specialist, product strategist, customer discovery researcher, commercial analyst, pricing strategist. Design: UX researcher, design system architect. Build: prototype engineer, change guardian. Verify: user simulator, QA architect, independent critic and review sub-roles. Deliver: release manager. Shared responsibilities apply wherever relevant. See [module map](../modules/README.md).

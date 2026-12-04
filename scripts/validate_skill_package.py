@@ -2,6 +2,7 @@
 """Validate Product Prototype OS package structure and workflow contracts."""
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,8 +17,8 @@ def require(condition: bool, message: str) -> None:
 
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
-require(skill.startswith("---\nname: product-prototype-os\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.3.1" in skill, "SKILL.md version marker missing")
+require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
+require("v1.9.5" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -58,6 +59,113 @@ required_artifacts = [
     "starter/learning/README.md",
     "starter/decisions/ADR-template.md",
     "evals/aihero-workflow-evals.md",
+    "evals/design-skill-evals.md",
+    "references/native-design.md",
+    "references/expressive-design.md",
+    "references/palette-system.md",
+    "references/project-intelligence.md",
+    "scripts/project-intelligence.cjs",
+    "scripts/project-intelligence-core.cjs",
+    "scripts/project-intelligence.test.cjs",
+    "scripts/project-intelligence-cli.test.cjs",
+    "scripts/verify_package.py",
+    "references/ui-ux/lifecycle.md",
+    "references/ui-ux/execution.md",
+    "references/ui-ux/acceptance.md",
+    "references/ui-ux/audit-catalog.json",
+    "scripts/ui-audit-core.cjs",
+    "scripts/ui-audit.cjs",
+    "scripts/ui-audit.test.cjs",
+    "scripts/ui-audit-cli.test.cjs",
+    "scripts/ui_audit_advanced.py",
+    "scripts/ui_visual_diff.py",
+    "requirements-ui-audit.txt",
+    "ui-kit/tests/test_ui_audit_advanced.py",
+    "references/ui-ux/advanced-verification.md",
+    "scripts/ui_audit_browser.py",
+    "ui-kit/tests/test_ui_audit_browser.py",
+    "templates/ui-ux/design-contract.md",
+    "templates/ui-ux/finding.json",
+    "templates/ui-ux/browser-plan.json",
+    "templates/ui-ux/capabilities.json",
+    "references/enterprise-components.md",
+    "ui-kit/enterprise-components.json",
+    "ui-kit/site/enterprise.html",
+    "ui-kit/site/assets/enterprise.js",
+    "ui-kit/site/assets/enterprise.css",
+    "ui-kit/site/assets/enterprise-demo.js",
+    "ui-kit/tests/enterprise.test.cjs",
+    "ui-kit/tests/test_enterprise.py",
+    "tests/test_verify_package.py",
+    "references/package-verification.md",
+    "ui-kit/build-inputs.json",
+    "ui-kit/tests/test_palettes.py",
+    ".github/workflows/validate-producthero.yml",
+    "ui-kit/palettes/catalog.json",
+    "ui-kit/palettes/compiler.cjs",
+    "ui-kit/palettes/build.cjs",
+    "ui-kit/palettes/test.cjs",
+    "ui-kit/palettes/contrast-report.json",
+    "ui-kit/palettes/custom.example.json",
+    "ui-kit/site/assets/palettes.css",
+    "ui-kit/site/palettes.html",
+    "ui-kit/site/assets/palette-preview.css",
+    "ui-kit/site/assets/palette-preview.js",
+    "research/smartduke-design-review.md",
+    "references/design-directions-catalog.md",
+    "scripts/design_scan.py",
+    "tests/test_native_design.py",
+    "references/native-engineering.md",
+    "templates/engineering/implementation-plan.md",
+    "templates/engineering/execution-ledger.md",
+    "evals/engineering-evals.md",
+    "evals/modular-html-evals.md",
+    "modules/README.md",
+    "ui-kit/README.md",
+    "ui-kit/components.json",
+    "ui-kit/package.json",
+    "ui-kit/src/ui.css",
+    "ui-kit/site/index.html",
+    "ui-kit/site/assets/foundation.css",
+    "ui-kit/site/assets/workbench.js",
+    "ui-kit/site/assets/build-info.js",
+    "ui-kit/scripts/build-info.mjs",
+    "ui-kit/scripts/check.mjs",
+    "ui-kit/scripts/reuse.py",
+    "capabilities/registry.json",
+    "domains/catalog.json",
+    "domains/README.md",
+    "business-modules/README.md",
+    "references/domain-composition.md",
+    "scripts/select_packs.py",
+    "scripts/configure.py",
+    "scripts/scaffold.py",
+    "tests/test_scaffold.py",
+    "prototype-runtime/README.md",
+    "prototype-runtime/components.json",
+    "prototype-runtime/lib/core.js",
+    "prototype-runtime/lib/components.js",
+    "prototype-runtime/lib/runtime.css",
+    "prototype-runtime/template/site/index.html",
+    "prototype-runtime/template/site/assets/app.js",
+    "prototype-runtime/tests/core.test.cjs",
+    "prototype-runtime/tests/test_browser.py",
+    "tests/test_configure.py",
+    "tests/test_pack_selection.py",
+    "capabilities/bootstrap-v1.6.0.json",
+    "capabilities/review.json",
+    "references/capability-preservation.md",
+    "scripts/check_capabilities.py",
+    "tests/test_capability_gate.py",
+    "evals/capability-evals.md",
+    "templates/capabilities/evidence.md",
+    "ui-kit/tests/test_workbench.py",
+    "modules/01-requirements.md",
+    "modules/02-evidence.md",
+    "modules/03-design.md",
+    "modules/04-build-html.md",
+    "modules/05-verify.md",
+    "modules/06-deliver.md",
 ]
 for rel in required_artifacts:
     require((ROOT / rel).is_file(), f"Missing required artifact: {rel}")
@@ -96,9 +204,39 @@ writing = (ROOT / "workflows/09-writing-for-agents.md").read_text(encoding="utf-
 for term in ["progressive disclosure", "no-op test", "context load", "cognitive load"]:
     require(term in writing.lower(), f"Agent-writing principle missing: {term}")
 
+native = (ROOT / "references/native-design.md").read_text(encoding="utf-8")
+for term in ["Persuade", "Operate", "Read", "Experience", "Mandatory", "scripts/design_scan.py", "No external design skill"]:
+    require(term in native, f"Native design capability missing: {term}")
+for rel in [".gitmodules", "vendor/taste-skill", ".agents/skills/design-taste-frontend", "scripts/run_uiux_search.py", "references/ui-ux-pro-max-integration.md", "references/taste-skill-integration.md", "references/hallmark-integration.md", "references/impeccable-integration.md", "workflows/10-design-taste-frontend.md"]:
+    require(not (ROOT / rel).exists(), f"Retired external skill integration remains: {rel}")
+for term in ["/website", "/ui-audit", "/harden", "/variants"]:
+    require(term in skill, f"Native design alias missing: {term}")
+
+engineering = (ROOT / "references/native-engineering.md").read_text(encoding="utf-8")
+for term in ["No external skill", "Red → Green → Refactor", "not valid Red", "root-cause", "self-review", "fresh verification", "no automatic merge", "trivial non-behavioral"]:
+    require(term.lower() in engineering.lower(), f"Native engineering safeguard missing: {term}")
+for term in ["/debug", "/tdd", "/code-review", "/verify"]:
+    require(term in skill, f"Native engineering alias missing: {term}")
+engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
+for number in range(1, 15):
+    require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.9.5", "Version mismatch")
+
+# Modular HTML delivery contract
+for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:
+    require(f"modules/{filename}" in skill, f"Module not routed: {filename}")
+build = (ROOT / "modules/04-build-html.md").read_text(encoding="utf-8")
+for term in ["site/index.html", "local", "vanilla JavaScript", "No dead controls", "requirement", "test", "existing approved", "Do not stop"]:
+    require(term.lower() in build.lower(), f"HTML build contract missing: {term}")
+require(len(list(ROOT.rglob("SKILL.md"))) == 1, "Expected one master skill")
+require("conditional" in skill.lower(), "Evidence must be conditional")
+require("read-only" in skill.lower(), "Read-only scope missing")
+for number in range(1, 13):
+    require(f"HTML-{number:02}" in (ROOT / "evals/modular-html-evals.md").read_text(encoding="utf-8"), f"HTML evaluation missing: {number}")
+
 # Ensure all relative Markdown links in the new workflow/reference/template folders resolve.
 link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+\.md)(?:#[^)]*)?\)")
-for folder in ["workflows", "references", "templates", "starter"]:
+for folder in ["modules", "workflows", "references", "templates", "starter", "domains", "business-modules"]:
     for md in (ROOT / folder).rglob("*.md"):
         text = md.read_text(encoding="utf-8", errors="replace")
         for target in link_pattern.findall(text):
@@ -106,6 +244,18 @@ for folder in ["workflows", "references", "templates", "starter"]:
                 continue
             resolved = (md.parent / target).resolve()
             require(resolved.exists(), f"Broken Markdown link in {md.relative_to(ROOT)}: {target}")
+
+pack_check = subprocess.run([sys.executable, str(ROOT / "scripts/select_packs.py"), "check"], capture_output=True, text=True, cwd=ROOT)
+require(pack_check.returncode == 0, "Domain catalogue structure failed: " + pack_check.stdout + pack_check.stderr)
+require("references/domain-composition.md" in skill, "Missing selective domain composition routing")
+
+require("references/project-intelligence.md" in skill, "Missing native project intelligence routing")
+require("No external skill calls" in skill, "Missing standalone skill guard")
+require(not (ROOT / "vendor/graphify").exists(), "External Graphify implementation is not permitted")
+# Structural gate only; prior comparison and release evidence require explicit maintainer invocation.
+capability_check = subprocess.run([sys.executable, str(ROOT / "scripts/check_capabilities.py"), "--structure-only"], capture_output=True, text=True, cwd=ROOT)
+require(capability_check.returncode == 0, "Capability structure check failed: " + capability_check.stdout + capability_check.stderr)
+require("references/capability-preservation.md" in skill, "Missing skill maintenance gate routing")
 
 if errors:
     print(f"FAIL: {len(errors)} issue(s) across {checks} checks")

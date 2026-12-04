@@ -1,0 +1,15 @@
+{
+  "id": "custom-example",
+  "base": "financial-confidence",
+  "overrides": {
+    "light": {
+      "primary": "#102030",
+      "primary-content": "#FFFFFF"
+    },
+    "dark": {
+      "primary": "#DDEEFF",
+      "primary-content": "#111111"
+    },
+    "mono": {}
+  }
+}

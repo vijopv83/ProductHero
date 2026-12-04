@@ -1,0 +1,109 @@
+{
+  "version": 1,
+  "components": [
+    {
+      "id": "PH-101",
+      "name": "Application shell",
+      "domain": "common",
+      "selector": "[data-component=\"shell\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-102",
+      "name": "Theme switcher",
+      "domain": "common",
+      "selector": "[data-component=\"theme\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-103",
+      "name": "Summary metrics",
+      "domain": "common",
+      "selector": "[data-component=\"metrics\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-104",
+      "name": "Searchable queue",
+      "domain": "common",
+      "selector": "[data-component=\"queue\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-105",
+      "name": "Validated form",
+      "domain": "common",
+      "selector": "[data-component=\"form\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-106",
+      "name": "Dialog confirmation",
+      "domain": "common",
+      "selector": "[data-component=\"confirmation\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-107",
+      "name": "Feedback and empty state",
+      "domain": "common",
+      "selector": "[data-component=\"feedback\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-108",
+      "name": "Maker-checker review",
+      "domain": "bfsi",
+      "selector": "[data-component=\"maker-checker\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-109",
+      "name": "Evidence and ATR",
+      "domain": "bfsi",
+      "selector": "[data-component=\"evidence\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-110",
+      "name": "Capital call summary",
+      "domain": "fund",
+      "selector": "[data-component=\"capital-call\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-111",
+      "name": "Reconciliation table",
+      "domain": "fund",
+      "selector": "[data-component=\"reconciliation\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-112",
+      "name": "Camera health and event review",
+      "domain": "vision",
+      "selector": "[data-component=\"camera\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    },
+    {
+      "id": "PH-113",
+      "name": "Incident review",
+      "domain": "vision",
+      "selector": "[data-component=\"incident\"]",
+      "source": "site/index.html",
+      "behavior": "site/assets/workbench.js"
+    }
+  ]
+}
