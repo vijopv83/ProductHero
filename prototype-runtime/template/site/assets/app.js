@@ -26,6 +26,8 @@ try{const saved=storage?.getItem(themeKey);if(["light","mono","dark"].includes(s
 $("theme").addEventListener("change",()=>{C.theme(document.documentElement,$("theme").value);try{storage?.setItem(themeKey,$("theme").value);}catch(_){} });
 $("export").addEventListener("click",()=>C.download("synthetic-queue.csv",R.csv(store.get().records,columns),"text/csv;charset=utf-8"));
 $("reset").addEventListener("click",()=>{$("confirm").returnValue="";$("confirm").showModal();});
-$("confirm").addEventListener("close",()=>{if($("confirm").returnValue==="reset"){selected=null;$("reason").value="";store.reset();C.notify($("feedback"),"Synthetic scenario reset.");}});
+function resetScenario(){selected=null;$("reason").value="";store.reset();C.notify($("feedback"),"Synthetic scenario reset.");}
+$("confirm").addEventListener("close",()=>{if($("confirm").returnValue==="reset")resetScenario();});
+$("reset-demo-now").addEventListener("click",resetScenario);
 C.bindTabs($("review-tabs"));C.bindDisclosure($("nav-toggle"),$("navigation"));store.subscribe(render);render();
 })();

@@ -2776,6 +2776,41 @@
         "path": "evals/capability-evals.md",
         "id": "P-CAP-130"
       }
+    },
+    {
+      "id": "CAP-131",
+      "module": "build",
+      "name": "Standalone HTML delivery and offline parity",
+      "contract": "Compile pinned daisyUI and Tailwind against reviewed target source; preserve modular source; embed approved local CSS, classic JavaScript, synthetic data and licensed media; fail closed on unsupported dependencies, package metadata and size report, verify approved interactions across modular HTTP and offline file, preserve reset rules, and prepare a Pages ZIP only with explicit public-synthetic approval. No automatic publication, unverified PASS, universal offline or security claim.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/standalone-delivery.md",
+          "anchors": [
+            "## Build and verify",
+            "## Supported scope and limits"
+          ]
+        },
+        {
+          "path": "scripts/standalone_delivery.py",
+          "anchors": [
+            "def compile_ui",
+            "class Bundler",
+            "def build"
+          ]
+        },
+        {
+          "path": "scripts/verify_standalone.py",
+          "anchors": [
+            "def verify",
+            "standalone-file-offline"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-131"
+      }
     }
   ]
 }

@@ -21,3 +21,5 @@ Record selected pack IDs and rationale for new/material scope in the canonical p
 For authorized project-intelligence snapshots, retain them only in the actual product workspace; report scope, revision/freshness and unresolved dependencies. No automatic publication or transfer to public ProductHero repository.
 
 Deliver audit scorecard and separate private evidence/readiness verdict for applicable scope using [UI/UX lifecycle](../references/ui-ux/lifecycle.md). Include approved baseline, unresolved findings, actual coverage, gate status, mock boundaries and traceable handoff. Do not claim ready if any mandatory gate fails or remains unverified.
+
+For requested single-file/offline or GitHub Pages-ready output, apply [standalone delivery](../references/standalone-delivery.md). Distinguish a built artifact from verified parity and from authorized publication.

@@ -1043,6 +1043,14 @@
       "result": "NOT RUN",
       "fingerprint": null,
       "evidence": []
+    },
+    {
+      "id": "CAP-131",
+      "disposition": "added",
+      "rationale": "Native standalone packaging, explicit asset approval, offline parity and optional Pages package; new behavioral evidence pending.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
     }
   ]
 }
