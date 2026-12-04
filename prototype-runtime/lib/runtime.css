@@ -1,0 +1,10 @@
+/* Original additions, layered after local foundation and optional compiled daisyUI. */
+.ph-sort{font:inherit;font-weight:650;color:inherit;background:none;border:0;padding:4px;cursor:pointer;text-align:left}
+.ph-runtime-toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.ph-runtime-tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--ph-line);padding-bottom:8px}
+.ph-runtime-tabs [aria-selected="true"]{border:2px solid var(--color-primary);font-weight:700}
+.ph-runtime-nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ph-runtime-log{padding-left:20px;overflow-wrap:anywhere}
+.ph-runtime-scroll{max-height:340px;overflow:auto}
+.ph-runtime-warning{font-size:.85rem;border-left:3px solid var(--color-warning);padding-left:10px}
+@media(max-width:720px){.ph-runtime-toolbar{align-items:stretch}.ph-runtime-tabs{overflow:auto}.ph-runtime-toolbar>*{min-width:0}}

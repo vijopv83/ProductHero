@@ -1,0 +1,54 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "RT-101",
+      "name": "Scoped searchable sortable paginated table",
+      "api": "mountTable",
+      "source": "lib/components.js",
+      "example": "template/site/assets/app.js"
+    },
+    {
+      "id": "RT-102",
+      "name": "Keyboard tabs",
+      "api": "bindTabs",
+      "source": "lib/components.js",
+      "example": "template/site/index.html"
+    },
+    {
+      "id": "RT-103",
+      "name": "Disclosure and collapsible navigation",
+      "api": "bindDisclosure",
+      "source": "lib/components.js",
+      "example": "template/site/index.html"
+    },
+    {
+      "id": "RT-104",
+      "name": "Live feedback region",
+      "api": "notify",
+      "source": "lib/components.js",
+      "example": "template/site/assets/app.js"
+    },
+    {
+      "id": "RT-105",
+      "name": "CSV export",
+      "api": "download",
+      "source": "lib/components.js",
+      "example": "template/site/assets/app.js"
+    },
+    {
+      "id": "RT-106",
+      "name": "Theme switch",
+      "api": "theme",
+      "source": "lib/components.js",
+      "example": "template/site/assets/app.js"
+    },
+    {
+      "id": "RT-107",
+      "name": "Native confirmation dialog pattern",
+      "api": "showModal",
+      "source": "template/site/index.html",
+      "example": "template/site/assets/app.js"
+    }
+  ]
+}

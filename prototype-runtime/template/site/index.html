@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en" data-theme="light" data-library="native">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ProductHero — prototype starter</title>
+<link rel="stylesheet" href="assets/foundation.css"><link rel="stylesheet" href="assets/runtime.css">
+<script src="assets/core.js" defer></script><script src="assets/components.js" defer></script><script src="assets/app.js" defer></script>
+</head>
+<body><div class="ph-shell"><aside class="ph-nav">
+<h2>ProductHero</h2><p class="ph-note">Synthetic prototype</p>
+<button class="btn" id="nav-toggle" aria-controls="navigation" aria-expanded="true">Toggle navigation</button>
+<nav id="navigation" aria-label="Main navigation"><a href="#queue-panel">Work queue</a><a href="#detail-panel">Review detail</a><a href="#history-panel">History</a></nav>
+</aside><main class="ph-content ph-stack">
+<header class="ph-head"><div><h1>Workflow starter</h1><p class="ph-note">Illustrative only · no live data or production security</p></div>
+<div class="ph-row"><label>Theme <select class="select" id="theme"><option value="light">Light</option><option value="mono">Black &amp; White</option><option value="dark">Dark</option></select></label>
+<label>Simulated role <select class="select" id="role"><option value="maker">Maker</option><option value="checker">Checker</option></select></label></div></header>
+<p class="ph-runtime-warning" id="library-status">Local original CSS fallback — not compiled daisyUI.</p>
+<p class="ph-note" id="storage-status" role="status"></p>
+<section class="ph-panel ph-stack" id="queue-panel"><h2>Work queue</h2>
+<div class="ph-grid"><div class="ph-kpi"><span>All items</span><strong id="all-count">0</strong></div><div class="ph-kpi"><span>Pending review</span><strong id="pending-count">0</strong></div></div>
+<div id="records" class="ph-stack"></div><div class="ph-row"><button class="btn" id="export">Export CSV</button><button class="btn" id="reset">Reset synthetic scenario</button></div></section>
+<section class="ph-panel ph-stack" id="detail-panel"><h2>Review detail</h2><p id="detail-title">Select a record</p><p id="detail-state" class="badge"></p>
+<div id="review-tabs" class="ph-stack"><div role="tablist" aria-label="Review details" class="ph-runtime-tabs"><button class="btn" role="tab" id="tab-decision" aria-controls="decision-panel" aria-selected="true">Decision</button><button class="btn" role="tab" id="tab-context" aria-controls="context-panel" aria-selected="false">Context</button></div>
+<div role="tabpanel" id="decision-panel" aria-labelledby="tab-decision" class="ph-stack"><label class="ph-field">Return reason<textarea class="textarea" id="reason" rows="2"></textarea></label><div class="ph-row"><button class="btn btn-primary" id="submit">Submit</button><button class="btn btn-primary" id="approve">Approve</button><button class="btn" id="return">Return</button></div></div>
+<div role="tabpanel" id="context-panel" aria-labelledby="tab-context" hidden><p>Illustrative maker/checker workflow. Replace rules and fixtures with approved product requirements.</p></div></div>
+<p id="feedback" role="status" class="ph-status"></p></section>
+<section class="ph-panel" id="history-panel"><h2>Simulated history</h2><div class="ph-runtime-scroll"><ol id="history" class="ph-runtime-log"></ol></div></section>
+<dialog id="confirm" aria-labelledby="confirm-title"><h2 id="confirm-title">Reset synthetic scenario?</h2><p>Local sample records and simulated history will return to their initial values.</p><form method="dialog" class="ph-row"><button class="btn" value="cancel">Cancel</button><button class="btn btn-primary" value="reset">Reset</button></form></dialog>
+</main></div></body></html>
