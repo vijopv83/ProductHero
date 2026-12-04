@@ -183,12 +183,12 @@ def plan(doc):
             "limitations":"Input-based forecast, not approved commitment. CPM ignores shared-resource contention; deterministic daily allocation is feasible for supplied pools, not an optimal resource-constrained critical path. No individual calendars, probabilistic forecast, automatic actuals or release approval."}
 
 def compare_plans(before,after):
-    old=plan(before);new=plan(after)
     old_tasks={x["id"]:x for x in before["planning"]["tasks"]}
     new_tasks={x["id"]:x for x in after["planning"]["tasks"]}
     require(set(old_tasks)<=set(new_tasks),"Do not delete task IDs; retain retired tasks with approval")
     for tid,row in old_tasks.items():
         if row.get("status")=="retired":require(new_tasks[tid]==row,"Retired task changed: "+tid)
+    old=plan(before);new=plan(after)
     a={x["id"]:x for x in old["schedule"]};b={x["id"]:x for x in new["schedule"]}
     return {"baseline_version":old["version"],"candidate_version":new["version"],"baseline_finish":old["finish"],"candidate_finish":new["finish"],
             "workday_delta":new["workdays"]-old["workdays"],"calendar_finish_delta_days":(iso(new["finish"])-iso(old["finish"])).days,
@@ -211,8 +211,8 @@ def artifacts(doc,before=None):
         return {"planning-status.json":encoded({"status":"BLOCKED","reason":"No reviewed planning input supplied; provide tasks, effort, dependencies, resource capacity, calendar and rates. No schedule invented."})}
     result=plan(doc);out={"project-plan.json":encoded(result),"gantt.html":gantt(result)}
     for key,name in TABLES.items():
-        rows=result[key];fields=list(dict.fromkeys(k for row in rows for k in row)) or ["id"]
-        flat=[{k:row.get(k) for k in fields if k not in ("allocations",)} for row in rows]
+        rows=result[key];fields=sorted({k for row in rows for k in row}) or ["id"]
+        flat=[{k:encoded(row[k]).decode().strip() if isinstance(row.get(k),(list,dict)) else row.get(k) for k in fields if k not in ("allocations",)} for row in rows]
         fields=[k for k in fields if k!="allocations"]
         out[name+".csv"]=csv_bytes(flat,fields)
     lines=["# Project plan - "+doc["name"],"","Version: "+doc["version"],"Status: "+result["status"],"Estimate basis: "+result["estimate_basis"],

@@ -49,6 +49,10 @@ class PlanningTests(unittest.TestCase):
         self.assertEqual(json.loads(artifacts(d)["planning-status.json"])["status"],"BLOCKED")
         self.doc["planning"]["tasks"][2]["tests"]=[]
         self.assertEqual(plan(self.doc)["test_gaps"],["TC-001"])
+    def test_serialized_canonical_same_artifacts(self):
+        self.doc["planning"]["tasks"][0]["actual"]={"hours":5,"percent_complete":25,"as_of":"2027-01-04","evidence_ref":"synthetic timesheet"}
+        reloaded=json.loads(json.dumps(self.doc,sort_keys=True))
+        self.assertEqual(artifacts(self.doc),artifacts(reloaded))
     def test_removed_task_rejected(self):
         d=copy.deepcopy(self.doc);d["planning"]["tasks"].pop()
         with self.assertRaisesRegex(ValueError,"Do not delete"):compare_plans(self.doc,d)
