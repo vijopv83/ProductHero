@@ -1,0 +1,40 @@
+{
+  "schema": 1,
+  "components": [
+    {
+      "id": "EL-101",
+      "name": "Collapsible shell and breadcrumb",
+      "api": "bindShell",
+      "source": "site/assets/enterprise.js",
+      "example": "site/enterprise.html"
+    },
+    {
+      "id": "EL-102",
+      "name": "Advanced selectable data grid",
+      "api": "mountGrid",
+      "source": "site/assets/enterprise.js",
+      "example": "site/enterprise.html"
+    },
+    {
+      "id": "EL-103",
+      "name": "Schema-driven conditional form",
+      "api": "mountForm",
+      "source": "site/assets/enterprise.js",
+      "example": "site/enterprise.html"
+    },
+    {
+      "id": "EL-104",
+      "name": "Searchable native selection",
+      "api": "mountChoice",
+      "source": "site/assets/enterprise.js",
+      "example": "site/enterprise.html"
+    },
+    {
+      "id": "EL-105",
+      "name": "Exact decimal currency and percentage inputs",
+      "api": "minorUnits / formatMinor / mountForm",
+      "source": "site/assets/enterprise.js",
+      "example": "site/enterprise.html"
+    }
+  ]
+}

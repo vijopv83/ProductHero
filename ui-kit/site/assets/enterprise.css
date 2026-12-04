@@ -1,0 +1,12 @@
+/* Original lab-specific styles over shared local foundation. */
+.ph-el-shell{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.ph-el-shell:has(#lab-nav:not([hidden])){grid-template-columns:210px minmax(0,1fr)}
+.ph-el-shell aside{padding:12px;background:var(--color-base-100);border:1px solid var(--ph-line);border-radius:8px}
+.ph-el-main{min-width:0}.ph-el-shell a[aria-current]{font-weight:700;text-decoration:underline}
+.ph-el-sort{border:0;background:none;color:inherit;font:inherit;font-weight:650;cursor:pointer;text-align:left}
+.ph-el-errors{color:var(--color-error);padding-left:20px}.ph-el-errors:empty{display:none}
+.ph-el-main [aria-invalid="true"]{border:2px solid var(--color-error)}
+.ph-el-main details{margin:10px 0}.ph-el-main summary{cursor:pointer}
+.ph-el-main pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:12px;background:var(--color-base-200);font-size:.85rem}
+.ph-el-main input[type=checkbox]{width:18px;height:18px;accent-color:var(--color-primary)}
+@media(max-width:720px){.ph-el-shell:has(#lab-nav:not([hidden])){grid-template-columns:minmax(0,1fr)}.ph-el-main .ph-row>*{max-width:100%}}
