@@ -14,4 +14,7 @@ r=base();r.results.push(r.results[0]);assert.throws(()=>A.assess(C,r));
 r=base();r.plan.pop();assert.throws(()=>A.assess(C,r));
 const before={schema:1,revision:"a",capabilities:[{id:"F-1",contract:"Save"}]},after={schema:1,revision:"b",capabilities:[]};assert.equal(A.compareCapabilities(before,after).blocked,true);assert.equal(A.compareCapabilities(before,after,[{id:"F-1",previousContract:"Save",currentContract:null,disposition:"REMOVED WITH APPROVAL",approvedBy:"Owner",approvalRef:"DEC-1",reason:"Approved"}]).blocked,false);
 const v={schema:1,revision:"a",cases:[{id:"a",context:"light-360",sha256:"a".repeat(64)}]};assert.equal(A.compareVisual(v,v).requiresReview,false);assert.equal(A.compareVisual(v,{...v,cases:[{...v.cases[0],sha256:"b".repeat(64)}]}).requiresReview,true);
-console.log("PASS audit scoring, evidence, gates, preservation and visual hash assertions");
+r=base();r.plan[0].screen="Review";let current=A.assess(C,r);assert.equal(A.screenMatrix(current).rows[0].cells[0].status,"PASS");
+let prior=A.assess(C,r);r.results[0].status="FAIL";r.results[0].severity="medium";current=A.assess(C,r);assert.equal(A.screenMatrix(current).rows[0].cells[0].status,"FAIL");assert.equal(A.compareHistory(prior,current).scoreDelta,-1);
+r.scope="Different scope";assert.equal(A.compareHistory(prior,A.assess(C,r)).scoreDelta,null);
+console.log("PASS audit scoring, evidence, gates, preservation, visual hash, heatmap and history assertions");

@@ -19,6 +19,7 @@ SCAN=r"""() => {
   const native=e.labels?.length&&[...e.labels].some(l=>l.textContent.trim())||e.matches("input[type=submit],input[type=reset]")||e.matches("input[type=button]")&&e.value||e.matches("input[type=image]")&&e.alt;
   if(!labelled&&!e.getAttribute("aria-label")?.trim()&&!e.title&&!content&&!native)add("NAME_CANDIDATE","QA-02-03","No obvious accessible-name source; confirm with accessibility tree",id(e));
  }
+ for(const e of document.querySelectorAll("button,[role=button]"))if(visible(e)){const s=getComputedStyle(e);if((s.overflowX==="hidden"||s.overflowX==="clip")&&e.scrollWidth>e.clientWidth+1||(s.overflowY==="hidden"||s.overflowY==="clip")&&e.scrollHeight>e.clientHeight+1)add("CLIPPED_CONTROL_CANDIDATE","UI-04-04","Control content exceeds clipped box; confirm intended truncation",id(e));}
  for(const e of document.images)if(visible(e)&&e.complete&&!e.naturalWidth)add("BROKEN_IMAGE","QA-05-04","Image has zero natural width",id(e));
  const color=s=>{const m=s.match(/^rgba?\(\s*([\d.]+),\s*([\d.]+),\s*([\d.]+)(?:,\s*([\d.]+))?\)$/);return m?[+m[1],+m[2],+m[3],m[4]===undefined?1:+m[4]]:null;};
  const lum=c=>c.slice(0,3).map(v=>{v/=255;return v<=.04045?v/12.92:((v+.055)/1.055)**2.4;}).reduce((a,v,i)=>a+v*[.2126,.7152,.0722][i],0);

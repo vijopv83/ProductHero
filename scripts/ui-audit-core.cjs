@@ -65,4 +65,13 @@ function compareVisual(before,after){
  for(const c of after.cases)if(!before.cases.some(b=>b.id===c.id))rows.push({id:c.id,status:"ADDED",after:c.sha256});
  return {rows,requiresReview:rows.some(r=>r.status!=="EXACT MATCH"),limitations:"Exact screenshot hash comparison, no pixel localization or approval. Compare only controlled identical contexts."};
 }
-module.exports={assess,compareCapabilities,compareVisual};
+function compareHistory(previous,current){
+ const signature=a=>JSON.stringify(a.core.flatMap(c=>c.instances.map(i=>({check:i.check,instance:i.instance,screen:i.screen||"",component:i.component||"",role:i.role||"",workflow:i.workflow||"",viewport:i.viewport||"",theme:i.theme||"",state:i.state||"",density:i.density||"",excluded:i.status==="APPROVED NA"}))).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b))));
+ const comparable=previous.application===current.application&&previous.scope===current.scope&&previous.profile===current.profile&&signature(previous)===signature(current);
+ return {comparable,previousRevision:previous.revision,previousDate:previous.date,previousScore:previous.score,previousCoverage:previous.coverage,currentScore:current.score,currentCoverage:current.coverage,scoreDelta:comparable&&previous.score!==null&&current.score!==null?current.score-previous.score:null,coverageDelta:comparable?current.coverage-previous.coverage:null,limitations:comparable?"Matching declared plan and applicability; verify equivalent environment and actual evidence.":"Scope, profile, instance mapping or exclusions differ; no score delta."};
+}
+function screenMatrix(a){
+ const screens=[...new Set(a.core.flatMap(c=>c.instances.map(i=>i.screen).filter(nonempty)))].sort(),categories=[...new Set(a.core.map(c=>c.category))];
+ return {categories,rows:screens.map(screen=>({screen,cells:categories.map(category=>{const instances=a.core.filter(c=>c.category===category).flatMap(c=>c.instances).filter(i=>i.screen===screen&&i.status!=="APPROVED NA");const evaluated=instances.filter(i=>conclusive.has(i.status)).length,fail=instances.filter(i=>i.status==="FAIL").length,partial=instances.filter(i=>i.status==="PARTIAL").length,pass=instances.filter(i=>i.status==="PASS").length;return {category,applicable:instances.length,evaluated,fail,partial,pass,status:!instances.length?"UNMAPPED / NA":fail?"FAIL":evaluated<instances.length?"PENDING":partial?"PARTIAL":"PASS"};})})),limitations:"Atomic status heatmap, not independent screen scores. Unmapped/NA does not imply pass."};
+}
+module.exports={assess,compareCapabilities,compareVisual,compareHistory,screenMatrix};
