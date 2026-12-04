@@ -21,7 +21,7 @@
         {
           "action": "expect_text",
           "selector": "#rows",
-          "value": "Submitted"
+          "value": "#1 · 100 · Submitted"
         },
         {
           "action": "select",
@@ -35,7 +35,7 @@
         {
           "action": "expect_text",
           "selector": "#rows",
-          "value": "Approved"
+          "value": "#1 · 100 · Approved"
         }
       ]
     }
