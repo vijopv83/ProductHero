@@ -272,7 +272,7 @@ Use licensed assets; don't claim a font is embedded unless it is.
 >
 > **ProductHero:** Yes. Should the demo include only customer shopping, or also stock, order fulfilment and refund handling by staff?
 
-Build the approved interactive static HTML scope, normally using compiled daisyUI, Tailwind CSS and vanilla JavaScript for new prototypes. Preserve the existing approved stack when extending an application.
+Build the approved interactive static HTML scope, using mandatory locally compiled daisyUI, Tailwind CSS and vanilla JavaScript for new prototypes unless the owner explicitly approves another stack. Preserve the existing approved stack when extending an application.
 
 Example walkthrough, using fictional products and in-memory or approved synthetic local data:
 
@@ -539,6 +539,10 @@ python app.py --db /tmp/ph-story.sqlite --port 8765
 ```
 
 Open http://127.0.0.1:8765. Use the random credentials printed locally and separate browser profiles for maker/reviewer. Do not expose this example outside localhost. See the [reference walkthrough](examples/review-journey/README.md) for exact scope and limitations.
+
+## New prototype build policy
+
+New HTML prototypes use locally compiled daisyUI by default and as an acceptance requirement unless explicitly overridden by the owner. The strict gate checks actual pinned target compilation, missing observed CSS classes, local/offline parity, state and function across three themes, rendered identity and comparable components. It does not prove unexecuted dynamic states or replace human design/accessibility review. Preserve existing approved stacks. See [build policy and example](references/prototype-build-policy.md) and [domain component templates](templates/domain-components/README.md).
 
 ## Choose your delivery mode
 

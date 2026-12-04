@@ -299,7 +299,7 @@ def build(site,out,version,licenses,compiled_path="assets/daisyui.css",pages=Fal
     compiled,library_notices=compile_ui(site,ui)
     assets=Assets(site,compiled_path,compiled,licenses)
     metadata={"schema":1,"product_version":version,"libraries":VERSIONS,"compiled_css_sha256":digest(compiled),
-              "source_index_sha256":digest(original),"packager":"ProductHero standalone delivery"}
+              "source_index_sha256":digest(original),"compiled_path":compiled_path,"packager":"ProductHero standalone delivery"}
     parser=Bundler(assets,metadata)
     parser.feed(original.decode("utf-8"));parser.close()
     result=parser.result()

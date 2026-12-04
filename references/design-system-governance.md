@@ -62,3 +62,5 @@ Do not overwrite an existing `MASTER.md`, tokens file or page override merely be
 For new projects map UI kit daisyUI semantic variables to approved tokens; do not mix competing libraries. See [UI kit](../ui-kit/README.md) and [design module](../modules/03-design.md).
 
 For new visual identity or approved changes see [native palette system](palette-system.md). Palette and appearance are separate, exact custom overrides must pass semantic contrast checks, and approved existing tokens retain precedence. Never silently recolour existing applications.
+
+For new prototypes the [prototype build policy](prototype-build-policy.md) requires explicit product-specific identity, rendered token assertions and comparable component groups, plus functional assertions in all three themes. Human design review and actual accessibility remain distinct. Reuse registered domain patterns before creating parallel components.

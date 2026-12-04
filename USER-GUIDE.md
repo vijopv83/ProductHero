@@ -451,3 +451,7 @@ $producthero
 
 Here is what I want to build. Help me make it real.
 ```
+
+## Strict prototype acceptance
+
+For new HTML prototypes use the [mandatory build policy](references/prototype-build-policy.md): compiled target daisyUI, explicit override only, observed CSS class checks, offline parity, theme behavior, identity and cross-screen component evidence. Existing approved stacks are preserved. See [domain component templates](templates/domain-components/README.md).
