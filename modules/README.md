@@ -12,3 +12,5 @@ The six modules own stage entry, outputs and exit criteria. Detailed references 
 | Deliver | 06-deliver.md | output contract, handoff, release, learning/support |
 
 Shared safeguards in SKILL.md apply throughout. Compatibility paths retained where redundant. Project files, starter examples, calculators and tests are not separate skills. Do not load all modules at once.
+
+For complex work load only matching [specialist contracts](../references/specialists.md); use [intent routing](../references/agent-workflow-routing.md) when the starting point is unclear. Skill maintenance uses the separate [capability preservation gate](../references/capability-preservation.md), not a seventh HTML stage.

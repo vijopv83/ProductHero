@@ -1,4 +1,4 @@
-# ProductHero v1.6.0 — validation record (draft)
+# ProductHero v1.6.1 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -15,3 +15,7 @@ Local Git checkout blocked by DNS. Run README checks from reviewed checkout. Sou
 ## UI kit candidate
 
 Source-level inspection of registry: 13 component selectors present, 33 unique HTML IDs, literal workbench JS ID references resolve, three theme selectors present, no external script/link URLs, one master skill and no Git submodules. Added safe extraction/copy utility; executable checks not run. npm registry/DNS unavailable; package-lock generation and daisyUI CSS compilation BLOCKED. Browser smoke tests NOT RUN. Original fallback CSS included, not a compiled library. No speed or compatibility benchmark executed.
+
+## Capability preservation candidate
+
+Master now 6112 bytes. Restored on-demand methods and added 43 capability IDs, 42 reconstructed prior obligations and one new gate. Historical inventory is reconstructed from reviewed v1.4.1 and v1.6.0, not an approved historical registry. All behavioral evaluation evidence is NOT RUN. Source-level checking alone does not establish equivalent agent behavior. Full local Git checkout remains blocked by DNS; do not claim package/browser/behavioral execution. See capabilities/ and references/capability-preservation.md.

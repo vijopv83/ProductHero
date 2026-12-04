@@ -2,6 +2,7 @@
 """Validate Product Prototype OS package structure and workflow contracts."""
 from pathlib import Path
 import re
+import subprocess
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -17,7 +18,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.6.0" in skill, "SKILL.md version marker missing")
+require("v1.6.1" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -80,6 +81,14 @@ required_artifacts = [
     "ui-kit/scripts/build-info.mjs",
     "ui-kit/scripts/check.mjs",
     "ui-kit/scripts/reuse.py",
+    "capabilities/registry.json",
+    "capabilities/bootstrap-v1.6.0.json",
+    "capabilities/review.json",
+    "references/capability-preservation.md",
+    "scripts/check_capabilities.py",
+    "tests/test_capability_gate.py",
+    "evals/capability-evals.md",
+    "templates/capabilities/evidence.md",
     "ui-kit/tests/test_workbench.py",
     "modules/01-requirements.md",
     "modules/02-evidence.md",
@@ -141,7 +150,7 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.6.0", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.6.1", "Version mismatch")
 
 # Modular HTML delivery contract
 for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:
@@ -165,6 +174,11 @@ for folder in ["modules", "workflows", "references", "templates", "starter"]:
                 continue
             resolved = (md.parent / target).resolve()
             require(resolved.exists(), f"Broken Markdown link in {md.relative_to(ROOT)}: {target}")
+
+# Structural gate only; prior comparison and release evidence require explicit maintainer invocation.
+capability_check = subprocess.run([sys.executable, str(ROOT / "scripts/check_capabilities.py"), "--structure-only"], capture_output=True, text=True, cwd=ROOT)
+require(capability_check.returncode == 0, "Capability structure check failed: " + capability_check.stdout + capability_check.stderr)
+require("references/capability-preservation.md" in skill, "Missing skill maintenance gate routing")
 
 if errors:
     print(f"FAIL: {len(errors)} issue(s) across {checks} checks")

@@ -16,7 +16,7 @@ New prototypes prefer [ProductHero UI kit](ui-kit/README.md) with pinned daisyUI
 
 ### Codex
 
-The v1.6.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.6.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -211,6 +211,19 @@ python3 scripts/run_checks.py starter --baseline baselines/starter-features.json
 Runner --in-memory is not HTTP/deployment proof. Use actual project's commands and tests. Never weaken baseline. [Quality gates](references/quality-gates.md), [engineering](references/native-engineering.md), [validation](VALIDATION.md).
 
 Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test generation is not execution; static pass is not functional pass; demo is not regulatory certification, accounting validation, production security or human UAT. Release only with mandatory checks, approval and privacy review.
+
+## Skill maintenance: Capability Preservation Gate
+
+ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
+
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For this initial v1.6.1 bootstrap:
+
+```bash
+python3 scripts/check_capabilities.py --bootstrap
+python3 scripts/check_capabilities.py --bootstrap --release
+```
+
+For future versions use `--base-ref <approved-prior-commit>` instead of `--bootstrap` (full Git commit SHA). The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
 
 ## Package map
 

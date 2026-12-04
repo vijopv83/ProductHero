@@ -1,0 +1,362 @@
+{
+  "schema": 1,
+  "version": "1.6.1",
+  "baseline_version": "1.6.0",
+  "baseline_ref": "32febe1d9a1c5f041e1daf481a8a1359878e451b",
+  "records": [
+    {
+      "id": "CAP-001",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-002",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-003",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-004",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-005",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-006",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-007",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-008",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-009",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-010",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-011",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-012",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-013",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-014",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-015",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-016",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-017",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-018",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-019",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-020",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-021",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-022",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-023",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-024",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-025",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-026",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-027",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-028",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-029",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-030",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-031",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-032",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-033",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-034",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-035",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-036",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-037",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-038",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-039",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-040",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-041",
+      "disposition": "improved",
+      "rationale": "Restored explicit on-demand instruction detail or automatic routing; prior obligation remains unchanged.",
+      "previous_contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-042",
+      "disposition": "retained",
+      "rationale": "Native obligation retained in the candidate; behavioral equivalence not yet established.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    },
+    {
+      "id": "CAP-043",
+      "disposition": "added",
+      "rationale": "Introduces explicit cross-version preservation controls.",
+      "result": "NOT RUN",
+      "fingerprint": null,
+      "evidence": []
+    }
+  ]
+}

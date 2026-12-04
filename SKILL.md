@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports BFSI, private equity, hedge funds, Vision AI and general products with optional research and commercial analysis.
 ---
-# ProductHero — v1.6.0
+# ProductHero — v1.6.1
 
 ## Mission
 
@@ -40,7 +40,9 @@ These are instructions inside ProductHero, not registered shell or host slash co
 - Verify: `/critique`, `/ui-audit`, `/simulate`, `/test`, `/audit`, `/code-review`, `/verify`, `/finalize`.
 - Deliver/support: `/walkthrough`, `/handoff`, `/release`, `/teach`, `/wait-what`, `/writing-for-agents`.
 
-Domain packs apply only to relevant requirements. Specialist methods are references, not separate skills.
+Infer the right route from intent using `references/agent-workflow-routing.md` when unclear. Load relevant responsibility contracts from `references/specialists.md` on demand (19 roles, not separate agents), and `references/operating-model.md` for management work. Domain packs apply only to relevant requirements.
+
+Whenever authoring or changing agent-readable instructions, requirements, specs, prompts or handoffs, apply `workflows/09-writing-for-agents.md` proportionately. For changes to ProductHero itself (including instruction compression), load `references/capability-preservation.md`: compare against the independently selected prior baseline, account for every capability ID, retain behavior or obtain explicit retirement approval, and run structural and behavioral gates. Never replace the baseline or self-approve retirement to pass. This gate is not part of routine product HTML edits.
 
 ## Completion
 

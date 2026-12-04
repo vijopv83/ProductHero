@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "version": "1.6.0",
+  "provenance": {
+    "kind": "reconstructed historical inventory",
+    "refs": [
+      "57275cfdd62970863c68a645940502e91b10f4b7",
+      "32febe1d9a1c5f041e1daf481a8a1359878e451b"
+    ],
+    "note": "Source-level reconstruction of native capability obligations across v1.4.1 and v1.6.0; not an approved or executed historical registry. Earlier external-skill adapters were intentionally removed under the user's standalone constraint and are outside this native baseline."
+  },
+  "capabilities": [
+    {
+      "id": "CAP-001",
+      "name": "Intent routing",
+      "contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-002",
+      "name": "Guided discovery",
+      "contract": "Ask bounded high-value questions, reuse answers and stop when material decisions are clear.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-003",
+      "name": "Decision mapping",
+      "contract": "Keep multi-session destination, decisions, fog and out-of-scope separate from implementation.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-004",
+      "name": "Stakeholder questionnaire",
+      "contract": "Ask atomic questions of one fact owner, mark unknowns and never invent answers.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-005",
+      "name": "Business requirements and traceability",
+      "contract": "Model actors, workflows, states, exceptions, rules, permissions, fields, stable IDs and observable acceptance.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-006",
+      "name": "Product and project management",
+      "contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-007",
+      "name": "Specialist responsibility contracts",
+      "contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-008",
+      "name": "Bounded research",
+      "contract": "Use primary sources, jurisdiction, effective dates, confidence, freshness and stop condition; no fabricated evidence or recursive delegation.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-009",
+      "name": "Market and product strategy",
+      "contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-010",
+      "name": "Customer discovery and viability",
+      "contract": "Separate problem, demand, solution, commercial and strategic validity; collect recent actual behavior and disconfirming evidence; critical gates override scores.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-011",
+      "name": "Market sizing and pricing",
+      "contract": "Use bottom-up TAM/SAM/SOM, geography and units; distinguish actual/list/hypothetical prices and willingness-to-pay evidence.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-012",
+      "name": "Economics and prioritization",
+      "contract": "Use transparent cost, margin, CAC, payback, ROI and scenario logic; do not trade away mandatory controls.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-013",
+      "name": "BFSI domain",
+      "contract": "Load relevant BFSI rules and controls, confirm actual institution policy and applicability, test prohibited transitions.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-014",
+      "name": "Private equity domain",
+      "contract": "Model fund-specific commitments, closings, capital calls and controls; confirm governing documents and precision.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-015",
+      "name": "Hedge fund domain",
+      "contract": "Use fund-specific dealing, NAV, subscription/redemption and control guidance subject to approved policy.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-016",
+      "name": "Vision AI domain",
+      "contract": "Use camera/event and human-review guidance; distinguish simulated events from live inference or measured performance.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-017",
+      "name": "General domain",
+      "contract": "Apply generic workflow, state, role and error guidance where no specialized domain applies.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-018",
+      "name": "UX discovery and product-aware selection",
+      "contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-019",
+      "name": "Design directions and composition",
+      "contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-020",
+      "name": "Design system and theme governance",
+      "contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-021",
+      "name": "Website craft",
+      "contract": "Use persuasive, evidence-backed composition, meaningful CTA, approved assets and responsive behavior; no fake proof.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-022",
+      "name": "UX refinement and hardening",
+      "contract": "Support native focused critique, technical audit, adaptation, copy, performance, component states and error recovery with scoped edits.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-023",
+      "name": "Durable static HTML",
+      "contract": "Deliver actual runnable HTML with local assets and working approved journeys, not just design or docs.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-024",
+      "name": "Disposable experiments",
+      "contract": "Keep experiment separate from durable prototype, answer one uncertainty and never silently merge throwaway scaffolding.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-025",
+      "name": "UI kit and exact reuse",
+      "contract": "Reuse registered HTML, local CSS, themes and approved library; compile actual pinned daisyUI or disclose original fallback; preserve existing stack.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-026",
+      "name": "Domain reusable patterns",
+      "contract": "Preserve common, BFSI, fund administration and Vision AI pattern registry and synthetic domain examples; no production-policy inference.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-027",
+      "name": "Change preservation",
+      "contract": "Inspect baseline, protect user edits and unrelated functionality, use small scoped diffs and retain approved tests.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-028",
+      "name": "TDD and verification discipline",
+      "contract": "Observe valid Red/Green and impacted regression; distinguish harness failures, fresh evidence and minimum implementation.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-029",
+      "name": "Root-cause debugging",
+      "contract": "Reproduce, classify, test falsifiable hypotheses, distinguish actual cause from suspicion and verify original symptom.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-030",
+      "name": "Persona simulation and scenario testing",
+      "contract": "Use deterministic synthetic role/task fixtures, prohibited transitions and recovery; distinguish from human UAT.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-031",
+      "name": "QA and business correctness",
+      "contract": "Trace requirement to actual task assertions, protected regression, permissions, financial boundaries and fresh browser evidence.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-032",
+      "name": "UX and accessibility review",
+      "contract": "Check rendered states, themes, responsive, focus, contrast and zoom; separate static evidence, heuristic judgment and certification.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-033",
+      "name": "Separate review passes",
+      "contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-034",
+      "name": "Local scan and evidence honesty",
+      "contract": "Preserve HTML contracts via local scan; distinguish static, browser, functional and NOT RUN/BLOCKED evidence.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-035",
+      "name": "Documentation and walkthrough",
+      "contract": "Deliver HTML, audience-relevant BRD/PRD/SRS, rules, RTM, tests, UAT and walkthrough from canonical data as scoped.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-036",
+      "name": "Release and approval",
+      "contract": "Mandatory checks, privacy, explicit approval, public synthetic site only and rollback; no automatic merge or deployment.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-037",
+      "name": "Handoff and project memory",
+      "contract": "Persist canonical decisions, glossary, evidence and exact next action; redact secrets; handoff only when transferring.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-038",
+      "name": "Learning and coaching",
+      "contract": "Use high-trust sources, learning records and retrieval checks; no claim of mastery from a lesson.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-039",
+      "name": "Plain-language explanation",
+      "contract": "Invoke wait-what on user cue; explain missing premise using glossary rather than merely shortening.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-040",
+      "name": "Agent-facing instruction quality",
+      "contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-041",
+      "name": "Continuous improvement",
+      "contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+      "state": "active"
+    },
+    {
+      "id": "CAP-042",
+      "name": "Single native skill and progressive disclosure",
+      "contract": "Keep six modules, load relevant references only, no external skill invocation; proportionate process for simple edits.",
+      "state": "active"
+    }
+  ]
+}

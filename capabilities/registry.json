@@ -1,0 +1,823 @@
+{
+  "schema": 1,
+  "version": "1.6.1",
+  "capabilities": [
+    {
+      "id": "CAP-001",
+      "module": "requirements",
+      "name": "Intent routing",
+      "contract": "Select a workflow from the user's situation, not just an alias; respect read-only and stop at requested outcome.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/agent-workflow-routing.md",
+          "anchors": [
+            "User situation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-001"
+      }
+    },
+    {
+      "id": "CAP-002",
+      "module": "requirements",
+      "name": "Guided discovery",
+      "contract": "Ask bounded high-value questions, reuse answers and stop when material decisions are clear.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/01-grill-me.md",
+          "anchors": [
+            "grill-me"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-002"
+      }
+    },
+    {
+      "id": "CAP-003",
+      "module": "requirements",
+      "name": "Decision mapping",
+      "contract": "Keep multi-session destination, decisions, fog and out-of-scope separate from implementation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/02-wayfinder.md",
+          "anchors": [
+            "planning-only"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-003"
+      }
+    },
+    {
+      "id": "CAP-004",
+      "module": "requirements",
+      "name": "Stakeholder questionnaire",
+      "contract": "Ask atomic questions of one fact owner, mark unknowns and never invent answers.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/05-to-questionnaire.md",
+          "anchors": [
+            "one recipient"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-004"
+      }
+    },
+    {
+      "id": "CAP-005",
+      "module": "requirements",
+      "name": "Business requirements and traceability",
+      "contract": "Model actors, workflows, states, exceptions, rules, permissions, fields, stable IDs and observable acceptance.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/01-requirements.md",
+          "anchors": [
+            "Stable IDs"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-005"
+      }
+    },
+    {
+      "id": "CAP-006",
+      "module": "requirements",
+      "name": "Product and project management",
+      "contract": "Maintain outcome measures, approved scope, decision statuses, critical path, milestones, risks and ownership; coach trade-offs.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "critical path"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-006"
+      }
+    },
+    {
+      "id": "CAP-007",
+      "module": "requirements",
+      "name": "Specialist responsibility contracts",
+      "contract": "Preserve nineteen roles with actions, outputs and exit criteria; load only relevant roles; no external agents.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/specialists.md",
+          "anchors": [
+            "Exit criterion"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-007"
+      }
+    },
+    {
+      "id": "CAP-008",
+      "module": "evidence",
+      "name": "Bounded research",
+      "contract": "Use primary sources, jurisdiction, effective dates, confidence, freshness and stop condition; no fabricated evidence or recursive delegation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/03-research.md",
+          "anchors": [
+            "stop condition"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-008"
+      }
+    },
+    {
+      "id": "CAP-009",
+      "module": "evidence",
+      "name": "Market and product strategy",
+      "contract": "Compare alternatives, competitors, verified claims and build/buy/partner/no-change; identify differentiation and strategic fit.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "build/buy/partner/no-change"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-009"
+      }
+    },
+    {
+      "id": "CAP-010",
+      "module": "evidence",
+      "name": "Customer discovery and viability",
+      "contract": "Separate problem, demand, solution, commercial and strategic validity; collect recent actual behavior and disconfirming evidence; critical gates override scores.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/references/commercial-method.md",
+          "anchors": [
+            "Demand validity"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-010"
+      }
+    },
+    {
+      "id": "CAP-011",
+      "module": "evidence",
+      "name": "Market sizing and pricing",
+      "contract": "Use bottom-up TAM/SAM/SOM, geography and units; distinguish actual/list/hypothetical prices and willingness-to-pay evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/references/commercial-method.md",
+          "anchors": [
+            "TAM/SAM/SOM"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-011"
+      }
+    },
+    {
+      "id": "CAP-012",
+      "module": "evidence",
+      "name": "Economics and prioritization",
+      "contract": "Use transparent cost, margin, CAC, payback, ROI and scenario logic; do not trade away mandatory controls.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "commercial/README.md",
+          "anchors": [
+            "unit-economics"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-012"
+      }
+    },
+    {
+      "id": "CAP-013",
+      "module": "evidence",
+      "name": "BFSI domain",
+      "contract": "Load relevant BFSI rules and controls, confirm actual institution policy and applicability, test prohibited transitions.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/bfsi.md",
+          "anchors": [
+            "BFSI"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-013"
+      }
+    },
+    {
+      "id": "CAP-014",
+      "module": "evidence",
+      "name": "Private equity domain",
+      "contract": "Model fund-specific commitments, closings, capital calls and controls; confirm governing documents and precision.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/private-equity.md",
+          "anchors": [
+            "Private Equity"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-014"
+      }
+    },
+    {
+      "id": "CAP-015",
+      "module": "evidence",
+      "name": "Hedge fund domain",
+      "contract": "Use fund-specific dealing, NAV, subscription/redemption and control guidance subject to approved policy.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/hedge-funds.md",
+          "anchors": [
+            "Hedge"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-015"
+      }
+    },
+    {
+      "id": "CAP-016",
+      "module": "evidence",
+      "name": "Vision AI domain",
+      "contract": "Use camera/event and human-review guidance; distinguish simulated events from live inference or measured performance.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/vision-ai.md",
+          "anchors": [
+            "Vision AI"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-016"
+      }
+    },
+    {
+      "id": "CAP-017",
+      "module": "evidence",
+      "name": "General domain",
+      "contract": "Apply generic workflow, state, role and error guidance where no specialized domain applies.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "domains/general.md",
+          "anchors": [
+            "General"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-017"
+      }
+    },
+    {
+      "id": "CAP-018",
+      "module": "design",
+      "name": "UX discovery and product-aware selection",
+      "contract": "Assess task frequency/criticality, data type, density, device, risk, brand, accessibility and trade-offs; choose task pattern before library.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-intelligence.md",
+          "anchors": [
+            "frequency/criticality"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-018"
+      }
+    },
+    {
+      "id": "CAP-019",
+      "module": "design",
+      "name": "Design directions and composition",
+      "contract": "Use meaningful distinct alternatives when open, four surface modes, composition spec and state coverage; avoid unnecessary variants.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-engineering.md",
+          "anchors": [
+            "Composition spec"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-019"
+      }
+    },
+    {
+      "id": "CAP-020",
+      "module": "design",
+      "name": "Design system and theme governance",
+      "contract": "Use canonical three-layer tokens, component contracts, controlled overrides, grayscale mono and theme state parity.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/design-system-governance.md",
+          "anchors": [
+            "Three-layer token model"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-020"
+      }
+    },
+    {
+      "id": "CAP-021",
+      "module": "design",
+      "name": "Website craft",
+      "contract": "Use persuasive, evidence-backed composition, meaningful CTA, approved assets and responsive behavior; no fake proof.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-design.md",
+          "anchors": [
+            "Persuade"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-021"
+      }
+    },
+    {
+      "id": "CAP-022",
+      "module": "design",
+      "name": "UX refinement and hardening",
+      "contract": "Support native focused critique, technical audit, adaptation, copy, performance, component states and error recovery with scoped edits.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-design.md",
+          "anchors": [
+            "harden, unhappy"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-022"
+      }
+    },
+    {
+      "id": "CAP-023",
+      "module": "build",
+      "name": "Durable static HTML",
+      "contract": "Deliver actual runnable HTML with local assets and working approved journeys, not just design or docs.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/04-build-html.md",
+          "anchors": [
+            "No dead controls"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-023"
+      }
+    },
+    {
+      "id": "CAP-024",
+      "module": "build",
+      "name": "Disposable experiments",
+      "contract": "Keep experiment separate from durable prototype, answer one uncertainty and never silently merge throwaway scaffolding.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/04-prototype-experiment.md",
+          "anchors": [
+            "throwaway learning artifact"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-024"
+      }
+    },
+    {
+      "id": "CAP-025",
+      "module": "build",
+      "name": "UI kit and exact reuse",
+      "contract": "Reuse registered HTML, local CSS, themes and approved library; compile actual pinned daisyUI or disclose original fallback; preserve existing stack.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "ui-kit/README.md",
+          "anchors": [
+            "Exact markup reuse"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-025"
+      }
+    },
+    {
+      "id": "CAP-026",
+      "module": "build",
+      "name": "Domain reusable patterns",
+      "contract": "Preserve common, BFSI, fund administration and Vision AI pattern registry and synthetic domain examples; no production-policy inference.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "ui-kit/components.json",
+          "anchors": [
+            "PH-113"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-026"
+      }
+    },
+    {
+      "id": "CAP-027",
+      "module": "build",
+      "name": "Change preservation",
+      "contract": "Inspect baseline, protect user edits and unrelated functionality, use small scoped diffs and retain approved tests.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Protect user edits"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-027"
+      }
+    },
+    {
+      "id": "CAP-028",
+      "module": "build",
+      "name": "TDD and verification discipline",
+      "contract": "Observe valid Red/Green and impacted regression; distinguish harness failures, fresh evidence and minimum implementation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Red → Green → Refactor"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-028"
+      }
+    },
+    {
+      "id": "CAP-029",
+      "module": "build",
+      "name": "Root-cause debugging",
+      "contract": "Reproduce, classify, test falsifiable hypotheses, distinguish actual cause from suspicion and verify original symptom.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/native-engineering.md",
+          "anchors": [
+            "Root-cause investigation"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-029"
+      }
+    },
+    {
+      "id": "CAP-030",
+      "module": "verify",
+      "name": "Persona simulation and scenario testing",
+      "contract": "Use deterministic synthetic role/task fixtures, prohibited transitions and recovery; distinguish from human UAT.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/05-verify.md",
+          "anchors": [
+            "Synthetic persona tasks"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-030"
+      }
+    },
+    {
+      "id": "CAP-031",
+      "module": "verify",
+      "name": "QA and business correctness",
+      "contract": "Trace requirement to actual task assertions, protected regression, permissions, financial boundaries and fresh browser evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/quality-gates.md",
+          "anchors": [
+            "Negative self-test"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-031"
+      }
+    },
+    {
+      "id": "CAP-032",
+      "module": "verify",
+      "name": "UX and accessibility review",
+      "contract": "Check rendered states, themes, responsive, focus, contrast and zoom; separate static evidence, heuristic judgment and certification.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/quality-gates.md",
+          "anchors": [
+            "WCAG 2.2 AA"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-032"
+      }
+    },
+    {
+      "id": "CAP-033",
+      "module": "verify",
+      "name": "Separate review passes",
+      "contract": "Separate specification and engineering quality, flow/design/accessibility findings; label self-review without authorized local independent reviewer.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/specialists.md",
+          "anchors": [
+            "Accessibility auditor"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-033"
+      }
+    },
+    {
+      "id": "CAP-034",
+      "module": "verify",
+      "name": "Local scan and evidence honesty",
+      "contract": "Preserve HTML contracts via local scan; distinguish static, browser, functional and NOT RUN/BLOCKED evidence.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/design_scan.py",
+          "anchors": [
+            "removed_contracts"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-034"
+      }
+    },
+    {
+      "id": "CAP-035",
+      "module": "deliver",
+      "name": "Documentation and walkthrough",
+      "contract": "Deliver HTML, audience-relevant BRD/PRD/SRS, rules, RTM, tests, UAT and walkthrough from canonical data as scoped.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/output-contract.md",
+          "anchors": [
+            "field dictionary"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-035"
+      }
+    },
+    {
+      "id": "CAP-036",
+      "module": "deliver",
+      "name": "Release and approval",
+      "contract": "Mandatory checks, privacy, explicit approval, public synthetic site only and rollback; no automatic merge or deployment.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "modules/06-deliver.md",
+          "anchors": [
+            "No automatic merge"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-036"
+      }
+    },
+    {
+      "id": "CAP-037",
+      "module": "deliver",
+      "name": "Handoff and project memory",
+      "contract": "Persist canonical decisions, glossary, evidence and exact next action; redact secrets; handoff only when transferring.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/06-handoff.md",
+          "anchors": [
+            "canonical"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-037"
+      }
+    },
+    {
+      "id": "CAP-038",
+      "module": "deliver",
+      "name": "Learning and coaching",
+      "contract": "Use high-trust sources, learning records and retrieval checks; no claim of mastery from a lesson.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/07-teach.md",
+          "anchors": [
+            "learning-records"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-038"
+      }
+    },
+    {
+      "id": "CAP-039",
+      "module": "deliver",
+      "name": "Plain-language explanation",
+      "contract": "Invoke wait-what on user cue; explain missing premise using glossary rather than merely shortening.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/08-wait-what.md",
+          "anchors": [
+            "User-invoked only"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-039"
+      }
+    },
+    {
+      "id": "CAP-040",
+      "module": "deliver",
+      "name": "Agent-facing instruction quality",
+      "contract": "Apply writing-for-agents automatically when applicable, no-op test, progressive disclosure, one source and behavioral preservation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "workflows/09-writing-for-agents.md",
+          "anchors": [
+            "no-op test"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-040"
+      }
+    },
+    {
+      "id": "CAP-041",
+      "module": "deliver",
+      "name": "Continuous improvement",
+      "contract": "Measure escaped defects, ambiguity, usability friction, rework and component/capability improvement; avoid unsupported savings claims.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/operating-model.md",
+          "anchors": [
+            "Continuous improvement"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-041"
+      }
+    },
+    {
+      "id": "CAP-042",
+      "module": "cross-cutting",
+      "name": "Single native skill and progressive disclosure",
+      "contract": "Keep six modules, load relevant references only, no external skill invocation; proportionate process for simple edits.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "SKILL.md",
+          "anchors": [
+            "Load only relevant context"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-042"
+      }
+    },
+    {
+      "id": "CAP-043",
+      "module": "cross-cutting",
+      "name": "Capability preservation",
+      "contract": "Compare every stable ID with an independently selected previous registry, record disposition and evidence, require authorized retirement and block unverified release.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/capability-preservation.md",
+          "anchors": [
+            "independently selected"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-043"
+      }
+    }
+  ]
+}

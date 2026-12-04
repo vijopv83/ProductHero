@@ -2,6 +2,8 @@
 
 **Trigger:** Build slice, handoff, walkthrough or release. Deliver requested artifact, not generic process narration.
 
+For substantial handoffs load the release-manager [contract](../references/specialists.md); for post-release lessons use [operating model](../references/operating-model.md). Agent-facing artifacts follow writing-for-agents.
+
 For HTML builds provide:
 - Actual entry point or verified artifact link, launch instructions, revision and scope.
 - Roles, synthetic scenarios/reset, main and exception journeys, expected results and mock boundaries.

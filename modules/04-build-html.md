@@ -2,6 +2,8 @@
 
 **Trigger:** Build or approved implementation. This is ProductHero's core module. Follow [native engineering](../references/native-engineering.md) for workspace protection, minimal scoped edits, test-first behavior and debugging. No external skill calls.
 
+For material implementations load prototype engineer/change guardian [contracts](../references/specialists.md) on demand; preserve approved IDs and behavior.
+
 ## Delivery track
 
 - Durable /prototype, /build, /craft: maintained runnable static HTML. /improve: use existing approved entry point/structure; never replace an existing app with starter.

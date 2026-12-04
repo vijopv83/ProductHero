@@ -2,6 +2,8 @@
 
 **Trigger:** Candidate, defect, usability assessment or release-readiness check. [Native engineering](../references/native-engineering.md) owns TDD, debugging, review and fresh evidence. [Quality gates](../references/quality-gates.md) owns mandatory release criteria.
 
+For substantial verification load relevant [specialist contracts](../references/specialists.md), including separate flow, design and accessibility review hats. A written scenario is not execution.
+
 1. Compare acceptance and protected baseline: every required journey, role, action, transition, validation, calculation, UI state, dependency and test ID. Test task outcomes, not only element existence or toast. Review unaffected features and diff. Missing controls, unauthorized actions, wrong rules and weakened tests are blockers.
 2. Execute relevant static and functional tests: positive, negative, boundary, duplicate, concurrency, date/currency, permissions, empty/error/recovery, refresh/reset and domain scenarios. Verify fixtures/environment; classify app/harness/environment/requirement failures with /debug. Real browser task assertions for HTML; original symptom before/after.
 3. Review UX/design/accessibility separately via [checklist](../references/design-review-checklist.md), [rubric](../references/design-critique-rubric.md), [anti-patterns](../references/anti-pattern-catalog.md). All three themes; 360/375, 768, 1024, 1440 CSS px as applicable; 200% zoom, keyboard/focus, contrast, labels, tables, reduced motion, print as needed. Record screenshots, viewport/browser and intentional differences. Static checks cannot certify rendered behavior/accessibility.
