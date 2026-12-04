@@ -60,6 +60,7 @@ def core(r,base_ref):
       ("palette compiler",["node","ui-kit/palettes/test.cjs"]),
       ("runtime core",["node","prototype-runtime/tests/core.test.cjs"]),
       ("enterprise component core",["node","ui-kit/tests/enterprise.test.cjs"]),
+      ("UI audit scoring and preservation",["node","scripts/ui-audit.test.cjs"]),
       ("project index core",["node","scripts/project-intelligence.test.cjs"]),
       ("project index CLI",["node","scripts/project-intelligence-cli.test.cjs"]),
       ("UI kit structure",["node","ui-kit/scripts/check.mjs"]),
@@ -108,6 +109,7 @@ def browser(r,allow_fallback,build_ui):
                 r.run("workbench browser suite",[sys.executable,"ui-kit/tests/test_workbench.py"],env={**env,"PH_WORKBENCH_URL":url+"/index.html"})
                 r.run("palette browser suite",[sys.executable,"ui-kit/tests/test_palettes.py"],env={**env,"PH_PALETTE_URL":url+"/palettes.html"})
                 r.run("enterprise browser suite",[sys.executable,"ui-kit/tests/test_enterprise.py"],env={**env,"PH_ENTERPRISE_URL":url+"/enterprise.html"})
+                r.run("UI audit seeded browser fixture",[sys.executable,"ui-kit/tests/test_ui_audit_browser.py"])
     except OSError as exc:
         r.record("browser environment","BLOCKED",str(exc))
     r.record("legacy starter suite","NOT RUN","Retained separately; use scripts/run_checks.py starter with approved baseline and starter prerequisites.")

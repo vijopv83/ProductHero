@@ -25,3 +25,6 @@ Rebuild any prior compiled daisyUI asset using npm install (or reviewed npm ci) 
 
 ## v1.9.3 candidate
 Existing applications and previous workbench/runtime remain unchanged. Opt into enterprise components by API, not replacement. Rebuild CSS to cover new scan inputs. See references/enterprise-components.md. New candidate CI pending.
+
+## v1.9.4 candidate
+No application migration. Keep existing approved brand, scope and evidence. Optional --extended questionnaire; new-only local audit outputs and case plans. Rebuild CSS and run existing package validation. No external skill or auto deployment.

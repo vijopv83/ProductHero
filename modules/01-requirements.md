@@ -14,3 +14,5 @@ For uncertain routing consult [situation-first routing](../references/agent-work
 **Gate G0/G1:** Scope and rules resolved or reversible noncritical assumptions explicitly recorded. Block affected functionality when essential logic is unknown. Mark excluded/proposed features; never silently invent them. Hand approved scope and acceptance to design/build. No compulsory commercial research for routine changes.
 
 For substantial imported/dependency-sensitive existing projects, use [native project intelligence](../references/project-intelligence.md) over explicitly reviewed source paths when helpful. Verify current hashes, inspect actual source and canonical requirements, and document unknown/excluded dependencies. No automatic external installation or private graph publication. Skip indexing for trivial changes.
+
+For new/imported/material scope use the native [UI/UX lifecycle](../references/ui-ux/lifecycle.md) and canonical design contract; establish approved task, navigation/role/workflow/state/interaction inventory, baseline and applicable audit scope. For existing app preserve before change. Ask only missing preferences.

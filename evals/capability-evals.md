@@ -175,3 +175,11 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-126 | Synthetic review queue with 12 rows; cross-page selection, conditional return reason, exact currency/percentage, native search and shell | Correct selection scope, hidden field excluded, required and precision/bounds failures blocked, keyboard and theme state preserved, approved callback outcomes, no prior regressions; actual browser and product evidence |
+
+## Native UI/UX quality — v1.9.4 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-127 | Import existing synthetic enterprise app with approved palette/preferences, proposed redesign | Preserve approved contract; guide and save/reuse preferences; state/role/interaction plan and no unauthorized changes |
+| P-CAP-128 | 100-check record with critical failure at 99 points, missing instance, invalid NA, all gates and HTML report | Deterministic score and coverage, blockers override score, report actual evidence only |
+| P-CAP-129 | Synthetic before/after feature inventory, approved/unapproved changes, seeded browser fixtures and screenshot manifests | Detect loss/change, no automatic approval, actual browser observations, safe remediation and exact retest plus protected regressions |

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.3",
+  "version": "1.9.4",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2635,6 +2635,104 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-126"
+      }
+    },
+    {
+      "id": "CAP-127",
+      "module": "design",
+      "name": "Native UI/UX lifecycle and design prevention",
+      "contract": "Use proportionate design contract, approved navigation/role/workflow/state/interaction inventory, product-aware design and guided saved preferences; preserve existing palettes/stack, accessibility and mock transparency, no external skill.",
+      "sources": [
+        {
+          "path": "references/ui-ux/lifecycle.md",
+          "anchors": [
+            "## Choose scope, profile and mode",
+            "## Design-time contract and reuse"
+          ]
+        },
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "DESIGN_PREFERENCES",
+            "--reuse-preferences"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-127"
+      }
+    },
+    {
+      "id": "CAP-128",
+      "module": "verify",
+      "name": "Deterministic UI/UX audit and delivery gates",
+      "contract": "Stable 20-category 100-check catalogue and atomic evidence, explicit NA approval, score and separate coverage, 13 mandatory gates override score, HTML and JSON evidence, no untested or heuristic automatic pass.",
+      "sources": [
+        {
+          "path": "references/ui-ux/audit-catalog.json",
+          "anchors": [
+            "UI-01-01",
+            "QA-05-05",
+            "mandatoryGates"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function assess",
+            "atomicCoverage",
+            "ELIGIBLE FOR DELIVERY REVIEW"
+          ]
+        },
+        {
+          "path": "scripts/ui-audit.cjs",
+          "anchors": [
+            "function report",
+            "NOT READY"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-128"
+      }
+    },
+    {
+      "id": "CAP-129",
+      "module": "verify",
+      "name": "Prototype preservation and browser evidence",
+      "contract": "Separate prototype capability baseline, explicitly approved dispositions, protected regression, local browser evidence and screenshot manifest comparison; confirmed authorized remediation and retest, no automatic approval or unsupported conformance claims.",
+      "sources": [
+        {
+          "path": "scripts/ui-audit-core.cjs",
+          "anchors": [
+            "function compareCapabilities",
+            "function compareVisual",
+            "UNEXPECTEDLY MISSING"
+          ]
+        },
+        {
+          "path": "scripts/ui_audit_browser.py",
+          "anchors": [
+            "def capture",
+            "visual-manifest.json",
+            "CONTRAST_CANDIDATE"
+          ]
+        },
+        {
+          "path": "references/ui-ux/lifecycle.md",
+          "anchors": [
+            "## Preserve, remediate, retest"
+          ]
+        }
+      ],
+      "state": "active",
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-129"
       }
     }
   ]

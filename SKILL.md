@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports 28 primary domains, specialist BFSI and fund administration overlays and cross-domain modules; optional research and commercial analysis.
 ---
-# ProductHero — v1.9.3
+# ProductHero — v1.9.4
 
 ## Mission
 
@@ -29,6 +29,8 @@ Turn approved requirements into a usable static HTML prototype. The default buil
 
 For substantial existing-project imports or dependency-sensitive changes, use `references/project-intelligence.md` and the native bounded local index when useful. Never trust inferred edges or a stale graph over actual source; skip for trivial changes. For a clear approved build proceed through relevant stages without repeated confirmation. For an existing app start with scope/impact and preservation. Small non-behavioral edits need proportionate checks. Research, commercial analysis and coaching are optional. Read only what the current task requires. If a reference/tool is unavailable, disclose the gap; do not invent it.
 
+Every created/imported/modified prototype requires proportionate native UI/UX audit, protected regression and readiness review before delivery. Load `references/ui-ux/lifecycle.md` and `references/ui-ux/execution.md` on demand. Comprehensive scope uses the 100-check catalogue, atomic evidence and 13 mandatory gates; targeted edits verify affected and protected scope. Audit-only is read-only; authorized low-risk remediation only, material changes require approval. Score never overrides blockers. Keep prototype preservation distinct from skill preservation. No external skill calls.
+
 ## Commands (conversational aliases)
 
 These are instructions inside ProductHero, not registered shell or host slash commands.
@@ -41,7 +43,7 @@ These are instructions inside ProductHero, not registered shell or host slash co
 - Project intelligence: `/map-project`, `/explain`, `/impact`, `/trace`, `/find-dependencies`, `/graph-diff`, `/coverage`, `/architecture` (native lexical index and source verification).
 - Deliver/support: `/walkthrough`, `/handoff`, `/release`, `/teach`, `/wait-what`, `/writing-for-agents`.
 
-Infer the right route from intent using `references/agent-workflow-routing.md` when unclear. Load relevant responsibility contracts from `references/specialists.md` on demand (19 roles, not separate agents), and `references/operating-model.md` for management work. For new/material scope select relevant industry packs, BFSI and Fund Administration overlays and horizontal business modules via `references/domain-composition.md` and `domains/catalog.json`; load only selected guidance. Skip selection for routine approved edits. For a new project with missing configuration, ask concise numbered questions one at a time in the terminal conversation (product, task, domain, optional BFSI/fund overlays/modules, design, palette and scope); skip known answers, confirm material decisions only. Do not depend on a graphical prompt builder or launch a blocking interactive subprocess. Users may optionally run `python3 scripts/configure.py` themselves and paste the resulting prompt.
+Infer the right route from intent using `references/agent-workflow-routing.md` when unclear. Load relevant responsibility contracts from `references/specialists.md` on demand (19 roles, not separate agents), and `references/operating-model.md` for management work. For new/material scope select relevant industry packs, BFSI and Fund Administration overlays and horizontal business modules via `references/domain-composition.md` and `domains/catalog.json`; load only selected guidance. Skip selection for routine approved edits. For a new project with missing configuration, ask concise numbered questions one at a time in the terminal conversation (product, task, domain, optional BFSI/fund overlays/modules, design, palette, material design preferences and scope); skip known answers, confirm material decisions only. Do not depend on a graphical prompt builder or launch a blocking interactive subprocess. Users may optionally run `python3 scripts/configure.py` themselves and paste the resulting prompt.
 
 Whenever authoring or changing agent-readable instructions, requirements, specs, prompts or handoffs, apply `workflows/09-writing-for-agents.md` proportionately. For changes to ProductHero itself (including instruction compression), load `references/capability-preservation.md`: compare against the independently selected prior baseline, account for every capability ID, retain behavior or obtain explicit retirement approval, and run structural and behavioral gates. Never replace the baseline or self-approve retirement to pass. This gate is not part of routine product HTML edits. For package maintenance use `references/package-verification.md` and `scripts/verify_package.py`; native package checks do not replace behavioral evidence.
 

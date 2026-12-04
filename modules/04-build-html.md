@@ -27,3 +27,5 @@ For a new standalone workspace prefer [runtime foundation](../prototype-runtime/
 For approved expressive pages/demos implement the selected [motion and interaction contract](../references/expressive-design.md) with original local HTML/CSS/JS and usable baseline. Do not introduce external animation/3D dependencies without approval. Semantic content and primary actions must remain available if the effect fails.
 
 For applicable enterprise screens prefer the independently mountable [Enterprise Component Lab](../references/enterprise-components.md) (EL-101–EL-105) alongside earlier workbench/runtime patterns. Use exact decimal-string utilities with explicit approved precision/limits, preserve actual business rules, and wire callbacks to real scoped outcomes. Do not replace approved existing components automatically.
+
+Implement the approved design contract and reuse existing component patterns. Record interaction classification and actual synthetic behavior. Follow [UI/UX lifecycle](../references/ui-ux/lifecycle.md); no dead controls or invented workflows. Reconcile fixtures and preserve approved storage.

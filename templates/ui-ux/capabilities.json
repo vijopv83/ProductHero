@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "revision": "replace-with-actual-revision",
+  "capabilities": [
+    {
+      "id": "F-001",
+      "contract": "Replace with approved expected behavior and linked tests"
+    }
+  ]
+}

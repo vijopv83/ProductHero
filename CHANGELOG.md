@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.9.4 — Native UI/UX quality foundation (draft)
+- Add 100-check catalogue, 13 delivery gates, evidence scoring, HTML report, declared feature and screenshot comparison, local browser capture, design preferences and scoped lifecycle. 40-criterion acceptance matrix records gaps.
+- Correct enterprise ESM import, choice accessible label and narrow grid constraints from prior CI. New CI pending. Preserve 126 contracts; add three. No external skills.
+
 ## v1.9.3 — Initial Enterprise Component Lab (draft)
 - v1.9.2 follow-up CI passed both jobs. Add five original enterprise patterns: shell, grid, conditional forms, searchable native choice and exact decimals.
 - Add local gallery, API/reuse guide, 16 core assertions and four browser scenarios integrated into the existing runner. Update CSS source manifest; no new dependencies. 125 prior contracts unchanged, CAP-126 added. New candidate CI and behavioral evidence pending.

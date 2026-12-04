@@ -25,3 +25,6 @@ Stabilization: unified package verification, root CI and stricter CSS provenance
 
 ## v1.9.3 candidate
 Initial Enterprise Component Lab with five native patterns; previous v1.9.2 CI successful, new CI pending. No release approval or external skill dependency.
+
+## v1.9.4 candidate
+Native 100-check audit, scoring/readiness, declared feature and screenshot comparisons, local browser observations, optional preferences and lifecycle guidance. Full acceptance matrix identifies incomplete automation. Prior enterprise CI failures corrected pending rerun. Draft only.

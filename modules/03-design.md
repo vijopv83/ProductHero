@@ -18,3 +18,5 @@ For new/material scope select archetypes and existing UI component IDs from appl
 For new or materially redesigned expressive Persuade/Experience surfaces, load [expressive design](../references/expressive-design.md): one visual thesis, responsive storyboard, user-controlled interaction, motion classification, resource budget and fallback. Evaluate original directions from the catalogue. No third-party template copying; keep Operate task-first. Skip for routine approved edits.
 
 For new/approved palette decisions load [native palette system](../references/palette-system.md). Use automatic/preserve by default; ask only material brand uncertainty. Keep mono grayscale and validate effective semantic pairs.
+
+Use [native UI/UX lifecycle](../references/ui-ux/lifecycle.md) for design prevention, archetypes, full component states, role and mock data coherence, accessibility and responsive acceptance. Preserve existing approved tokens and palette. Design review precedes implementation; proposed design choices need material approval.

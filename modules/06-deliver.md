@@ -19,3 +19,5 @@ Optional requested support: [teach](../workflows/07-teach.md) for sustained lear
 Record selected pack IDs and rationale for new/material scope in the canonical project record. Deliver scoped coverage, unresolved rules, actual HTML and test evidence; no separate report for each pack.
 
 For authorized project-intelligence snapshots, retain them only in the actual product workspace; report scope, revision/freshness and unresolved dependencies. No automatic publication or transfer to public ProductHero repository.
+
+Deliver audit scorecard and separate private evidence/readiness verdict for applicable scope using [UI/UX lifecycle](../references/ui-ux/lifecycle.md). Include approved baseline, unresolved findings, actual coverage, gate status, mock boundaries and traceable handoff. Do not claim ready if any mandatory gate fails or remains unverified.
