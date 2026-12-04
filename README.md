@@ -38,21 +38,21 @@ Clone ProductHero into your personal skills folder (use a new destination):
 
 ```bash
 mkdir -p ~/.agents/skills
-git clone --branch feature/taste-skill-integration https://github.com/vijopv83/ProductHero.git ~/.agents/skills/producthero
+git clone https://github.com/vijopv83/ProductHero.git ~/.agents/skills/producthero
 ```
 
-The branch above is the current advanced candidate under review. Once an approved revision is merged, use that reviewed revision instead. For project-only installation, place the skill under the product's `.agents/skills/producthero/` directory.
+The default branch is `main`. The available package is suitable for supervised prototyping; independent release acceptance is still outstanding. For project-only installation, place the skill under the product's `.agents/skills/producthero/` directory.
 
-Already installed? Check your branch and local changes before updating. If you are on the candidate branch and have no conflicting edits:
+Already installed? Check your branch and local changes before updating. If you are already on `main` and have no conflicting edits:
 
 ```bash
 cd ~/.agents/skills/producthero
 git status
 git branch --show-current
-git pull --ff-only origin feature/taste-skill-integration
+git pull --ff-only origin main
 ```
 
-Restart the Codex session if the skill is not discovered. Keep the entire skill folder, not just its [SKILL.md](SKILL.md).
+If your old installation is on another branch, review local changes before switching to `main`; do not reset or overwrite them. Restart the Codex session if the skill is not discovered. Keep the entire skill folder, not just its [SKILL.md](SKILL.md).
 
 ### 2. Open your product workspace
 
@@ -318,7 +318,7 @@ Git, Python, Node/npm and Playwright/Chromium are ordinary optional or task-depe
 
 ProductHero has 130 registered capability contracts. The reviewed candidate's [native core and browser CI](https://github.com/vijopv83/ProductHero/actions/runs/47433930710) passed, including local CSS compilation, synthetic workflow assertions and advanced visual regression. These are package checks, not complete agent behavior or product acceptance.
 
-The broader [acceptance work](https://github.com/vijopv83/ProductHero/pull/4) and all 130 [behavioral evaluations](evals/capability-evals.md) require further evidence. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
+The broader [acceptance checks](references/release-acceptance-v1.9.5.md) and all 130 [behavioral evaluations](evals/capability-evals.md) require further evidence. The initial [axe-core run](https://github.com/vijopv83/ProductHero/actions/runs/47435443170) detected actual table contrast defects; the remediation requires a passing retest. See [paired evaluation preparation](evals/README.md) for the local evaluation process. Full screen-reader accessibility, general defect-detection accuracy, long-duration performance and independent release acceptance are not established.
 
 Use ProductHero for supervised prototyping and improvement. Mock permissions are not production security, simulated calculations are not validated accounting, and static HTML is not a production backend. No real customer data, credentials or confidential assets should be published. [Validation records](VALIDATION.md) · [Capability registry](capabilities/registry.json) · [Evidence register](capabilities/review.json)
 
