@@ -1,0 +1,217 @@
+{
+  "scope": "computed opaque token pairs, not rendered WCAG conformance",
+  "checks": 1320,
+  "failures": 0,
+  "results": [
+    {
+      "id": "luxury-editorial",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.736359342035356,
+      "minNonText": 3.222227193756961
+    },
+    {
+      "id": "luxury-editorial",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "luxury-editorial",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.720960127280168,
+      "minNonText": 3.214539247248009
+    },
+    {
+      "id": "industrial-precision",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.7242639316873705,
+      "minNonText": 3.2413549548538163
+    },
+    {
+      "id": "industrial-precision",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "industrial-precision",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.720496619911029,
+      "minNonText": 3.2395994459337882
+    },
+    {
+      "id": "creative-studio",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.757727263994246,
+      "minNonText": 3.2288084509983905
+    },
+    {
+      "id": "creative-studio",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "creative-studio",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.712687110515734,
+      "minNonText": 4.636337348892741
+    },
+    {
+      "id": "ai-future",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.706073381730155,
+      "minNonText": 3.228921511267362
+    },
+    {
+      "id": "ai-future",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "ai-future",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.704307614784637,
+      "minNonText": 3.3182139993956374
+    },
+    {
+      "id": "organic-minimalism",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.701520079281195,
+      "minNonText": 3.2311409322065665
+    },
+    {
+      "id": "organic-minimalism",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "organic-minimalism",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.70287581287463,
+      "minNonText": 3.417353966493411
+    },
+    {
+      "id": "financial-confidence",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.821034301083286,
+      "minNonText": 3.245316614800289
+    },
+    {
+      "id": "financial-confidence",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "financial-confidence",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.701933708791487,
+      "minNonText": 3.2234405604306313
+    },
+    {
+      "id": "warm-hospitality",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.731736312043762,
+      "minNonText": 3.227044627141725
+    },
+    {
+      "id": "warm-hospitality",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "warm-hospitality",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.711980302422373,
+      "minNonText": 3.225006677211013
+    },
+    {
+      "id": "monochrome-editorial",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.708569132470952,
+      "minNonText": 3.2976688797763405
+    },
+    {
+      "id": "monochrome-editorial",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "monochrome-editorial",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.707507966602032,
+      "minNonText": 3.830805884785569
+    },
+    {
+      "id": "modern-commerce",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.70949538974469,
+      "minNonText": 3.258833625669344
+    },
+    {
+      "id": "modern-commerce",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "modern-commerce",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.7097252015380775,
+      "minNonText": 3.205037659773458
+    },
+    {
+      "id": "contemporary-coastal",
+      "mode": "light",
+      "pairs": 44,
+      "minText": 4.75477915648268,
+      "minNonText": 3.207172141370918
+    },
+    {
+      "id": "contemporary-coastal",
+      "mode": "mono",
+      "pairs": 44,
+      "minText": 7.059139700086875,
+      "minNonText": 3.2969619236754704
+    },
+    {
+      "id": "contemporary-coastal",
+      "mode": "dark",
+      "pairs": 44,
+      "minText": 4.713910064086043,
+      "minNonText": 3.2390106839162804
+    }
+  ]
+}

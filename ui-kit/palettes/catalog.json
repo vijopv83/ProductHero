@@ -1,0 +1,115 @@
+{
+  "schema": 1,
+  "palettes": [
+    {
+      "id": "luxury-editorial",
+      "name": "Luxury Editorial",
+      "colors": [
+        "#161616",
+        "#F5F0E8",
+        "#B49B72",
+        "#827768",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "industrial-precision",
+      "name": "Industrial Precision",
+      "colors": [
+        "#171D23",
+        "#E7E9EB",
+        "#F36B21",
+        "#78828C",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "creative-studio",
+      "name": "Creative Studio",
+      "colors": [
+        "#181818",
+        "#F6F4ED",
+        "#C7F464",
+        "#FF725E",
+        "#B3A5F5"
+      ]
+    },
+    {
+      "id": "ai-future",
+      "name": "AI Future",
+      "colors": [
+        "#080C18",
+        "#182339",
+        "#7065F0",
+        "#63D9E8",
+        "#F1F5FF"
+      ]
+    },
+    {
+      "id": "organic-minimalism",
+      "name": "Organic Minimalism",
+      "colors": [
+        "#283D32",
+        "#F2EFE5",
+        "#9FAE89",
+        "#C1A486",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "financial-confidence",
+      "name": "Financial Confidence",
+      "colors": [
+        "#142B43",
+        "#F4F6F9",
+        "#28796C",
+        "#B69A60",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "warm-hospitality",
+      "name": "Warm Hospitality",
+      "colors": [
+        "#382C25",
+        "#F6EBDD",
+        "#AF6246",
+        "#C3A46F",
+        "#FFFDF8"
+      ]
+    },
+    {
+      "id": "monochrome-editorial",
+      "name": "Monochrome Editorial",
+      "colors": [
+        "#111111",
+        "#444444",
+        "#888888",
+        "#DDDDDD",
+        "#FAFAFA"
+      ]
+    },
+    {
+      "id": "modern-commerce",
+      "name": "Modern Commerce",
+      "colors": [
+        "#202020",
+        "#FFF8ED",
+        "#E84C35",
+        "#F3C64E",
+        "#FFFFFF"
+      ]
+    },
+    {
+      "id": "contemporary-coastal",
+      "name": "Contemporary Coastal",
+      "colors": [
+        "#163A4A",
+        "#E8F0EE",
+        "#3F9794",
+        "#D5BA92",
+        "#FFFFFF"
+      ]
+    }
+  ]
+}
