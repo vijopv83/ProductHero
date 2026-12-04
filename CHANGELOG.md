@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.2 — Original palette library (draft)
+- Ten original presets, 30 appearances, 1,320 computed semantic contrast checks. Custom exact token overrides validated, no silent recolouring. Terminal selector, local gallery and new scaffold support.
+- 110 prior capability contracts retained; one added. Native package/browser/behavioral validation remains pending.
+
 ## v1.8.1 — Expressive native design (draft)
 - Add six original design directions, art-direction/storyboard method, M0–M3 motion contracts, accessible fallback and performance acceptance. Preserve Operate and existing approved designs.
 - Public-reference comparison only; no SmartDuke code, prompts, templates or assets imported. Three capability contracts added, 107 retained; 110 total. Behavioral tests pending.

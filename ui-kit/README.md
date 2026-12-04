@@ -44,3 +44,6 @@ Sources: https://daisyui.com/docs/install/ ; https://daisyui.com/docs/themes/ ; 
 
 ## Reusable runtime starter
 The original 13 examples remain intact. See [runtime and scaffold](../prototype-runtime/README.md) for scoped behavior helpers and the new starter. The CSS build now scans both workbench and runtime template, and records a source fingerprint for scaffold reuse. Rebuild after source changes. Generated CSS and lockfile remain pending.
+
+## Original palette library
+Open [palette gallery](site/palettes.html), or see [palette system](../references/palette-system.md) for ten original presets, 30 appearances, custom overrides and reproducible contrast checks. Existing workbench defaults remain unchanged. New scaffold includes the palette CSS and chooser. No external assets.

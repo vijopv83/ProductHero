@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.8.1",
+  "version": "1.8.2",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2239,6 +2239,40 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-110"
+      }
+    },
+    {
+      "id": "CAP-111",
+      "module": "design",
+      "name": "Native palettes and approved custom brand",
+      "contract": "Select original palette independently of appearance, preserve approved existing identity, exact custom overrides validated without silent changes, grayscale mono, all declared semantic contrast pairs checked, no workflow reset or external theme assets.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/palette-system.md",
+          "anchors": [
+            "## Contrast contract",
+            "## Custom approved brand"
+          ]
+        },
+        {
+          "path": "ui-kit/palettes/compiler.cjs",
+          "anchors": [
+            "function resolve",
+            "function check"
+          ]
+        },
+        {
+          "path": "scripts/configure.py",
+          "anchors": [
+            "palette_options",
+            "Colour palette"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-111"
       }
     }
   ]

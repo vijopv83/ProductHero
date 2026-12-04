@@ -16,3 +16,5 @@ For substantial or uncertain UX work load [design engineering](../references/des
 For new/material scope select archetypes and existing UI component IDs from applicable [domain composition](../references/domain-composition.md) guidance. Treat these as starting points, not fixed templates.
 
 For new or materially redesigned expressive Persuade/Experience surfaces, load [expressive design](../references/expressive-design.md): one visual thesis, responsive storyboard, user-controlled interaction, motion classification, resource budget and fallback. Evaluate original directions from the catalogue. No third-party template copying; keep Operate task-first. Skip for routine approved edits.
+
+For new/approved palette decisions load [native palette system](../references/palette-system.md). Use automatic/preserve by default; ask only material brand uncertainty. Keep mono grayscale and validate effective semantic pairs.

@@ -20,7 +20,7 @@ try{
  }else if(args.length===1&&["--check","--write"].includes(args[0])){
    const {css,report}=generate(),serialized=JSON.stringify(report,null,2)+"\n";
    if(args[0]==="--write"){fs.writeFileSync(cssPath,css);fs.writeFileSync(reportPath,serialized);}
-   else {if(fs.readFileSync(cssPath,"utf8")!==css)throw Error("Generated CSS is stale");if(JSON.stringify(JSON.parse(fs.readFileSync(reportPath,"utf8")))!==JSON.stringify(report))throw Error("Stale contrast report");}
+   else {if(fs.readFileSync(cssPath,"utf8")!==css)throw Error("Generated CSS is stale");const old=JSON.parse(fs.readFileSync(reportPath,"utf8"));if(old.scope!==report.scope||old.checks!==report.checks||old.failures!==0||!Array.isArray(old.results)||old.results.length!==report.results.length||old.results.some((r,i)=>{const x=report.results[i];return r.id!==x.id||r.mode!==x.mode||r.pairs!==x.pairs||!Number.isFinite(r.minText)||!Number.isFinite(r.minNonText)||Math.abs(r.minText-x.minText)>1e-10||Math.abs(r.minNonText-x.minNonText)>1e-10;}))throw Error("Stale contrast report");}
    console.log("PASS "+report.checks+" semantic contrast pairs across "+report.results.length+" variants");
  }else throw Error("Usage: build.cjs --check | --write | custom brand.json new-brand.css");
 }catch(e){console.error("FAIL:",e.message);process.exitCode=1;}

@@ -18,3 +18,5 @@ Trace applicable selected-pack exceptions to project acceptance tests; check cro
 Runtime consumers: run `node prototype-runtime/tests/core.test.cjs` from the skill checkout, verify the product's actual workflows with browser tests, storage disabled/reload, denied transitions, theme state and reset. Use `prototype-runtime/tests/test_browser.py` for the scaffold example (separate HTTP server). Core checks are not browser or product acceptance evidence.
 
 For expressive Persuade/Experience scope execute the applicable [motion/performance acceptance](../references/expressive-design.md): keyboard/touch, reduced-motion, missing media/JS baseline, interruption, resize, cleanup, responsive first-screen action and measured resources. Preserve workflow and three-theme application behavior. No visual/benchmark claims from descriptive references alone.
+
+For palette consumers run `node ui-kit/palettes/build.cjs --check` and `node ui-kit/palettes/test.cjs`; verify custom overrides and actual rendered component states, focus/adjacent backgrounds, theme parity and persistence. Token results are not rendered accessibility certification.

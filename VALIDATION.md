@@ -1,4 +1,4 @@
-# ProductHero v1.8.1 — validation record (draft)
+# ProductHero v1.8.2 — validation record (draft)
 
 2026-12-04. Source-level checks: six modules, v1.5 master 5159 bytes (prior 14829); v1.6 master 5318 bytes, 104 relative links in changed Markdown checked against repository tree, no missing targets; alias/guardrail compatibility inspected. No application source, protected baseline, calculator or existing regression test removed. Historical evidence does not validate this candidate.
 
@@ -37,3 +37,7 @@ Ten exact core test bodies executed in a JavaScript sandbox with minimal assert 
 ## Expressive design candidate
 
 Reviewed public SmartDuke catalogue, nine descriptions, craft guide and licence on 2026-12-04; no live interaction or independent performance audit. 107 prior contracts unchanged and three new guidance contracts, 110 behavioral records NOT RUN. No code/asset imports or runtime library changes. Native Python, Node, browser, daisyUI and historical baseline approval still pending. New directions are briefs, not runnable purchased templates.
+
+## Palette candidate
+
+Actual compiler and test bodies executed in JavaScript isolate with assertion shim: 30 variants, 1,320 declared pairs, zero failed; minimum text 4.701520079281195, non-text 3.205037659773458. Known ratio tests, valid exact custom, invalid contrast, non-grayscale mono, unsafe token and selector tests passed; custom example validated across all modes. No rendered browser verification or WCAG certification. Existing 110 contracts preserved; CAP-111 added, 111 behavioral records NOT RUN. Native Node/Python checks pending; prior release blockers remain. No SmartDuke template assets.

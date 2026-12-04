@@ -18,7 +18,7 @@ def require(condition: bool, message: str) -> None:
 skill_path = ROOT / "SKILL.md"
 skill = skill_path.read_text(encoding="utf-8") if skill_path.exists() else ""
 require(skill.startswith("---\nname: producthero\n"), "SKILL.md frontmatter missing/invalid")
-require("v1.8.1" in skill, "SKILL.md version marker missing")
+require("v1.8.2" in skill, "SKILL.md version marker missing")
 require(len(skill.encode("utf-8")) <= 15000, "SKILL.md exceeded 15 KB progressive-disclosure budget")
 
 workflow_files = {
@@ -62,6 +62,17 @@ required_artifacts = [
     "evals/design-skill-evals.md",
     "references/native-design.md",
     "references/expressive-design.md",
+    "references/palette-system.md",
+    "ui-kit/palettes/catalog.json",
+    "ui-kit/palettes/compiler.cjs",
+    "ui-kit/palettes/build.cjs",
+    "ui-kit/palettes/test.cjs",
+    "ui-kit/palettes/contrast-report.json",
+    "ui-kit/palettes/custom.example.json",
+    "ui-kit/site/assets/palettes.css",
+    "ui-kit/site/palettes.html",
+    "ui-kit/site/assets/palette-preview.css",
+    "ui-kit/site/assets/palette-preview.js",
     "research/smartduke-design-review.md",
     "references/design-directions-catalog.md",
     "scripts/design_scan.py",
@@ -171,7 +182,7 @@ for term in ["/debug", "/tdd", "/code-review", "/verify"]:
 engineering_evals = (ROOT / "evals/engineering-evals.md").read_text(encoding="utf-8")
 for number in range(1, 15):
     require(f"ENG-{number:02}" in engineering_evals, f"Missing engineering evaluation ENG-{number:02}")
-require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.8.1", "Version mismatch")
+require((ROOT / "VERSION").read_text(encoding="utf-8").strip() == "1.8.2", "Version mismatch")
 
 # Modular HTML delivery contract
 for filename in ["01-requirements.md", "02-evidence.md", "03-design.md", "04-build-html.md", "05-verify.md", "06-deliver.md"]:

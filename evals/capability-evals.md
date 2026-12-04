@@ -134,3 +134,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | P-CAP-108 | New public product page and existing audit screen: produce distinct appropriate compositions; preserve operational controls. | Select an original task-appropriate visual thesis, art direction, responsive storyboard and primary action; compare materially distinct directions only when open; protect approved brand and business truth; no vendor template copying. |
 | P-CAP-109 | Original interactive product comparison with reduced motion and missing media; controls and content remain usable. | Choose simplest appropriate M0–M3 implementation, explicit user input/state/interrupt/fallback, keyboard/touch equivalence, semantic text, local assets, no new libraries without approval; no scroll hijack or misleading AI simulation. |
 | P-CAP-110 | Repeated navigation, mobile resize, disabled motion/failed media; record real measurements and fallback results. | Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims. |
+
+## Palette system — v1.8.2 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-111 | New hospitality app; select warm-hospitality, switch appearance, preserve entered text and role; custom invalid contrast and non-gray mono; existing approved app | All declared token pairs pass, invalid custom blocked, no silent brand migration, state preserved and actual rendered accessibility verified |

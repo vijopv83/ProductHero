@@ -60,3 +60,5 @@ Before changing the design system:
 Do not overwrite an existing `MASTER.md`, tokens file or page override merely because a generator can recreate it. Read and reconcile first.
 
 For new projects map UI kit daisyUI semantic variables to approved tokens; do not mix competing libraries. See [UI kit](../ui-kit/README.md) and [design module](../modules/03-design.md).
+
+For new visual identity or approved changes see [native palette system](palette-system.md). Palette and appearance are separate, exact custom overrides must pass semantic contrast checks, and approved existing tokens retain precedence. Never silently recolour existing applications.

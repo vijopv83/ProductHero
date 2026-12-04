@@ -12,6 +12,27 @@ Semantic HTML5, local compiled Tailwind CSS, vanilla JavaScript by default. Work
 
 New prototypes prefer [ProductHero UI kit](ui-kit/README.md) with pinned daisyUI 5.8.3, Tailwind 4.1.18 and local HTML/JS. Reuse the [13 registered component patterns](ui-kit/components.json) and inspect the [workbench](ui-kit/site/index.html) rather than generating routine markup repeatedly. Existing products retain their approved UI stack. Compile once with `cd ui-kit && npm install && npm run build && npm run check`; store the generated CSS locally and regenerate when classes change. This candidate has original fallback CSS, but daisyUI compilation/lockfile are pending. No runtime CDN. Theme parity and real browser tests are required. No measured time saving yet.
 
+## Colour palettes and custom brand
+
+Ten original palettes: Luxury Editorial; Industrial Precision; Creative Studio; AI Future; Organic Minimalism; Financial Confidence; Warm Hospitality; Monochrome Editorial; Modern Commerce; Contemporary Coastal. They are not SmartDuke template extracts. Independent of appearance (Light, Black & White, Dark) and design direction. Existing approved brand takes precedence.
+
+Preview locally: `open ui-kit/site/palettes.html` on macOS (or open the file in your browser). New scaffold offers a palette selector; the original default remains available. Terminal questionnaire `python3 scripts/configure.py` asks for a palette for build/improve tasks. Automatic/preserve is the default; review does not ask for a new colour palette.
+
+```bash
+node ui-kit/palettes/build.cjs --check
+node ui-kit/palettes/test.cjs
+```
+
+The 30 built-in palette/appearance variants have 1,320 computed checks (44 per variant). Minimum text ratio 4.7015:1; non-text 3.2050:1. These are declared opaque token pair calculations, not certification of rendered UI. See [full contrast report](ui-kit/palettes/contrast-report.json) and [palette system](references/palette-system.md).
+
+For approved custom brand, copy [example JSON](ui-kit/palettes/custom.example.json) into the product workspace, choose a custom- ID and set exact mode-specific semantic overrides:
+
+```bash
+node ui-kit/palettes/build.cjs custom /path/to/brand.json /path/to/new-brand.css
+```
+
+All modes are validated before writing a new file. Invalid contrast, non-grayscale mono and unknown tokens are rejected. No silent colour changes or overwrite. Load the output after foundation and use its custom ID. Existing brand files remain authoritative; resolve any contrast conflict with owner. Actual browser checks still required.
+
 ## Reusable prototype runtime and new-project scaffold
 
 For new projects use the [runtime foundation](prototype-runtime/README.md) alongside the existing 13 UI kit examples. Seven runtime patterns (scoped data table, keyboard tabs, disclosure, live feedback, CSV export, theme and native dialog) share reusable state, validation, transitions and synthetic history utilities. They are not a complete component library or production security/accounting layer.
@@ -48,7 +69,7 @@ Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the sc
 
 ### Codex
 
-The v1.8.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.8.2 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -592,10 +613,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.1 draft comparison against the preceding v1.8.0 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.2 draft comparison against the preceding v1.8.1 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref 4d7e10f7d1f922305492d2d2d41913b593a25cef
+python3 scripts/check_capabilities.py --base-ref 47d1d75c83df690d1815a1a94c6bc652315eb48b
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
