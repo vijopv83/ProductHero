@@ -1,0 +1,17 @@
+"use strict";
+const assert=require("node:assert/strict"),A=require("./ui-audit-core.cjs"),C=require("../references/ui-ux/audit-catalog.json");
+const checks=C.categories.flatMap(c=>c.checks);
+const base=()=>({schema:1,application:"Synthetic",revision:"abc",date:"2026-12-04",scope:"Approved synthetic scope",profile:"functional",plan:checks.map(c=>({check:c.id,instance:"screen-a"})),results:checks.map(c=>({check:c.id,instance:"screen-a",status:"PASS",method:"fixture",evidence:"synthetic",actual:"observed"})),gates:C.mandatoryGates.map(id=>({id,status:"PASS",evidence:"synthetic",actual:"observed"})),findings:[]});
+let r=base();assert.equal(A.assess(C,r).score,100);assert.equal(A.assess(C,r).verdict,"ELIGIBLE FOR DELIVERY REVIEW");
+r=base();r.results.pop();assert.equal(A.assess(C,r).score,99);assert.equal(A.assess(C,r).coverage,99);assert.equal(A.assess(C,r).verdict,"NOT READY");
+r=base();r.gates.pop();assert.equal(A.assess(C,r).verdict,"NOT READY");
+r=base();r.results[0].status="FAIL";r.results[0].severity="critical";assert.equal(A.assess(C,r).score,99);assert.equal(A.assess(C,r).verdict,"NOT READY");
+r=base();r.plan.push({check:checks[0].id,instance:"screen-b"});assert.equal(A.assess(C,r).score,99);assert.equal(A.assess(C,r).atomicCoverage,100/101*100);
+r=base();r.results[0].status="APPROVED NA";assert.throws(()=>A.assess(C,r));Object.assign(r.results[0],{reason:"Not applicable",approvedBy:"Owner",approvalRef:"DEC-001"});assert.equal(A.assess(C,r).applicable,99);
+r=base();r.results[0].status="PARTIAL";r.results[0].severity="high";assert.throws(()=>A.assess(C,r));
+r=base();r.results[0].evidence="";assert.throws(()=>A.assess(C,r));
+r=base();r.results.push(r.results[0]);assert.throws(()=>A.assess(C,r));
+r=base();r.plan.pop();assert.throws(()=>A.assess(C,r));
+const before={schema:1,revision:"a",capabilities:[{id:"F-1",contract:"Save"}]},after={schema:1,revision:"b",capabilities:[]};assert.equal(A.compareCapabilities(before,after).blocked,true);assert.equal(A.compareCapabilities(before,after,[{id:"F-1",previousContract:"Save",currentContract:null,disposition:"REMOVED WITH APPROVAL",approvedBy:"Owner",approvalRef:"DEC-1",reason:"Approved"}]).blocked,false);
+const v={schema:1,revision:"a",cases:[{id:"a",context:"light-360",sha256:"a".repeat(64)}]};assert.equal(A.compareVisual(v,v).requiresReview,false);assert.equal(A.compareVisual(v,{...v,cases:[{...v.cases[0],sha256:"b".repeat(64)}]}).requiresReview,true);
+console.log("PASS audit scoring, evidence, gates, preservation and visual hash assertions");
