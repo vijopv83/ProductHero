@@ -14,3 +14,5 @@ For substantial or uncertain UX work load [design engineering](../references/des
 **Gate G2:** Screen/role/state coverage maps to approved requirements; material design direction accepted. Hand to build with acceptance. A design drawing alone is not implementation.
 
 For new/material scope select archetypes and existing UI component IDs from applicable [domain composition](../references/domain-composition.md) guidance. Treat these as starting points, not fixed templates.
+
+For new or materially redesigned expressive Persuade/Experience surfaces, load [expressive design](../references/expressive-design.md): one visual thesis, responsive storyboard, user-controlled interaction, motion classification, resource budget and fallback. Evaluate original directions from the catalogue. No third-party template copying; keep Operate task-first. Skip for routine approved edits.

@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.8.1 — Expressive native design (draft)
+- Add six original design directions, art-direction/storyboard method, M0–M3 motion contracts, accessible fallback and performance acceptance. Preserve Operate and existing approved designs.
+- Public-reference comparison only; no SmartDuke code, prompts, templates or assets imported. Three capability contracts added, 107 retained; 110 total. Behavioral tests pending.
+
 ## v1.8.0 — Fund administration and reusable runtime (draft)
 - Added DOM-16 and 20 FA overlays; 64 selectable guidance packs; catalogue/terminal selection support.
 - Added validated local state and transition helpers, scoped browser components, reusable synthetic HTML starter and non-overwriting scaffold. Local daisyUI build scans runtime sources and records fingerprint.

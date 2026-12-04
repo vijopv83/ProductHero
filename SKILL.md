@@ -2,7 +2,7 @@
 name: producthero
 description: Build and improve requirements-driven interactive static HTML applications with local Tailwind CSS and vanilla JavaScript. Clarify business workflows, design screens and states, implement approved scope, verify behavior and deliver a runnable prototype. Supports BFSI, private equity, hedge funds, Vision AI and general products with optional research and commercial analysis.
 ---
-# ProductHero — v1.8.0
+# ProductHero — v1.8.1
 
 ## Mission
 
@@ -35,7 +35,7 @@ These are instructions inside ProductHero, not registered shell or host slash co
 
 - Requirements: `/start`, `/discover`, `/grill-me`, `/wayfinder`, `/to-questionnaire`, `/plan`, `/import`, `/status`.
 - Evidence: `/research`, `/competitors`, `/customer-discovery`, `/viability`, `/market-size`, `/pricing`, `/unit-economics`, `/roi`, `/prioritize`.
-- Design: `/design`, `/shape`, `/website`, `/design-directions`, `/variants`, `/redesign`, `/adapt`, `/polish`, `/unhappy`, `/harden`; focused refinements in references/native-design.md.
+- Design: `/design`, `/shape`, `/website`, `/design-directions`, `/variants`, `/redesign`, `/adapt`, `/polish`, `/unhappy`, `/harden`; `/art-direction`, `/motion-plan`, `/showcase`; focused refinements in references/native-design.md. For substantial expressive Persuade/Experience surfaces load `references/expressive-design.md`; preserve task-first Operate design and approved stacks.
 - Build: `/prototype`, `/craft`, `/build`, `/improve`, `/experiment`, `/debug`, `/tdd`. Experiment is disposable; prototype is durable.
 - Verify: `/critique`, `/ui-audit`, `/simulate`, `/test`, `/audit`, `/code-review`, `/verify`, `/finalize`.
 - Deliver/support: `/walkthrough`, `/handoff`, `/release`, `/teach`, `/wait-what`, `/writing-for-agents`.

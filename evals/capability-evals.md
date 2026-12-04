@@ -126,3 +126,11 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | P-CAP-105 | Reusable runtime core: exercise an approved synthetic workflow and its failure/denial case | Reuse validated cloned state, optional local persistence, role/state transition guards, synthetic history, validation, sorting/filtering/pagination and safe CSV/validated JSON utilities; keep policies product-specific and never imply production security. |
 | P-CAP-106 | Instance-scoped UI behavior: exercise an approved synthetic workflow and its failure/denial case | Reuse independently mounted table, keyboard tabs, disclosure, feedback, download, theme and native confirmation patterns without duplicating component infrastructure; verify actual browser behavior and theme parity. |
 | P-CAP-107 | Safe project scaffold: exercise an approved synthetic workflow and its failure/denial case | Create a new local static HTML starter only in a separate unused workspace; refuse overwrites and stale CSS; use verified local build or explicitly labelled original fallback; no automatic publication; implement approved product scope after scaffolding. |
+
+## Expressive design — v1.8.1 (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-108 | New public product page and existing audit screen: produce distinct appropriate compositions; preserve operational controls. | Select an original task-appropriate visual thesis, art direction, responsive storyboard and primary action; compare materially distinct directions only when open; protect approved brand and business truth; no vendor template copying. |
+| P-CAP-109 | Original interactive product comparison with reduced motion and missing media; controls and content remain usable. | Choose simplest appropriate M0–M3 implementation, explicit user input/state/interrupt/fallback, keyboard/touch equivalence, semantic text, local assets, no new libraries without approval; no scroll hijack or misleading AI simulation. |
+| P-CAP-110 | Repeated navigation, mobile resize, disabled motion/failed media; record real measurements and fallback results. | Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims. |

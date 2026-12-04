@@ -17,4 +17,13 @@ Original local starting points, not imported theme assets or fixed templates. Ea
 | Evidence notebook | Read/Operate: research | Evidence list, source context, comparison and decision log | Quiet hierarchy, clear provenance |
 | Interactive showcase | Experience: product demo | Main artifact, contextual controls, explanation and fallback | Distinctive motion only where useful; accessibility and performance first |
 
+| Narrative sequence | Persuade/Read: explain a process or proposition | Intro, ordered evidence stages, summary, CTA; optional user-controlled progression | A coherent visual metaphor, quiet transitions and clear reading order |
+| Editorial spotlight | Persuade/Read: brand, portfolio, feature story | Typographic lead, asymmetric editorial grid, deliberate image and text rhythm | Original art direction, generous hierarchy, readable typography |
+| Transformation lens | Persuade/Experience: comparison or change | Accessible before/after panels or labelled range control, evidence and conclusion | Matched framing, explicit labels, restrained crossfade |
+| Interactive product bench | Experience/Persuade: configuration and comparison | Product view, option controls, contextual specifications, summary and reset | Responsive product detail, visible state, immediate feedback |
+| Spatial walkthrough | Experience: physical layout or training | Overview, selectable stations, detail view, next/previous and static alternative | Orientation cues, stable camera context, clear scale and labels |
+| Technical concept story | Persuade: AI, industrial or technical solution | Plain-language proposition, schematic progression, evidence, use case and CTA | Original SVG or authorized media, purposeful emphasis, no simulated capability presented as proof |
+
 Selection: score up to three applicable directions on task fit 25%, clarity 20%, accessibility 20%, consistency 15%, responsive fit 10%, performance 10%. Scores are heuristic and must not override requirements. Record rejected alternatives and the selected direction's user outcome. Customize within approved tokens; no catalog download, random draw or external search engine. Domain-specific components and chart selection are in design-intelligence.md and the domain packs.
+
+For expressive Persuade/Experience surfaces use [art direction and motion contracts](expressive-design.md); these six additional directions are original design briefs, not bundled third-party templates. Retain all 12 previous directions.

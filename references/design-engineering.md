@@ -65,3 +65,5 @@ Choose from or adapt: operational work queue, financial workstation, maker-check
 Marketing landing pages may use a five-part scaffold (hero, proof, features, pricing/offer, CTA) only when suitable. Do not apply marketing-page structure to internal operational applications.
 
 Reuse approved components or ProductHero UI kit before bespoke HTML. Record the composition contract in the existing design spec, not a duplicate design master.
+
+For substantial Persuade/Experience work, extend the existing composition spec with the original art-direction, storyboard and motion contract in [expressive design](expressive-design.md). Select up to three task-appropriate directions, not only the three enterprise-oriented examples above. Preserve approved business/interaction contracts.

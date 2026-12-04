@@ -19,6 +19,9 @@ Classify per surface, not per product. A banking product's landing page is Persu
 |---|---|
 | design, shape | Design brief, task map, hierarchy, composition and state matrix before implementation |
 | website | Persuade page: offer, audience, proof inventory, primary action and section plan |
+| art-direction | Original visual thesis, section storyboard and responsive hierarchy using expressive-design.md when applicable |
+| motion-plan | Purpose, input, state, interruption, fallback, budget and test per effect; no implementation unless authorized |
+| showcase | Implement approved original interactive demonstration with accessible alternative and measured checks |
 | design-directions | Three materially different directions when genuinely open; compare against task and brand, recommend one |
 | critique | Read-only heuristic/task-based review; evidence, severity, affected persona and acceptance criteria |
 | ui-audit | Read-only technical review: accessibility, responsive, tokens, implementation integrity, performance |
@@ -70,3 +73,5 @@ Use the same target directory before/after and keep snapshots outside the public
 ## Stop conditions
 
 Read-only tasks end at findings and prioritized remediation. Planning ends at approved direction. Implementation ends at evidence and unresolved gaps. No unsupported claim that a website is deployed, audited as compliant or conversion-tested.
+
+For substantial expressive public websites or interactive demos load [expressive design](expressive-design.md). Do not automatically apply its motion patterns to Operate surfaces or routine changes.

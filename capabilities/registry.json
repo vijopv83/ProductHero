@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.8.0",
+  "version": "1.8.1",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2178,6 +2178,67 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-107"
+      }
+    },
+    {
+      "id": "CAP-108",
+      "module": "design",
+      "name": "Original art direction and storyboard",
+      "contract": "Select an original task-appropriate visual thesis, art direction, responsive storyboard and primary action; compare materially distinct directions only when open; protect approved brand and business truth; no vendor template copying.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Art direction contract",
+            "## Reference analysis without copying"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-108"
+      }
+    },
+    {
+      "id": "CAP-109",
+      "module": "design",
+      "name": "Purposeful motion and interactive experience",
+      "contract": "Choose simplest appropriate M0–M3 implementation, explicit user input/state/interrupt/fallback, keyboard/touch equivalence, semantic text, local assets, no new libraries without approval; no scroll hijack or misleading AI simulation.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Interaction and motion contract",
+            "M0 static",
+            "No implicit React/Next.js"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-109"
+      }
+    },
+    {
+      "id": "CAP-110",
+      "module": "design",
+      "name": "Expressive design verification",
+      "contract": "Measure project-specific resource budget and actual browser behavior, verify first-screen action, reduced motion, keyboard/touch, failure and cleanup; preserve prior rules and themes; disclose unrun tests and no unsupported performance claims.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "references/expressive-design.md",
+          "anchors": [
+            "## Performance and accessibility acceptance",
+            "Measure network/media bytes"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-110"
       }
     }
   ]

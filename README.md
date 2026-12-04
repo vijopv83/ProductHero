@@ -48,7 +48,7 @@ Test the skill runtime: `node prototype-runtime/tests/core.test.cjs`. For the sc
 
 ### Codex
 
-The v1.8.0 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
+The v1.8.1 candidate is on [draft PR #3](https://github.com/vijopv83/ProductHero/pull/3) until approved and merged. Fresh personal installation (destination must not exist):
 
 ```bash
 mkdir -p ~/.agents/skills
@@ -443,7 +443,7 @@ Select the mode per page, workflow or component, not for the entire company.
 
 Use [native design studio](references/native-design.md) for scoped design actions, [design intelligence](references/design-intelligence.md) for task and data-driven selection, and [design engineering](references/design-engineering.md) for substantial screen composition. The UI library supplies consistent implementation; it does not choose business rules or information architecture.
 
-### 3. Twelve native design directions
+### 3. Eighteen native design directions
 
 Use an approved existing design system first. When the direction is genuinely open, compare up to three suitable options from the [design directions catalogue](references/design-directions-catalog.md).
 
@@ -462,7 +462,36 @@ Use an approved existing design system first. When the direction is genuinely op
 | Evidence notebook | Research and decision review | Evidence list, provenance, comparison, decision log |
 | Interactive showcase | Product demo | Main artifact, controls, explanation and fallback |
 
+| Narrative sequence | Persuade/Read: explain a process or proposition | Intro, ordered evidence stages, summary, CTA; optional user-controlled progression |
+| Editorial spotlight | Persuade/Read: brand, portfolio, feature story | Typographic lead, asymmetric editorial grid, deliberate image and text rhythm |
+| Transformation lens | Persuade/Experience: comparison or change | Accessible before/after panels or labelled range control, evidence and conclusion |
+| Interactive product bench | Experience/Persuade: configuration and comparison | Product view, option controls, contextual specifications, summary and reset |
+| Spatial walkthrough | Experience: physical layout or training | Overview, selectable stations, detail view, next/previous and static alternative |
+| Technical concept story | Persuade: AI, industrial or technical solution | Plain-language proposition, schematic progression, evidence, use case and CTA |
+
 Selection uses heuristic task fit (25%), clarity (20%), accessibility (20%), consistency (15%), responsive fit (10%) and performance (10%). These are design decision aids, not measured usability scores. Avoid random theme changes or unnecessary design alternatives for approved applications.
+
+### Expressive websites and interactive showcases
+
+For a new public website or product demonstration, use the [expressive design method](references/expressive-design.md). Choose a coherent visual thesis, section storyboard, typography, responsive hierarchy, purposeful interactions and accessible fallback. Six original creative directions extend the twelve existing directions. M0 static, M1 CSS feedback, M2 user-controlled HTML/CSS/JS interaction, M3 advanced media/spatial only when needed and approved. No forced motion on enterprise workflows; no external AI skill or vendor template copy. See the [SmartDuke reference comparison](research/smartduke-design-review.md).
+
+From your product workspace in Codex:
+
+```text
+$producthero
+
+Design and build a distinctive public landing page for [product].
+Audience: [buyer/user]. Primary action: [approved action].
+Use original art direction, truthful proof and an accessible section storyboard.
+Compare up to three materially distinct native directions if the direction is open.
+Choose the simplest purposeful motion; provide static/reduced-motion,
+keyboard and touch alternatives. Use local HTML, CSS and JavaScript.
+Preserve approved brand and existing product functions. Ask only material gaps.
+Build the real page and verify responsive behavior and actual interactions.
+Do not copy vendor templates or add a framework/library without approval.
+```
+
+For a product demo ask for a "showcase" with explicit controls, visible state, reset, and a textual/static alternative. For an existing enterprise application ask for scoped UI/UX improvements in Operate mode; do not convert it into a marketing layout. Conversational aliases: /art-direction, /motion-plan, /showcase. Design-only or critique requests do not authorize edits.
 
 ### 4. Consistent UI foundation and reuse
 
@@ -564,10 +593,10 @@ Report PASSED, FAILED, BLOCKED, SKIPPED, NOT RUN, MANUAL separately. Test genera
 
 ProductHero keeps its master small and loads detailed [specialist contracts](references/specialists.md), [routing](references/agent-workflow-routing.md), [management](references/operating-model.md) and [design intelligence](references/design-intelligence.md) only when needed. Do not optimize instruction size by removing behavior.
 
-Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.0 draft comparison against the preceding v1.7.1 candidate:
+Before changing ProductHero itself, compare the candidate [capability registry](capabilities/registry.json) and [review](capabilities/review.json) against an independently selected approved prior revision. Each prior capability is retained, improved, equivalent replacement or intentionally retired with approval; new capabilities are added. Run the structural check and then evidence-based release-record gate. For v1.8.1 draft comparison against the preceding v1.8.0 candidate:
 
 ```bash
-python3 scripts/check_capabilities.py --base-ref 5da81c3a2c3e1467e41c8947fe585120bc736a0d
+python3 scripts/check_capabilities.py --base-ref 4d7e10f7d1f922305492d2d2d41913b593a25cef
 ```
 
 That prior candidate is not a validated release. Historical bootstrap approval and behavior evidence remain outstanding; this comparison is not release authorization. For future approved baselines use the independently selected full prior commit SHA; add `--release` only for strict release-record verification. Do not bypass initial inventory review. The release check must reject NOT RUN, failed or stale behavioral evidence; the current candidate is pending. See [preservation procedure](references/capability-preservation.md). This is a skill maintenance check, not required for ordinary prototype edits.
