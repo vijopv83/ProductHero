@@ -93,8 +93,15 @@ def plan(mode, intent, stage=None, supplements=(), root=ROOT, budget=None):
     items = []
     for path in required:
         content = read(root, path)
-        items.append({"path": path, **size(content),
-                      "sha256": hashlib.sha256(content.encode("utf-8")).hexdigest()})
+        hints = cfg.get("quickSections", {}).get(path, []) if mode == "quick" else []
+        for heading in hints:
+            section(content, heading)  # fail if the reference has drifted
+        item = {"path": path, **size(content),
+                "sha256": hashlib.sha256(content.encode("utf-8")).hexdigest()}
+        if hints:
+            item["starting_sections"] = hints
+            item["estimated_starting_section_tokens"] = sum(size(section(content, h))["estimated_tokens"] for h in hints)
+        items.append(item)
     total = sum(x["estimated_tokens"] for x in items)
     limit = cfg["modes"][mode] if budget is None else budget
     if limit < 1:
@@ -103,6 +110,7 @@ def plan(mode, intent, stage=None, supplements=(), root=ROOT, budget=None):
             "remaining_stages": valid[valid.index(stage)+1:] if stage else [],
             "references": items, "estimated_full_read_tokens": total,
             "budget": limit, "budget_status": "OVER_ESTIMATE" if total > limit else "WITHIN_ESTIMATE",
+            "estimated_starting_tokens": sum(x.get("estimated_starting_section_tokens", x["estimated_tokens"]) for x in items),
             "guidance": "Path-only plan; select relevant sections, never omit mandatory checks. "
                         "Load later stages only when reached; verify source and checkpoint freshness. "
                         "Budget is advisory, not actual model usage."}
@@ -160,6 +168,37 @@ def emit(content, limit=MAX_OUTPUT):
     print(content)
 
 
+def checkpoint_status(doc, revision, dirty_state, root=ROOT):
+    """Validate supplied revision and reference hashes; never certify product behavior."""
+    if doc.get("schema") != 1 or not re.fullmatch(r"[0-9a-f]{40}", revision):
+        raise ValueError("Expected schema 1 and full current Git SHA")
+    if dirty_state not in {"clean", "dirty", "unknown"}:
+        raise ValueError("Invalid worktree state")
+    reasons = []
+    if doc.get("source_revision") != revision:
+        reasons.append("Source revision changed")
+    if dirty_state != "clean" or doc.get("dirty_state") != "clean":
+        reasons.append("Dirty or unknown worktree requires source inspection")
+    refs = doc.get("reference_hashes")
+    if not isinstance(refs, list) or not refs:
+        reasons.append("No reference hashes recorded")
+        refs = []
+    if len(refs) > 200:
+        raise ValueError("Too many checkpoint references")
+    seen = set()
+    for entry in refs:
+        path = entry["path"]
+        if path in seen:
+            raise ValueError("Duplicate checkpoint path")
+        seen.add(path)
+        current = hashlib.sha256(read(root, path).encode("utf-8")).hexdigest()
+        if current != entry.get("sha256"):
+            reasons.append("Reference changed: " + path)
+    return {"status": "REVALIDATE" if reasons else "MATCHED_REFERENCES",
+            "reasons": reasons, "limitation": "Supplied Git state is not independently verified; "
+            "inspect source and rerun applicable tests before using prior evidence."}
+
+
 def compare(doc):
     """Compare real, externally captured matched usage; no invented numbers."""
     if not isinstance(doc, list) or not doc:
@@ -203,6 +242,9 @@ def main(argv=None):
     q.add_argument("path"); q.add_argument("ids", nargs="+")
     q.add_argument("--max-bytes", type=int, default=12000)
     q = sub.add_parser("benchmark"); q.add_argument("telemetry", type=Path)
+    q = sub.add_parser("checkpoint-check"); q.add_argument("checkpoint", type=Path)
+    q.add_argument("--revision", required=True)
+    q.add_argument("--dirty-state", choices=["clean","dirty","unknown"], required=True)
     a = p.parse_args(argv)
     try:
         if a.command == "plan":
@@ -218,6 +260,11 @@ def main(argv=None):
             emit("\n".join(l for l in read(ROOT,a.path).splitlines() if re.match(r"^#{1,6} ",l)))
         elif a.command == "records":
             emit(records(ROOT, a.path, a.ids), a.max_bytes)
+        elif a.command == "checkpoint-check":
+            result = checkpoint_status(json.loads(a.checkpoint.read_text(encoding="utf-8")),
+                                       a.revision, a.dirty_state)
+            emit(json.dumps(result, separators=(",", ":")))
+            return 1 if result["status"] == "REVALIDATE" else 0
         else:
             emit(json.dumps(compare(json.loads(a.telemetry.read_text(encoding="utf-8"))),
                             separators=(",", ":")))

@@ -65,3 +65,19 @@ class ContextEngineTests(unittest.TestCase):
 
     def test_master_budget(self):
         self.assertLessEqual((ROOT/"SKILL.md").stat().st_size,6300)
+
+    def test_quick_starting_sections(self):
+        p = c.plan("quick","improve","build")
+        self.assertLess(p["estimated_starting_tokens"],p["estimated_full_read_tokens"])
+        paths = {x["path"]:x for x in p["references"]}
+        self.assertIn("Preserve, remediate, retest", paths["references/ui-ux/lifecycle.md"]["starting_sections"])
+
+    def test_checkpoint_stale_and_dirty(self):
+        rev = "a"*40
+        refs = c.plan("quick","improve","build")["references"]
+        doc = {"schema":1,"source_revision":rev,"dirty_state":"clean","reference_hashes":refs}
+        self.assertEqual("MATCHED_REFERENCES",c.checkpoint_status(doc,rev,"clean")["status"])
+        self.assertEqual("REVALIDATE",c.checkpoint_status(doc,"b"*40,"clean")["status"])
+        self.assertEqual("REVALIDATE",c.checkpoint_status(doc,rev,"dirty")["status"])
+        refs[0]["sha256"] = "0"*64
+        self.assertEqual("REVALIDATE",c.checkpoint_status(doc,rev,"clean")["status"])

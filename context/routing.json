@@ -150,5 +150,17 @@
     "examples/capability-coverage.json": "$",
     "references/ui-ux/audit-catalog.json": "categories",
     "ui-kit/components.json": "components"
+  },
+  "quickSections": {
+    "references/ui-ux/lifecycle.md": [
+      "Choose scope, profile and mode",
+      "Preserve, remediate, retest",
+      "Scoring and delivery"
+    ],
+    "references/ui-ux/execution.md": [
+      "Atomic results",
+      "Prototype preservation",
+      "Verification"
+    ]
   }
 }

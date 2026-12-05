@@ -18,12 +18,17 @@ from threading import Thread
 ROOT=Path(__file__).resolve().parents[1]
 
 class Runner:
-    def __init__(self):
+    def __init__(self,compact=False):
         self.results=[]
+        self.compact=compact
     def record(self,name,status,detail="",command=None,returncode=None):
         self.results.append({"check":name,"status":status,"detail":detail,"command":command,"returncode":returncode})
         print(f"{status}: {name}",flush=True)
-        if detail: print(detail,flush=True)
+        if detail:
+            if self.compact and status=="PASSED":
+                print("Successful output retained in JSON report; inspect warnings or limitations there.",flush=True)
+            else:
+                print(detail,flush=True)
         return status=="PASSED"
     def run(self,name,command,cwd=ROOT,env=None,timeout=240,failure_status="FAILED"):
         command=[str(x) for x in command]
@@ -123,12 +128,15 @@ def main():
     parser.add_argument("--build-ui",action="store_true",help="Run existing npm build; does not install dependencies")
     parser.add_argument("--allow-fallback",action="store_true",help="Also test labelled original fallback when compiled build is pending; compiled gate remains blocked")
     parser.add_argument("--report",type=Path,help="Optional new JSON file; must not already exist")
+    parser.add_argument("--compact",action="store_true",help="Suppress successful check console logs; retain report details")
     a=parser.parse_args()
+    if a.compact and not a.report:
+        parser.error("--compact requires --report to retain successful output")
     if a.report and (a.report.exists() or a.report.is_symlink() or not a.report.parent.is_dir()):
         parser.error("Report must be a new file with existing parent")
     if a.mode=="core" and (a.build_ui or a.allow_fallback):
         parser.error("UI flags require browser or all mode")
-    r=Runner()
+    r=Runner(compact=a.compact)
     if a.mode in ("core","all"): core(r,a.base_ref)
     if a.mode in ("browser","all"): browser(r,a.allow_fallback,a.build_ui)
     counts=dict(Counter(x["status"] for x in r.results))
