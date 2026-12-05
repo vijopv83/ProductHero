@@ -2849,5 +2849,40 @@
     "scenario": "P-CAP-136",
     "example_status": "PROMPT_ONLY",
     "behavioral_status": "NOT RUN"
+  },
+  {
+    "id": "CAP-137",
+    "name": "Bounded context planning and token efficiency",
+    "module": "requirements",
+    "contract": "Select stage-specific skill references by explicit intent and scope, use advisory mode budgets with mandatory controls retained, exact heading and catalogue ID retrieval with bounded output, deduplicated paths and revision-aware private checkpoints; measure matched supplied telemetry, reject unsafe paths and over-limit retrieval, never equate file estimates with actual host tokens or reduce acceptance to meet budget.",
+    "sources": [
+      {
+        "path": "scripts/context_engine.py",
+        "anchors": [
+          "def plan",
+          "def section",
+          "def records",
+          "def compare"
+        ]
+      },
+      {
+        "path": "references/context-engine.md",
+        "anchors": [
+          "Checkpoint and context reuse",
+          "Measurement"
+        ]
+      },
+      {
+        "path": "context/routing.json",
+        "anchors": [
+          "mandatoryMaintenance",
+          "readableJson"
+        ]
+      }
+    ],
+    "example": "examples/capability-cookbook.md",
+    "scenario": "P-CAP-137",
+    "example_status": "PROMPT_ONLY",
+    "behavioral_status": "NOT RUN"
   }
 ]

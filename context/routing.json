@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "modes": {
+    "quick": 4000,
+    "standard": 10000,
+    "deep": 20000,
+    "comprehensive": 40000,
+    "maintenance": 40000
+  },
+  "stages": {
+    "requirements": [
+      "modules/01-requirements.md"
+    ],
+    "evidence": [
+      "modules/02-evidence.md"
+    ],
+    "design": [
+      "modules/03-design.md"
+    ],
+    "build": [
+      "modules/04-build-html.md"
+    ],
+    "verify": [
+      "modules/05-verify.md"
+    ],
+    "deliver": [
+      "modules/06-deliver.md"
+    ]
+  },
+  "intents": {
+    "improve": [
+      "requirements",
+      "design",
+      "build",
+      "verify",
+      "deliver"
+    ],
+    "build": [
+      "requirements",
+      "design",
+      "build",
+      "verify",
+      "deliver"
+    ],
+    "import": [
+      "requirements",
+      "design",
+      "build",
+      "verify",
+      "deliver"
+    ],
+    "research": [
+      "evidence"
+    ],
+    "commercial": [
+      "evidence"
+    ],
+    "discover": [
+      "requirements"
+    ],
+    "design": [
+      "requirements",
+      "design"
+    ],
+    "audit": [
+      "verify"
+    ],
+    "test": [
+      "verify"
+    ],
+    "handoff": [
+      "deliver"
+    ],
+    "learn": [
+      "deliver"
+    ],
+    "maintenance": []
+  },
+  "supplements": {
+    "ui": [
+      "references/ui-ux/lifecycle.md",
+      "references/ui-ux/execution.md"
+    ],
+    "new-prototype": [
+      "references/prototype-build-policy.md",
+      "ui-kit/README.md"
+    ],
+    "advanced": [
+      "references/ui-ux/advanced-verification.md"
+    ],
+    "enterprise": [
+      "references/enterprise-components.md"
+    ],
+    "domain": [
+      "references/domain-composition.md"
+    ],
+    "intelligence": [
+      "references/project-intelligence.md"
+    ],
+    "writing": [
+      "workflows/09-writing-for-agents.md"
+    ],
+    "planning": [
+      "references/project-planning.md"
+    ],
+    "artifacts": [
+      "references/artifact-management.md"
+    ],
+    "design-artifacts": [
+      "references/design-artifacts.md"
+    ],
+    "offline": [
+      "references/standalone-delivery.md"
+    ],
+    "production": [
+      "references/actual-application-engineering.md"
+    ],
+    "commercial": [
+      "commercial/references/commercial-method.md"
+    ],
+    "palette": [
+      "references/palette-system.md"
+    ],
+    "expressive": [
+      "references/expressive-design.md"
+    ],
+    "specialists": [
+      "references/specialists.md"
+    ],
+    "routing": [
+      "references/agent-workflow-routing.md",
+      "references/task-routing.md"
+    ],
+    "package": [
+      "references/package-verification.md"
+    ],
+    "operating-model": [
+      "references/operating-model.md"
+    ]
+  },
+  "mandatoryMaintenance": [
+    "references/capability-preservation.md",
+    "workflows/09-writing-for-agents.md",
+    "references/package-verification.md"
+  ],
+  "readableJson": {
+    "capabilities/registry.json": "capabilities",
+    "capabilities/review.json": "records",
+    "domains/catalog.json": "packs",
+    "examples/capability-coverage.json": "$",
+    "references/ui-ux/audit-catalog.json": "categories",
+    "ui-kit/components.json": "components"
+  },
+  "quickSections": {
+    "references/ui-ux/lifecycle.md": [
+      "Choose scope, profile and mode",
+      "Preserve, remediate, retest",
+      "Scoring and delivery"
+    ],
+    "references/ui-ux/execution.md": [
+      "Atomic results",
+      "Prototype preservation",
+      "Verification"
+    ]
+  }
+}

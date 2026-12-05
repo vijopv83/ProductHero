@@ -8,4 +8,4 @@ Use spec/project.json as example canonical register for the generator; update im
 
 Commercial workspace/calculators only when relevant. Examples are illustrative; demo does not establish demand/compliance. Maintain glossary, decisions and research index; keep experiments separate. No automatic merge, push or deployment.
 
-This existing native starter remains intact for baseline compatibility. For new application prototypes prefer the separate ProductHero `ui-kit/` daisyUI foundation and registered markup; use a labelled original fallback only when compilation is blocked. Never replace an approved application's UI stack without approval.
+This existing native starter remains intact for baseline compatibility. For new application prototypes prefer the separate ProductHero `ui-kit/` daisyUI foundation and registered markup; use a labelled alternative only with explicit owner approval if compilation is blocked; compliant delivery otherwise remains BLOCKED. Never replace an approved application's UI stack without approval.

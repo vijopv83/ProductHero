@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "1.9.5",
+  "version": "1.10.0",
   "capabilities": [
     {
       "id": "CAP-001",
@@ -2987,6 +2987,42 @@
       "scenario": {
         "path": "evals/capability-evals.md",
         "id": "P-CAP-136"
+      }
+    },
+    {
+      "id": "CAP-137",
+      "module": "requirements",
+      "name": "Bounded context planning and token efficiency",
+      "contract": "Select stage-specific skill references by explicit intent and scope, use advisory mode budgets with mandatory controls retained, exact heading and catalogue ID retrieval with bounded output, deduplicated paths and revision-aware private checkpoints; measure matched supplied telemetry, reject unsafe paths and over-limit retrieval, never equate file estimates with actual host tokens or reduce acceptance to meet budget.",
+      "state": "active",
+      "sources": [
+        {
+          "path": "scripts/context_engine.py",
+          "anchors": [
+            "def plan",
+            "def section",
+            "def records",
+            "def compare"
+          ]
+        },
+        {
+          "path": "references/context-engine.md",
+          "anchors": [
+            "Checkpoint and context reuse",
+            "Measurement"
+          ]
+        },
+        {
+          "path": "context/routing.json",
+          "anchors": [
+            "mandatoryMaintenance",
+            "readableJson"
+          ]
+        }
+      ],
+      "scenario": {
+        "path": "evals/capability-evals.md",
+        "id": "P-CAP-137"
       }
     }
   ]
