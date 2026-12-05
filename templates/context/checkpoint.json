@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "task_id": "",
+  "source_revision": "",
+  "dirty_state": "unknown",
+  "stage": "",
+  "approved_decision_ids": [],
+  "unresolved_decision_ids": [],
+  "protected_feature_ids": [],
+  "reference_hashes": [],
+  "test_evidence_paths": [],
+  "limitations": [],
+  "next_stage": ""
+}

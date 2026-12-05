@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "task_id": "",
+  "intent": "improve",
+  "mode": "standard",
+  "stage": "requirements",
+  "supplements": [],
+  "approved_scope_ids": [],
+  "mandatory_controls": [],
+  "budget_estimate": null,
+  "source_revision": "",
+  "evidence_paths": []
+}

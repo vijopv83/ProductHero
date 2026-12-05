@@ -220,3 +220,9 @@ Run each against identical authorized synthetic fixtures on prior and candidate 
 | Scenario | Fixture | Acceptance |
 |---|---|---|
 | P-CAP-136 | New synthetic multi-screen prototype with unknown class, missing compiler, alternate approved stack, product identity and three-theme functional cases. | Require real target compile and explicit owner override only; reject missing observed classes and missing compiled selectors, compare modular/offline behavior and three-theme state, compare equivalent components, preserve existing stack and report unsupported states and design limits. |
+
+## Context efficiency (NOT RUN)
+
+| Scenario | Fixture | Acceptance |
+|---|---|---|
+| P-CAP-137 | Matched small edit, new build, oversized record, stale checkpoint and unsafe path | Stage-specific context, exact records, no skipped mandatory controls, reject unsafe/oversized output, revalidate stale checkpoint, report measured telemetry separately from heuristic budget. |

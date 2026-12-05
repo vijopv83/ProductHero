@@ -12,6 +12,10 @@ One standalone AI skill. No external AI skills required. Designed for Codex and 
 
 [Get started](#get-started) · [Follow the worked example](#follow-one-product-from-idea-to-delivery) · [Run the verified technical reference](#try-the-reference-project) · [Choose a delivery mode](#choose-your-delivery-mode) · [Full user guide](USER-GUIDE.md) · [Technical story](REFERENCE-JOURNEY.md)
 
+## Token-efficient execution
+
+ProductHero selects task-specific context instead of reading every module. Use Quick for minor approved edits, Standard for scoped features, Deep for complex workflows and Comprehensive for a new product, major redesign or full audit. Maintenance is reserved for skill changes. Mandatory controls and regression evidence always take precedence over token budgets. From the installed skill directory, run `python3 scripts/context_engine.py plan --mode standard --intent improve --stage build`. Retrieve selected headings or catalogue IDs rather than full large files. See [Context engine](references/context-engine.md) for examples, checkpoints and matched-token evaluation. Estimates are not measured Codex usage.
+
 ## Get started
 
 Install the entire skill in Codex, using a new destination:

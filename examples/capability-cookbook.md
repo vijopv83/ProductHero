@@ -1361,3 +1361,13 @@ Each entry has a capability contract, task prompt from the evaluation fixture, e
 **Expected:** Require real target compile and explicit owner override only; reject missing observed classes and missing compiled selectors, compare modular/offline behavior and three-theme state, compare equivalent components, preserve existing stack and report unsupported states and design limits.
 
 **Sources:** [references/prototype-build-policy.md](../references/prototype-build-policy.md) · [scripts/prototype_policy.py](../scripts/prototype_policy.py) · [templates/domain-components/README.md](../templates/domain-components/README.md). Behavioral evaluation: NOT RUN.
+
+## CAP-137 — Bounded context planning and token efficiency
+
+**Contract:** Select stage-specific skill references by explicit intent and scope, use advisory mode budgets with mandatory controls retained, exact heading and catalogue ID retrieval with bounded output, deduplicated paths and revision-aware private checkpoints; measure matched supplied telemetry, reject unsafe paths and over-limit retrieval, never equate file estimates with actual host tokens or reduce acceptance to meet budget.
+
+**Try:** `$producthero` — Perform a synthetic small label edit, then a new prototype; retrieve one audit record and reject an unsafe path.
+
+**Expected:** Load stage-specific paths, preserve mandatory controls over budget, reject unsafe or oversized retrieval, retain decisions and compare real matched telemetry only.
+
+**Sources:** [scripts/context_engine.py](../scripts/context_engine.py) · [references/context-engine.md](../references/context-engine.md) · [context/routing.json](../context/routing.json). Behavioral evaluation: NOT RUN.
